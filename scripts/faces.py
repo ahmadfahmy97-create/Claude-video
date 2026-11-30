@@ -149,23 +149,14 @@ moved = 0
 for p in tl["captions"]:
     nchar = sum(len(w["text"]) + 1 for w in p["words"])
     cap_h = 95 if nchar <= 18 else 175
-    best = None
-    for i, y in enumerate((1300, 1200, 1400, 1100, 760)):
-        o = overlap(p["start"], p["end"], y - cap_h / 2, y + cap_h / 2) + i * 3000
-        for g in placed:
-            if g["type"] == "heat":
-                continue
-            if g["start"] < p["end"] and g["start"] + g["dur"] > p["start"]:
-                gy0, gy1 = g["y"] - g["h"] / 2, g["y"] + g["h"] / 2
-                if g["type"] in ("location", "tag"):
-                    gy0, gy1 = g["y"] - g["h"] / 2, g["y"] + g["h"] / 2
-                if y + cap_h / 2 > gy0 - 20 and y - cap_h / 2 < gy1 + 20:
-                    o += 1e9
-        if best is None or o < best[0]:
-            best = (o, y)
-    p["y"] = best[1]
-    moved += best[1] != 1300
-print("captions moved:", moved)
+    # client note: captions always sit at the bottom of the frame, bottom edge on the safe-area line
+    # (TikTok/IG caption + username UI starts below y=1480), whatever is in the picture.
+    p["y"] = round(1470 - cap_h / 2)
+    for g in placed:
+        if g["start"] < p["end"] and g["start"] + g["dur"] > p["start"] and g["y"] + g["h"] / 2 > p["y"] - cap_h / 2 - 10:
+            moved += 1
+            print(f"  WARNING caption @{p['start']:.2f}s touches {g['type']} at y={g['y']}")
+print("caption clashes with graphics:", moved)
 
 json.dump(tl, open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
 print("updated src/timeline.json")
