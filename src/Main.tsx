@@ -107,7 +107,7 @@ const musicVolume = (frame: number, fps: number, total: number) => {
     d = Math.min(d, Math.abs(t - s), Math.abs(t - e));
   }
   const piece = pieces.find((p) => t >= p.start && t < p.end)?.id;
-  const open = piece === 'montage' ? 0.36 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
+  const open = piece?.startsWith('montage') ? 0.36 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
   const under = 0.075; // music sits ~-22 dB under the voice
   let v = interpolate(d, [0, 0.35], [under, open], {extrapolateRight: 'clamp'});
   v *= interpolate(frame, [0, 12], [0.6, 1], {extrapolateRight: 'clamp'});
