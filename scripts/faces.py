@@ -145,18 +145,32 @@ for g in tl["gfx"]:
     print(f"  {g['type']:9s} @{g['start']:6.2f}s +{g['dur']:.1f} -> y={g['y']}")
 
 # ------------------------------------------------------------------ captions (avoid graphics hard, faces soft)
+# scenes where the client asked for the caption at the bottom of the frame regardless of faces
+BOTTOM_PIECES = {"salam", "santai"}
 moved = 0
 for p in tl["captions"]:
     nchar = sum(len(w["text"]) + 1 for w in p["words"])
     cap_h = 95 if nchar <= 18 else 175
-    # client note: captions always sit at the bottom of the frame, bottom edge on the safe-area line
-    # (TikTok/IG caption + username UI starts below y=1480), whatever is in the picture.
-    p["y"] = round(1470 - cap_h / 2)
-    for g in placed:
-        if g["start"] < p["end"] and g["start"] + g["dur"] > p["start"] and g["y"] + g["h"] / 2 > p["y"] - cap_h / 2 - 10:
-            moved += 1
-            print(f"  WARNING caption @{p['start']:.2f}s touches {g['type']} at y={g['y']}")
-print("caption clashes with graphics:", moved)
+    piece = next((q["id"] for q in tl["pieces"] if q["start"] <= p["start"] + 1e-3 < q["end"]), None)
+    if piece in BOTTOM_PIECES:
+        # client note: in these scenes the caption sits at the bottom, bottom edge on the safe-area line
+        p["y"] = round(1470 - cap_h / 2)
+        continue
+    best = None
+    for i, y in enumerate((1300, 1200, 1400, 1100, 760)):
+        o = overlap(p["start"], p["end"], y - cap_h / 2, y + cap_h / 2) + i * 3000
+        for g in placed:
+            if g["type"] == "heat":
+                continue
+            if g["start"] < p["end"] and g["start"] + g["dur"] > p["start"]:
+                gy0, gy1 = g["y"] - g["h"] / 2, g["y"] + g["h"] / 2
+                if y + cap_h / 2 > gy0 - 20 and y - cap_h / 2 < gy1 + 20:
+                    o += 1e9
+        if best is None or o < best[0]:
+            best = (o, y)
+    p["y"] = best[1]
+    moved += best[1] != 1300
+print("captions moved:", moved)
 
 json.dump(tl, open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
 print("updated src/timeline.json")
