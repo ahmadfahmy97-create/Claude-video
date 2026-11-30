@@ -72,7 +72,7 @@ const Headline: React.FC<{g: G}> = ({g}) => {
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px', marginTop: 14, maxWidth: SAFE_W}}>
         {words.map((w, i) => {
           const s = spring({frame: frame - 3 - i * 2, fps, config: {damping: 12, stiffness: 220, mass: 0.5}});
-          const hi = w === 'SARA';
+          const hi = (g.hi as string[] | undefined)?.includes(w) ?? false;
           return (
             <span
               key={i}
@@ -565,6 +565,186 @@ const Sticker: React.FC<{g: G}> = ({g}) => {
   );
 };
 
+// lower-third name plate (speaker identity) – slides in from the left, yellow accent bar
+const NamePlate: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur);
+  const bar = spring({frame: frame - 4, fps, config: {damping: 14, stiffness: 200}});
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: SAFE.left,
+        top: g.y ?? 1080,
+        transform: `translateY(-50%) translateX(${interpolate(enter, [0, 1], [-760, 0])}px)`,
+        opacity: exit,
+        display: 'flex',
+        alignItems: 'stretch',
+        maxWidth: SAFE_W,
+        boxShadow: '0 12px 30px rgba(0,0,0,0.4)',
+        borderRadius: 14,
+        overflow: 'hidden',
+      }}
+    >
+      <div style={{width: 16, background: C.yellow, transform: `scaleY(${bar})`}} />
+      <div style={{background: 'rgba(255,255,255,0.97)', padding: '14px 26px 14px 22px'}}>
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 40, color: C.black, lineHeight: 1.08}}>{g.title}</div>
+        <div style={{fontFamily: MONT, fontWeight: 700, fontSize: 29, color: C.deep, marginTop: 2}}>{g.sub}</div>
+      </div>
+    </div>
+  );
+};
+
+// numbered issue card for the fishermen's requests
+const Issue: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur);
+  const num = spring({frame: frame - 3, fps, config: {damping: 8, stiffness: 300, mass: 0.5}});
+  const sub = spring({frame: frame - 9, fps, config: {damping: 14, stiffness: 200}});
+  return (
+    <Centered y={g.y ?? 400} style={{opacity: exit}}>
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 22,
+          background: 'linear-gradient(135deg, rgba(8,47,73,0.94), rgba(3,105,161,0.94))',
+          border: '4px solid rgba(255,255,255,0.85)',
+          borderRadius: 30,
+          padding: '18px 30px 18px 18px',
+          boxShadow: '0 16px 44px rgba(0,0,0,0.45)',
+          transform: `translateY(${interpolate(enter, [0, 1], [60, 0])}px) scale(${interpolate(enter, [0, 1], [0.85, 1])})`,
+          opacity: enter,
+          maxWidth: SAFE_W,
+        }}
+      >
+        <div
+          style={{
+            width: 112,
+            height: 112,
+            flex: 'none',
+            borderRadius: 24,
+            background: C.yellow,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontFamily: ANTON,
+            fontSize: 84,
+            color: C.black,
+            transform: `scale(${num}) rotate(${interpolate(num, [0, 1], [-30, -4])}deg)`,
+          }}
+        >
+          {g.num}
+        </div>
+        <div>
+          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 24, letterSpacing: 3, color: C.yellow}}>ADUAN NELAYAN</div>
+          <div style={{fontFamily: ANTON, fontSize: 58, color: 'white', lineHeight: 1.04}}>{g.title}</div>
+          <div style={{fontFamily: MONT, fontWeight: 700, fontSize: 28, color: 'rgba(255,255,255,0.9)', opacity: sub}}>{g.sub}</div>
+        </div>
+      </div>
+    </Centered>
+  );
+};
+
+// two partners joined by an emoji (e.g. federal 🤝 state)
+const Duo: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur);
+  const l = spring({frame, fps, config: {damping: 13, stiffness: 200}});
+  const r = spring({frame: frame - 4, fps, config: {damping: 13, stiffness: 200}});
+  const e = spring({frame: frame - 10, fps, config: {damping: 7, stiffness: 300, mass: 0.5}});
+  const pill = (text: string, p: number, dir: number, bg: string) => (
+    <div
+      style={{
+        fontFamily: ANTON,
+        fontSize: 50,
+        lineHeight: 1.05,
+        color: 'white',
+        background: bg,
+        borderRadius: 22,
+        padding: '14px 22px',
+        width: 330,
+        textAlign: 'center',
+        border: '4px solid rgba(255,255,255,0.85)',
+        boxShadow: '0 12px 30px rgba(0,0,0,0.4)',
+        transform: `translateX(${interpolate(p, [0, 1], [dir * 420, 0])}px)`,
+        opacity: p,
+      }}
+    >
+      {text}
+    </div>
+  );
+  return (
+    <Centered y={g.y ?? 420} style={{opacity: exit}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 10}}>
+        {pill(g.left, l, -1, 'rgba(6,78,59,0.95)')}
+        <div
+          style={{
+            width: 150,
+            height: 150,
+            flex: 'none',
+            borderRadius: '50%',
+            background: 'white',
+            border: `7px solid ${C.yellow}`,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontSize: 86,
+            margin: '0 -26px',
+            zIndex: 2,
+            transform: `scale(${e})`,
+            boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          }}
+        >
+          {g.emoji}
+        </div>
+        {pill(g.right, r, 1, 'rgba(3,105,161,0.95)')}
+      </div>
+    </Centered>
+  );
+};
+
+// pull quote – words fade up one by one
+const Quote: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur);
+  const words: string[] = g.text.split(' ');
+  return (
+    <Centered y={g.y ?? 420} style={{opacity: exit}}>
+      <div
+        style={{
+          background: 'rgba(11,11,11,0.62)',
+          borderLeft: `14px solid ${C.yellow}`,
+          borderRadius: 18,
+          padding: '20px 30px',
+          maxWidth: SAFE_W - 20,
+          opacity: enter,
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: '0 14px',
+        }}
+      >
+        {words.map((w, i) => {
+          const s = spring({frame: frame - 2 - i * 2, fps, config: {damping: 14, stiffness: 200}});
+          return (
+            <span
+              key={i}
+              style={{
+                fontFamily: MONT,
+                fontStyle: 'italic',
+                fontWeight: 800,
+                fontSize: 54,
+                lineHeight: 1.15,
+                color: 'white',
+                opacity: s,
+                transform: `translateY(${interpolate(s, [0, 1], [24, 0])}px)`,
+              }}
+            >
+              {w}
+            </span>
+          );
+        })}
+      </div>
+    </Centered>
+  );
+};
+
 export const Graphic: React.FC<{g: G}> = ({g}) => {
   switch (g.type) {
     case 'headline':
@@ -597,6 +777,14 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Question g={g} />;
     case 'endcard':
       return <EndCard g={g} />;
+    case 'nameplate':
+      return <NamePlate g={g} />;
+    case 'issue':
+      return <Issue g={g} />;
+    case 'duo':
+      return <Duo g={g} />;
+    case 'quote':
+      return <Quote g={g} />;
     default:
       return null;
   }

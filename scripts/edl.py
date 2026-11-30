@@ -1,7 +1,7 @@
-"""Edit decision list.
+"""Edit decision list – Himpunan Semarak Tani Nelayan Bintulu bersama YB Menteri KPKM (30 Nov 2026).
 
 Every piece plays the speaker's audio from `clip` over the source `ranges` (seconds).
-Pauses inside a range are tightened automatically by build.py.
+Pauses inside a range are tightened automatically by build.py (tighten = pause kept, None = untouched).
 
 caption : corrected on-screen text (aligned to Whisper word timings by build.py).
 broll   : list of (source_time_in_audio_clip, video_clip_or_None, video_in_seconds).
@@ -13,146 +13,148 @@ zoom    : list of (source_time, scale) – punch-ins on the speaker (hides jump 
 """
 
 PIECES = [
-    # ---------------------------------------------------------------- HOOK
+    # ---------------------------------------------------------------- HOOK (0451 press scrum)
     dict(
-        id="hook", clip="0545", ranges=[(272.42, 279.56)], tighten=0.10,
-        caption="Kalau mereka nak beli sayur-sayuran, buah-buahan, harga diskaun lagi 30%, boleh guna SARA.",
+        id="hook", clip="0451", ranges=[(42.62, 48.95)], tighten=0.10,
+        caption="Saya berkeyakinan majoriti mereka masih berada dalam keadaan B40.",
         gfx=[
-            (272.42, "headline", dict(kicker="MULAI 1 JANUARI 2027", text="SARA BOLEH GUNA DI JUALAN AGRO MADANI", dur=5.6)),
-            (277.90, "bigstat", dict(top="DISKAUN", value="30%", bottom="SEHINGGA", dur=2.2)),
+            (42.62, "headline", dict(kicker="MENTERI TURUN PADANG", text="150 NELAYAN BINTULU, MAJORITI MASIH B40?",
+                                     hi=["150", "B40?"], dur=3.4)),
+            (48.05, "bigstat", dict(bottom="MAJORITI MASIH", value="B40", top="NELAYAN BINTULU", dur=1.6)),
         ],
-        sfx=[(272.42, "pop_long", 0.4), (277.90, "impact_logo", 0.5), (278.0, "coin_win", 0.35)],
-        zoom=[(272.42, 1.12), (275.4, 1.0), (277.9, 1.22)],
+        sfx=[(42.62, "impact_intro", 0.32), (48.05, "trailer_impact", 0.42), (48.1, "shutter_hard", 0.35)],
+        zoom=[(42.62, 1.0), (45.9, 1.1), (48.05, 1.22)],
     ),
-    # ---------------------------------------------------------------- INTRO
+    # ---------------------------------------------------------------- ESTABLISH (arrival b-roll)
     dict(
-        id="intro", clip="0545", ranges=[(5.38, 22.72)], tighten=0.14,
-        caption="Hari ini saya bersama dengan Pengarah FAMA Negeri Perlis, Encik Anzara Azizan, dan juga pasukan FAMA Negeri Perlis untuk meninjau aktiviti dan perjalanan di Pasar Tani Kekal Simpang 4, di Perlis ini.",
-        broll=[(9.74, "0527", 1.2), (14.08, "0523", 49.5), (18.6, "0523", 157.5)],
-        gfx=[(18.92, "location", dict(title="Pasar Tani Kekal Simpang 4", sub="Perlis", dur=4.2))],
-        sfx=[(18.92, "pop_long", 0.45)],
-        zoom=[(5.38, 1.0), (8.4, 1.1)],
-    ),
-    # ---------------------------------------------------------------- WALKABOUT: TALKING TO VENDORS
-    dict(
-        id="v_kacau", clip="0523", ranges=[(23.75, 27.75)], tighten=None,
-        caption="Niaga okey, sini? Okey. FAMA ada kacau tak? Tak.",
+        id="intro", clip="0451", ranges=[(26.90, 33.95)], tighten=0.12,
+        caption="Dan di sini yang hadir pada hari ini lebih kurang 150 orang nelayan.",
+        broll=[(26.90, "0422", 1.4), (28.95, "0458", 12.6), (31.10, "0433", 9.0)],
         gfx=[
-            (23.75, "tag", dict(text="JALAN-JALAN PASAR TANI", dur=2.4)),
-            (26.94, "sticker", dict(emoji="😄", dur=1.0)),
+            (27.00, "location", dict(title="Himpunan Semarak Tani Nelayan", sub="Kg. Sebuan Besar Jepak, Bintulu", dur=3.9)),
+            (31.40, "bigstat", dict(bottom="LEBIH KURANG", value="150", top="NELAYAN HADIR", dur=2.6)),
         ],
-        sfx=[(23.75, "whoosh_fast", 0.18), (26.94, "pop_bubble", 0.6)],
-        zoom=[(23.75, 1.0), (25.64, 1.14)],
+        sfx=[(26.90, "whoosh_cinematic_fast", 0.22), (26.95, "fair_ambience", 0.12), (27.0, "pop_long", 0.4),
+             (31.40, "impact_logo", 0.38)],
     ),
+    # ---------------------------------------------------------------- HEART: the minister's own story
     dict(
-        id="v_daging", clip="0523", ranges=[(195.50, 198.62)], tighten=None, voice_gain=1.15,
-        caption="RM28, kita jual RM26 sekilo. Oh, murah. Paling murah.",
-        gfx=[(195.50, "price", dict(old="RM28", new="RM26", oldLabel="HARGA LUAR", newLabel="SEKILO DI SINI", strikeAt=1.1, dur=3.1))],
-        sfx=[(196.62, "coins", 0.5)],
-        zoom=[(195.45, 1.06)],
-    ),
-    dict(
-        id="v_habis", clip="0523", ranges=[(175.42, 179.08), (182.32, 184.78)], tighten=None,
-        caption="Lama dah meniaga sini, okey? Boleh? Ini petang hari habis ya? Biasanya habis? Habis lah.",
-        gfx=[(184.00, "stamp", dict(text="LAKU HABIS!", dur=1.3))],
-        sfx=[(184.00, "pop_hard", 0.45)],
-        zoom=[(175.42, 1.0), (182.32, 1.1)],
-    ),
-    dict(
-        id="v_kakjah", clip="0527", ranges=[(10.36, 11.22), (13.28, 14.60), (15.08, 16.45), (17.24, 19.28)], tighten=None,
-        caption="Meniaga okey, kak? Antara orang yang lama. Haa, meniaga dekat sini. Dia punya killer produk ni.",
-        broll=[(14.60, "0527", 19.0)],
+        id="kisah", clip="0435", ranges=[(59.30, 70.40), (75.70, 79.45), (89.90, 101.65)], tighten=0.12,
+        caption="Saya bila saya masuk tadi, saya tengok rumah-rumah lama. Ada tiang, saya ingatlah rumah saya dulu "
+                "macam tu lah. Sebab dulu bila banjir, kita duduk di atas tu lah. Kita pun dulu bukan asal orang kaya. "
+                "Kalau sebulan dua bulan sebelum musim padi itu, kita bersama makan bubur kerana beras tak cukup.",
+        broll=[(62.10, "0434", 1.6), (66.80, None, 0), (93.25, "0428", 3.6), (97.50, None, 0)],
         gfx=[
-            (10.36, "tag", dict(text="GERAI KAK JAH", dur=2.4)),
-            (18.10, "sticker", dict(emoji="🔥", dur=1.3)),
+            (59.35, "tag", dict(text="KISAH HIDUP YB MENTERI", dur=2.7)),
+            (66.90, "nameplate", dict(title="YB Datuk Seri Hj. Mohamad Sabu", sub="Menteri Pertanian & Keterjaminan Makanan", dur=3.5)),
+            (89.95, "quote", dict(text="“Kita pun dulu bukan asal orang kaya.”", dur=3.3)),
         ],
-        sfx=[(18.10, "pop_long", 0.45)],
-        zoom=[(10.36, 1.0), (13.28, 1.1)],
+        sfx=[(59.30, "whoosh_hit", 0.16), (66.90, "click_select", 0.35), (97.50, "bass_rumble", 0.22)],
+        zoom=[(59.30, 1.0), (66.80, 1.08), (75.70, 1.14), (89.90, 1.04), (97.50, 1.2)],
     ),
+    # ---------------------------------------------------------------- VOICES OF THE FISHERMEN
     dict(
-        id="v_original", clip="0527", ranges=[(31.48, 33.72), (35.40, 37.40)], tighten=None,
-        caption="Tak buat yang color-color tu? Tak buat. Orang tak minat, orang nak yang original.",
-        gfx=[(36.80, "stamp", dict(text="ORIGINAL!", dur=1.2))],
-        sfx=[(36.80, "pop_hard", 0.4)],
-        zoom=[(31.48, 1.06), (35.40, 1.16)],
-    ),
-    dict(
-        id="v_bangun", clip="0528", ranges=[(5.48, 11.86), (13.26, 15.75)], tighten=None, voice_gain=1.2,
-        caption="Pukul berapa bangun pagi-pagi ni? Kau ambil orang punya? Tak. Buat sendiri? Dia buat sendiri. Subhanallah. Empat pagi bangun lah. Tahajud dulu lah.",
-        gfx=[(13.28, "bigstat", dict(bottom="PENIAGA KUIH TRADISIONAL", value="4 PAGI", top="DAH BANGUN!", dur=2.4))],
-        sfx=[(13.28, "pop_hard", 0.4)],
-        zoom=[(5.48, 1.0), (9.66, 1.1), (13.26, 1.22)],
-    ),
-    # ---------------------------------------------------------------- COMBO MADANI
-    dict(
-        id="combo", clip="0545", ranges=[(148.82, 162.20)], tighten=0.12,
-        caption="Sebentar tadi, seperti yang saya maklumkan, kita dah buat Combo Madani dengan jualan penjimatan 50% daripada harga pasaran luar. Yang asalnya RM24, tadi kita jual pada RM12.",
-        drop_words=["bahagia"],
-        broll=[(151.40, "0522", 79.0), (155.7, "0522", 87.0), (158.0, None, 0)],
+        id="aduan1", clip="0447", ranges=[(3.30, 13.40)], tighten=0.12,
+        caption="Minta Menteri tambahkan kuota subsidi untuk nelayan Bintulu.",
         gfx=[
-            (151.47, "combo", dict(title="SET COMBO MADANI", items=["Minyak masak", "Telur 1 papan", "Bawang"], dur=4.0)),
-            (154.30, "stamp", dict(text="JIMAT 50%", dur=1.9)),
-            (158.80, "price", dict(old="RM24", new="RM12", strikeAt=2.6, dur=4.3)),
+            (3.30, "tag", dict(text="SUARA NELAYAN BINTULU", dur=2.2)),
+            (9.00, "issue", dict(num="1", title="KUOTA SUBSIDI DIESEL", sub="Minta ditambah untuk nelayan Bintulu", dur=3.4)),
         ],
-        sfx=[(148.82, "whoosh_fast", 0.18), (151.47, "pop_bubble", 0.5), (154.30, "pop_hard", 0.5),
-             (161.45, "coins", 0.55)],
-        zoom=[(158.0, 1.08), (161.5, 1.2)],
+        sfx=[(3.30, "whoosh_cinematic_fast", 0.2), (9.00, "pop_hard", 0.4)],
+        zoom=[(3.30, 1.0), (9.0, 1.1)],
     ),
-    # ---------------------------------------------------------------- LAUNCH (happy hour)
     dict(
-        id="launch", clip="0522", ranges=[(52.55, 62.30)], tighten=0.12,
-        caption="Maka saya umumkan, harga Happy Hour Set Combo Madani bernilai RM12, bermula sekarang!",
-        gfx=[
-            (52.55, "tag", dict(text="DETIK PELANCARAN", dur=3.0)),
-            (61.10, "stamp", dict(text="HAPPY HOUR • RM12", dur=2.3, confetti=True)),
-        ],
-        sfx=[(61.10, "impact_big", 0.4), (61.25, "applause_cheer", 0.45), (61.25, "achievement", 0.3)],
-        zoom=[(52.55, 1.0), (55.0, 1.1), (61.1, 1.22)],
+        id="aduan2", clip="0448", ranges=[(15.45, 19.85)], tighten=None,
+        caption="Apabila air cetek, kita tak boleh masuk. Kita tunggu sampai air pasang.",
+        gfx=[(15.55, "issue", dict(num="2", title="KUALA CETEK", sub="Bot terpaksa tunggu air pasang", dur=4.2))],
+        sfx=[(15.55, "pop_hard", 0.4)],
+        zoom=[(15.45, 1.06), (18.25, 1.16)],
     ),
-    dict(  # reaction: people collecting their yellow bags (no speech)
-        id="react", clip="0522", ranges=[(64.6, 67.2)], tighten=None, voice_gain=0.35,
-        caption="",
-        broll=[(64.6, "0522", 81.5)],
+    dict(  # Abang Kerdee on the ground with the fishermen
+        id="padang", clip="0454", ranges=[(40.45, 43.45), (46.95, 48.55), (68.40, 70.95)], tighten=None,
+        caption="Dah lama ada isu ni? Dah lama ada isu. Kena tunggu air pasang. Dah lama dah. Berpuluh tahun dah, kan?",
+        gfx=[
+            (40.50, "tag", dict(text="TURUN PADANG BERSAMA NELAYAN", dur=2.6)),
+            (69.90, "stamp", dict(text="BERPULUH TAHUN!", dur=1.5)),
+        ],
+        sfx=[(69.90, "pop_hard", 0.4)],
+        zoom=[(40.45, 1.0), (46.95, 1.1), (68.40, 1.04), (69.90, 1.16)],
+    ),
+    dict(
+        id="aduan3", clip="0441", ranges=[(41.20, 47.15)], tighten=0.12,
+        caption="Kita tidak menolak pembangunan. Kita amat mengalu-alukan pembangunan. Tetapi haruslah pembangunan itu seimbang.",
+        gfx=[(44.85, "issue", dict(num="3", title="PEMBANGUNAN SEIMBANG", sub="Nelayan tak tolak pembangunan", dur=3.0))],
+        sfx=[(44.85, "pop_hard", 0.4)],
+        zoom=[(41.20, 1.04), (44.85, 1.14)],
+    ),
+    # ---------------------------------------------------------------- THE MINISTER RESPONDS
+    dict(
+        id="serius", clip="0449", ranges=[(107.40, 110.12)], tighten=None,
+        caption="Ini adalah aduan yang serius lah.",
+        gfx=[
+            (107.42, "tag", dict(text="RESPON YB MENTERI", dur=1.9)),
+            (109.20, "stamp", dict(text="ADUAN SERIUS", dur=1.2)),
+        ],
+        sfx=[(107.40, "whoosh_hit", 0.16), (109.20, "impact_logo", 0.42)],
+        zoom=[(107.40, 1.08), (109.20, 1.24)],
+    ),
+    dict(
+        id="kerjasama", clip="0452", ranges=[(23.70, 28.70)], tighten=0.12,
+        caption="Dan mesti ada kerjasama erat antara kerajaan federal dengan kerajaan negeri.",
+        gfx=[(24.60, "duo", dict(left="KERAJAAN PERSEKUTUAN", right="KERAJAAN NEGERI", emoji="\U0001F91D", dur=4.0))],
+        sfx=[(23.70, "reporters_flash", 0.14), (24.60, "correct", 0.3)],
+        zoom=[(23.70, 1.0), (26.6, 1.1)],
+    ),
+    dict(  # the minister's own tilapia ponds – makes the aquaculture offer concrete
+        id="tilapia", clip="0449", ranges=[(144.40, 146.45), (150.68, 152.95), (155.42, 158.25)], tighten=0.12,
+        caption="Di rumah saya, kurami dengan tilapia. Saya harvest, dah kali yang ke-6. 1,200 ekor dalam satu kolam.",
+        gfx=[
+            (144.45, "tag", dict(text="\U0001F41F KOLAM DI RUMAH YB MENTERI", dur=2.2)),
+            (155.50, "bigstat", dict(bottom="SATU KOLAM", value="1,200", top="EKOR TILAPIA", dur=2.6)),
+        ],
+        sfx=[(155.50, "coin_win", 0.3), (155.55, "pop_hard", 0.35)],
+        zoom=[(144.40, 1.04), (155.42, 1.16)],
+    ),
+    dict(
+        id="bioflok", clip="0449", ranges=[(193.90, 195.70), (196.60, 203.50)], tighten=0.12,
+        caption="Siapa yang ada tanah, atau dia boleh dapat tanah, maka kita boleh bimbing untuk membuat ternakan bioflok.",
+        drop_words=["mereka", "orang", "ni"],
+        gfx=[(199.40, "headline", dict(kicker="PELUANG NELAYAN DARAT", text="TERNAKAN IKAN BIOFLOK", hi=["BIOFLOK"], dur=4.0))],
+        sfx=[(199.40, "positive", 0.3)],
+        zoom=[(193.90, 1.04), (199.40, 1.14)],
+    ),
+    # ---------------------------------------------------------------- LIGHT MOMENT + MONTAGE
+    dict(
+        id="nasilemak", clip="0430", ranges=[(1.15, 2.10), (4.75, 9.65)], tighten=0.12,
+        caption="Bukan roti tadi? Ikan masin? Ikan masin. Nasi lemak Sarawak, mesti ada ikan masin.",
+        broll=[(1.15, "0429", 5.0), (6.20, None, 0)],
+        gfx=[
+            (1.20, "tag", dict(text="SARAPAN BERSAMA NELAYAN", dur=2.6)),
+            (8.90, "sticker", dict(emoji="\U0001F60B", dur=1.2)),
+        ],
+        sfx=[(1.15, "whoosh_cinematic_fast", 0.2), (8.90, "pop_bubble", 0.55)],
+    ),
+    dict(
+        id="fama", clip="0459", ranges=[(8.05, 10.25)], tighten=None,
+        caption="Usahawan FAMA, usahawan FAMA. Pasar Tani.",
+        gfx=[],
         sfx=[],
+        zoom=[(8.05, 1.06)],
     ),
-    # ---------------------------------------------------------------- SARA
-    dict(
-        id="sara", clip="0545", ranges=[(237.33, 242.86), (248.86, 264.12)], tighten=0.12,
-        caption="Bermula 1 Januari, sebagaimana diumumkan oleh YAB Perdana Menteri dalam bajet baru ini, SARA itu sendiri boleh digunakan untuk pembelian di Jualan Agro Madani. Dia bukan sahaja memberi keuntungan kepada pengguna, tapi juga kepada pengeluar dan usahawan. Harga yang kita tawarkan sehingga 30%.",
-        broll=[(248.86, "0524", 0.4), (253.18, "0523", 232.0), (257.2, "0529", 1.0), (259.85, None, 0)],
-        gfx=[
-            (237.62, "calendar", dict(day="1", month="JANUARI", year="2027", dur=4.6)),
-            (248.92, "sara", dict(title="SARA", sub="Boleh guna di Jualan Agro Madani", dur=4.2)),
-            (255.60, "checklist", dict(items=[["Pengguna", 256.00], ["Pengeluar", 257.38], ["Usahawan", 258.82]], dur=4.2)),
-            (261.80, "bigstat", dict(top="LEBIH MURAH", value="30%", bottom="SEHINGGA", dur=2.6)),
-        ],
-        sfx=[(237.33, "whoosh_fast", 0.18), (237.62, "pop_long", 0.45), (248.92, "correct", 0.35),
-             (256.00, "click_ui", 0.6), (257.38, "click_ui", 0.6), (258.82, "click_ui", 0.6),
-             (261.80, "impact_logo", 0.45)],
-        zoom=[(259.85, 1.06), (262.6, 1.22)],
+    dict(  # music-led montage, location sound low
+        id="montage", clip="0460", ranges=[(0.30, 6.70)], tighten=None, voice_gain=0.3,
+        caption="",
+        broll=[(0.30, "0450", 2.4), (2.30, "0453", 18.2), (4.30, None, 0)],
+        gfx=[],
+        sfx=[(0.30, "shutter_hard", 0.4), (2.30, "shutter_hard", 0.4), (4.30, "applause_medium", 0.14)],
     ),
-    # ---------------------------------------------------------------- SUPER EL NINO
+    # ---------------------------------------------------------------- CLOSER
     dict(
-        id="elnino", clip="0545",
-        ranges=[(285.10, 298.40), (306.95, 311.95), (323.55, 324.76), (332.78, 334.72), (370.70, 377.60)],
-        tighten=0.12,
-        caption="Baru-baru ini Jabatan Kaji Cuaca Malaysia telah mewar-warkan bahawa bermula November tahun ini, seluruh dunia akan mengalami satu fenomena yang namanya Super El Nino. Bila kepanasan yang melampau ni, banyak tanaman yang tak menjadi. Jadi apa yang FAMA dah buat? Kami telah mewujudkan satu task force. Bagi pihak FAMA, kami dah bersedia untuk penyediaan bekalan makanan sekurang-kurangnya 3 bulan.",
-        broll=[(306.95, "0540", 86.0), (309.30, "0529", 24.0), (323.55, None, 0), (370.70, "0523", 88.0), (374.6, "0528", 28.0)],
-        gfx=[
-            (297.40, "warning", dict(text="SUPER EL NIÑO", sub="Bermula November 2026", dur=3.4)),
-            (306.95, "heat", dict(dur=5.0)),
-            (323.55, "question", dict(text="APA FAMA DAH BUAT?", dur=1.3)),
-            (333.80, "tag", dict(text="✓ TASK FORCE DIBENTUK", dur=1.6)),
-            (375.80, "bigstat", dict(top="BEKALAN MAKANAN", value="3 BULAN", bottom="SEKURANG-KURANGNYA", dur=2.6)),
-        ],
-        sfx=[(285.10, "whoosh_fast", 0.18), (297.40, "impact_logo", 0.35), (333.80, "pop_hard", 0.45), (375.80, "impact_logo", 0.4), (376.0, "positive", 0.3)],
-        zoom=[(285.10, 1.0), (291.9, 1.1), (297.4, 1.2), (298.2, 1.0), (323.55, 1.18), (332.78, 1.06)],
-    ),
-    dict(
-        id="outro", clip="0545", ranges=[(408.30, 412.40)], tighten=None,
-        caption="Baik, terima kasih.",
-        gfx=[(409.40, "endcard", dict(line1="Mulai 1 Januari 2027", line2="SARA boleh guna di Jualan Agro Madani", cta="Kongsi dengan keluarga & kawan!", dur=3.0))],
-        sfx=[(409.6, "positive", 0.3)],
-        zoom=[(408.30, 1.0)],
+        id="outro", clip="0451", ranges=[(64.45, 75.25)], tighten=0.12,
+        caption="Apa yang mereka memohon, tidaklah luar biasa. Mohon perkara yang amat perlu kepada nelayan.",
+        gfx=[(72.30, "endcard", dict(line1="Himpunan Semarak Tani Nelayan Bintulu", line2="Suara nelayan didengar",
+                                     cta="Kongsi video ni!", dur=3.4))],
+        sfx=[(72.30, "positive", 0.28)],
+        zoom=[(64.45, 1.0), (70.90, 1.12)],
     ),
 ]

@@ -1,4 +1,7 @@
-# Lawatan FAMA – Pasar Tani Kekal Simpang 4 (Remotion edit)
+# Himpunan Semarak Tani Nelayan Bintulu bersama YB Menteri KPKM (Remotion edit)
+
+Storyboard, VO script and hook options: `docs/STORYBOARD.md`.
+(The earlier FAMA Pasar Tani Simpang 4 edit lives in git history, commit 7bb6aa3.)
 
 Vertical 1080×1920 / 30 fps short for TikTok & Instagram Reels, built with Remotion.
 
@@ -21,7 +24,7 @@ npm run preview       # half-res preview render -> out/preview.mp4
 npm run render        # full-res final -> out/final.mp4
 ```
 
-Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (too large).
+Raw footage (39 DJI clips, symlinked by short id as `/home/user/rawl/0422.MP4` … `0460.MP4`; run build with `RAW_DIR=/home/user/rawl`) and `public/footage/` are not committed (too large).
 
 ## Layout rules
 - Safe area: x 60–940, y 230–1480 (TikTok + IG Reels UI clear).
@@ -29,5 +32,11 @@ Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (to
 - Music sits ~-22 dB under speech and rises in gaps.
 
 ## Assets
-- SFX & music: Mixkit (free licence, commercial use, no attribution required).
+- SFX & music: Mixkit (free licence, commercial use, no attribution required). Music: "Motivating Mornings".
 - Fonts: Montserrat, Anton (SIL Open Font Licence), bundled in `public/fonts`.
+
+## Fetching footage from a shared Google Drive folder
+- List files: `https://drive.google.com/embeddedfolderview?id=<folderId>` (parse `entry-<fileId>` + title).
+- Download: `https://drive.usercontent.google.com/download?id=<fileId>&export=download&confirm=t`.
+- When looping over clips in a shell `while read` loop, run ffmpeg/transcribe with `</dev/null`
+  or ffmpeg swallows the loop's stdin and clips get skipped.
