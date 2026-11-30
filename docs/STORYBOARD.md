@@ -40,7 +40,7 @@
 | 1:23–1:28 | 0452 (sidang media, Pengerusi di sisi Menteri) | End card: "HIMPUNAN SEMARAK TANI NELAYAN BINTULU · BERSAMA YB MENTERI & PENGERUSI FAMA · ➦ Kongsi video ni!" | VO, kamera wartawan, chime, fade |
 | 1:28–1:33 | Logo Abang Kerdee · Pejabat Pengerusi FAMA | – | Logo impact, muzik fade |
 
-**Susun atur:** grafik & kapsyen dalam safe zone TikTok/IG (x 60–940, y 230–1480 pada 1080×1920). Pengesanan muka mengalihkan grafik/kapsyen supaya muka tidak ditutup. Muzik "Motivating Mornings" (Mixkit) ~15 dB di bawah VO, naik dalam montaj. Audio akhir -14 LUFS.
+**Susun atur:** grafik & kapsyen dalam safe zone TikTok/IG (x 60–940, y 230–1480 pada 1080×1920). Pengesanan muka mengalihkan grafik/kapsyen supaya muka tidak ditutup. Muzik: trek asli bergaya sape Sarawak, 118 BPM (sape pentatonik, tawak gong, ketukan buluh, kick & bass), digubah khas, bebas hak cipta. Duduk ~17 dB di bawah VO, naik dalam montaj; "drop" muzik jatuh tepat pada slam "150" dalam hook. Audio akhir -14 LUFS.
 
 ---
 

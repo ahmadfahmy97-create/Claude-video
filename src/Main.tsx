@@ -18,7 +18,10 @@ type Zoom = {start: number; scale: number; piece: string; ox?: number; oy?: numb
 const zooms = timeline.zooms as Zoom[];
 const pieces = timeline.pieces as {id: string; start: number; end: number}[];
 
-const MUSIC = 'music/m33.mp3'; // Mixkit "Motivating Mornings"
+// Original Sarawak-style sape track composed by scripts/compose_sape.py (copyright-free).
+const MUSIC = 'music/sape_rancak.mp3';
+// The track's beat drops at 4.07 s; trim so the drop lands on the hook's "150" slam (3.37 s).
+const MUSIC_TRIM_FRAMES = 21;
 // Closing logo sting (landscape 1920x1080, 5 s, no audio) appended after the edit.
 export const CLOSING_FRAMES = 150;
 const MAIN_FRAMES = timeline.durationInFrames;
@@ -108,7 +111,7 @@ const musicVolume = (frame: number, fps: number, total: number) => {
   }
   const piece = pieces.find((p) => t >= p.start && t < p.end)?.id;
   const open = piece?.startsWith('montage') ? 0.36 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
-  const under = 0.075; // music sits ~-22 dB under the voice
+  const under = 0.065; // music sits ~-24 dB under the voice (sape is mid-heavy, keep speech clear)
   let v = interpolate(d, [0, 0.35], [under, open], {extrapolateRight: 'clamp'});
   v *= interpolate(frame, [0, 12], [0.6, 1], {extrapolateRight: 'clamp'});
   v *= interpolate(frame, [total - 75, total - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -138,7 +141,7 @@ export const Main: React.FC = () => {
         <Audio src={staticFile('sfx/impact_logo.mp3')} volume={0.4} />
       </Sequence>
 
-      <Audio src={staticFile(MUSIC)} loop volume={(f) => musicVolume(f, fps, durationInFrames)} />
+      <Audio src={staticFile(MUSIC)} trimBefore={MUSIC_TRIM_FRAMES} loop volume={(f) => musicVolume(f, fps, durationInFrames)} />
       {(timeline.sfx as {name: string; start: number; volume: number}[]).map((s, i) => (
         <Sequence key={`s${i}`} from={Math.round(s.start * fps)} durationInFrames={fps * 6} layout="none">
           <Audio src={staticFile(`sfx/${s.name}.mp3`)} volume={s.volume} />
