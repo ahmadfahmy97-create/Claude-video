@@ -1278,17 +1278,6 @@
    "dur": 2.2,
    "y": 290,
    "h": 80
-  },
-  {
-   "type": "endcard",
-   "start": 85.33,
-   "piece": "outro",
-   "line1": "Himpunan Semarak Tani Nelayan Bintulu",
-   "line2": "Bersama YB Menteri & Pengerusi FAMA",
-   "cta": "Kongsi video ni!",
-   "dur": 2.67,
-   "y": 440,
-   "h": 420
   }
  ],
  "sfx": [
@@ -1391,11 +1380,6 @@
    "name": "reporters_flash",
    "start": 83.033,
    "volume": 0.12
-  },
-  {
-   "name": "positive",
-   "start": 85.33,
-   "volume": 0.26
   }
  ],
  "zooms": [

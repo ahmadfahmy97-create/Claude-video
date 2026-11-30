@@ -126,9 +126,8 @@ PIECES = [
     dict(
         id="outro", clip="0452", ranges=[(0.00, 6.25)], tighten=0.12,
         caption="Dapat membantu dan sedikit menaikkan taraf nelayan di Bintulu ini.",
-        gfx=[(3.00, "endcard", dict(line1="Himpunan Semarak Tani Nelayan Bintulu", line2="Bersama YB Menteri & Pengerusi FAMA",
-                                    cta="Kongsi video ni!", dur=3.3))],
-        sfx=[(0.00, "reporters_flash", 0.12), (3.00, "positive", 0.26)],
+        gfx=[],
+        sfx=[(0.00, "reporters_flash", 0.12)],
         zoom=[(0.00, 1.0), (2.6, 1.1)],
     ),
 ]

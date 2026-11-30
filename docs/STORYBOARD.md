@@ -37,7 +37,7 @@
 | 0:58–1:05 | 0449 (Menteri di meja utama, Pengerusi di sebelah) | Tag "🐟 KOLAM DI RUMAH YB MENTERI", angka **1,200 EKOR TILAPIA** | Coin + pop |
 | 1:05–1:13 | 0449 | Headline "PELUANG NELAYAN DARAT: TERNAKAN IKAN **BIOFLOK**" | Positive chime |
 | 1:13–1:23 | 0450 @14 & @36.6 (cenderahati tepi sungai), 0456 @17 (beramah mesra), 0453 @18 (foto kumpulan), 0460 @1.6 (salam) | Tag "PENYERAHAN CENDERAHATI" | **Muzik sahaja**, 2× shutter, tepukan lembut |
-| 1:23–1:28 | 0452 (sidang media, Pengerusi di sisi Menteri) | End card: "HIMPUNAN SEMARAK TANI NELAYAN BINTULU · BERSAMA YB MENTERI & PENGERUSI FAMA · ➦ Kongsi video ni!" | VO, kamera wartawan, chime, fade |
+| 1:23–1:28 | 0452 (sidang media, Pengerusi di sisi Menteri) | Kapsyen sahaja (end card hijau dibuang) | VO, kamera wartawan, fade |
 | 1:28–1:33 | Logo Abang Kerdee · Pejabat Pengerusi FAMA | – | Logo impact, muzik fade |
 
 **Susun atur:** grafik & kapsyen dalam safe zone TikTok/IG (x 60–940, y 230–1480 pada 1080×1920). Pengesanan muka mengalihkan grafik/kapsyen supaya muka tidak ditutup. Muzik: trek asli bergaya sape Sarawak, 118 BPM (sape pentatonik, tawak gong, ketukan buluh, kick & bass), digubah khas, bebas hak cipta. Duduk ~17 dB di bawah VO, naik dalam montaj; "drop" muzik jatuh tepat pada slam "150" dalam hook. Audio akhir -14 LUFS.
