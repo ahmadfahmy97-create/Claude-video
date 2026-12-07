@@ -1,101 +1,53 @@
 {
  "clip": "vo4",
- "duration": 6.672,
+ "duration": 2.72,
  "segments": [
   {
    "start": 0.0,
-   "end": 6.4,
-   "text": "Dari ladang ke kilang, hingga ke pasaran. FAMA terus memperkukuh rantai bekalan agromakanan di Sarawak.",
+   "end": 2.3,
+   "text": "Dari ladang, ke kilang, hingga ke pasaran.",
    "words": [
     {
      "w": " Dari",
      "s": 0.0,
      "e": 0.66,
-     "p": 0.935
+     "p": 0.884
     },
     {
-     "w": " ladang",
+     "w": " ladang,",
      "s": 0.66,
      "e": 0.96,
-     "p": 0.883
+     "p": 0.919
     },
     {
      "w": " ke",
-     "s": 0.96,
+     "s": 1.06,
      "e": 1.08,
-     "p": 0.992
+     "p": 0.982
     },
     {
      "w": " kilang,",
      "s": 1.08,
      "e": 1.4,
-     "p": 0.963
+     "p": 0.664
     },
     {
      "w": " hingga",
-     "s": 1.48,
-     "e": 1.7,
-     "p": 0.993
+     "s": 1.46,
+     "e": 1.72,
+     "p": 0.999
     },
     {
      "w": " ke",
-     "s": 1.7,
+     "s": 1.72,
      "e": 1.84,
-     "p": 0.991
+     "p": 0.987
     },
     {
      "w": " pasaran.",
      "s": 1.84,
-     "e": 2.32,
-     "p": 0.39
-    },
-    {
-     "w": " FAMA",
-     "s": 2.84,
-     "e": 3.52,
-     "p": 0.289
-    },
-    {
-     "w": " terus",
-     "s": 3.52,
-     "e": 3.8,
-     "p": 0.976
-    },
-    {
-     "w": " memperkukuh",
-     "s": 3.8,
-     "e": 4.48,
-     "p": 0.745
-    },
-    {
-     "w": " rantai",
-     "s": 4.48,
-     "e": 4.84,
-     "p": 0.953
-    },
-    {
-     "w": " bekalan",
-     "s": 4.84,
-     "e": 5.22,
-     "p": 0.966
-    },
-    {
-     "w": " agromakanan",
-     "s": 5.22,
-     "e": 5.88,
-     "p": 0.925
-    },
-    {
-     "w": " di",
-     "s": 5.88,
-     "e": 6.04,
-     "p": 0.973
-    },
-    {
-     "w": " Sarawak.",
-     "s": 6.04,
-     "e": 6.4,
-     "p": 0.669
+     "e": 2.3,
+     "p": 0.421
     }
    ]
   }

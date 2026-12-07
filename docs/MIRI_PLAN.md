@@ -1,11 +1,11 @@
 # Jelajah Semarak Tani Menteri KPKM – Ning Plantation, Sungai Tukau, Miri (1 Dis 2026)
-Video sorotan 9:16 · 1080×1920 · 30 fps · **1:51** (1:46 suntingan + 0:05 logo Pejabat Pengerusi FAMA)
+Video sorotan 9:16 · 1080×1920 · 30 fps · **1:49** (1:44 suntingan + 0:05 logo Pejabat Pengerusi FAMA)
 
 > Nota fakta (disahkan daripada rakaman): banner majlis = *Majlis Penyerahan Input Pertanian Pengusaha Nanas Zon Utara sempena Jelajah Semarak Tani Negeri Sarawak, 1 Disember 2026, Sungai Tukau, Miri*. Cek replika: *Insentif Input Pertanian* RM92,500 & RM175,750 (ada juga RM18,500 dalam _0478). Menteri sebut ladang "lebih daripada 300 ekar", ~80 pekerja, kilang nanas dalam pembinaan. Sila semak semula nama/gelaran sebelum siar.
 
 ---
 
-## 1. Skrip Voiceover + Susunan Penuh (0:00 – 1:51)
+## 1. Skrip Voiceover + Susunan Penuh (0:00 – 1:49)
 
 | Masa | Babak | Audio (VO / Soundbite) | Visual (klip) |
 |---|---|---|---|
@@ -21,8 +21,8 @@ Video sorotan 9:16 · 1080×1920 · 30 fps · **1:51** (1:46 suntingan + 0:05 lo
 | 1:10–1:18 | Pekerjaan | SOUNDBITE (_0483 @101s): *"…melahirkan pekerjaan kepada penduduk-penduduk di sini. 80. Lebih kurang 80 lebihlah."* | Menteri → B-roll pekerja/traktor (_0471) → Menteri |
 | 1:18–1:23 | Komuniti | SOUNDBITE (_0483 @139s): *"Kita harap penduduk-penduduk di sekitar boleh datang belajar daripada penjagaan nanas di sini."* | Menteri → walkabout (_0473) |
 | 1:23–1:34 | Eksport | SOUNDBITE (_0483 @250s): *"Kebelakangan ini DOSM melaporkan nilai eksport kita meningkat. Terutama sekali nanas, durian, sarang burung, kopi… Ini yang menggembirakan kita."* | Menteri → slaid "SG1 Centre of Excellence" di bilik taklimat (_0490) |
-| 1:34–1:46 | **PENUTUP** | **VO4:** "Dari ladang, ke kilang, hingga ke pasaran. FAMA terus memperkukuh rantaian bekalan agromakanan di Sarawak." | Foto kumpulan (_0479), ladang (_0465, _0464), dewan di tengah ladang (_0461) |
-| 1:46–1:51 | Logo | Impak logo | Logo *Abang Kerdee – Pejabat Pengerusi FAMA* |
+| 1:34–1:44 | **PENUTUP** | **VO4:** "Dari ladang, ke kilang, hingga ke pasaran." | Foto kumpulan (_0479), ladang (_0465), dewan di tengah ladang (_0461) |
+| 1:44–1:49 | Logo | Impak logo | Logo *Abang Kerdee – Pejabat Pengerusi FAMA* |
 
 **Nada bacaan VO:** berwibawa tapi mesra; tempo sederhana-laju (~150 patah/minit), senyum dalam suara, tekan perkataan **SG1 / Sarawak Gold / FAMA / pasaran**.
 
@@ -69,7 +69,7 @@ python3 scripts/vo_tts.py --align-only && python3 scripts/build.py --skip-video 
 | 1:25 | Tag | 📈 NILAI EKSPORT AGRO MENINGKAT |
 | 1:27 | Senarai | EKSPORT UTAMA: ✓ Nanas ✓ Durian ✓ Sarang burung ✓ Kopi |
 | 1:34 | Infografik | 🌱 LADANG → 🏭 KILANG → 🛒 PASARAN |
-| 1:40 | Kad akhir | JELAJAH SEMARAK TANI • SARAWAK · **DARI LADANG KE PASARAN** · ➦ Kongsi & sokong produk tani tempatan! |
+| 1:38 | Kad akhir | JELAJAH SEMARAK TANI • SARAWAK · **DARI LADANG KE PASARAN** · ➦ Kongsi & sokong produk tani tempatan! |
 | sepanjang | Kapsyen | Sari kata perkataan demi perkataan (kuning = perkataan sedang disebut) |
 
 Semua teks dalam zon selamat TikTok/IG (x 60–940, y 230–1480) dan dialihkan automatik supaya tidak menutup muka (pengesanan muka YuNet).

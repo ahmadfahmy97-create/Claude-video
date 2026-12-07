@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 3182,
+ "durationInFrames": 3122,
  "captions": [
   {
    "start": 0.06,
@@ -1250,7 +1250,7 @@
   },
   {
    "start": 93.867,
-   "end": 94.827,
+   "end": 94.927,
    "words": [
     {
      "text": "Dari",
@@ -1266,13 +1266,13 @@
    "y": 1400
   },
   {
-   "start": 94.827,
-   "end": 95.347,
+   "start": 94.927,
+   "end": 95.327,
    "words": [
     {
      "text": "ke",
-     "start": 94.827,
-     "end": 94.947
+     "start": 94.927,
+     "end": 95.007
     },
     {
      "text": "kilang,",
@@ -1283,87 +1283,26 @@
    "y": 1400
   },
   {
-   "start": 95.347,
-   "end": 96.437,
+   "start": 95.327,
+   "end": 96.417,
    "words": [
     {
      "text": "hingga",
-     "start": 95.347,
-     "end": 95.567
+     "start": 95.327,
+     "end": 95.587
     },
     {
      "text": "ke",
-     "start": 95.567,
+     "start": 95.587,
      "end": 95.707
     },
     {
      "text": "pasaran.",
      "start": 95.707,
-     "end": 96.187
+     "end": 96.167
     }
    ],
    "y": 1400
-  },
-  {
-   "start": 96.707,
-   "end": 98.347,
-   "words": [
-    {
-     "text": "FAMA",
-     "start": 96.707,
-     "end": 97.387
-    },
-    {
-     "text": "terus",
-     "start": 97.387,
-     "end": 97.667
-    },
-    {
-     "text": "memperkukuh",
-     "start": 97.667,
-     "end": 98.347
-    }
-   ],
-   "y": 1300
-  },
-  {
-   "start": 98.347,
-   "end": 99.747,
-   "words": [
-    {
-     "text": "rantaian",
-     "start": 98.347,
-     "end": 98.707
-    },
-    {
-     "text": "bekalan",
-     "start": 98.707,
-     "end": 99.087
-    },
-    {
-     "text": "agromakanan",
-     "start": 99.087,
-     "end": 99.747
-    }
-   ],
-   "y": 1300
-  },
-  {
-   "start": 99.747,
-   "end": 100.517,
-   "words": [
-    {
-     "text": "di",
-     "start": 99.747,
-     "end": 99.907
-    },
-    {
-     "text": "Sarawak.",
-     "start": 99.907,
-     "end": 100.267
-    }
-   ],
-   "y": 1300
   }
  ],
  "speech": [
@@ -1401,11 +1340,7 @@
   ],
   [
    65.17,
-   96.187
-  ],
-  [
-   96.707,
-   100.267
+   96.167
   ]
  ],
  "gfx": [
@@ -1643,12 +1578,12 @@
   },
   {
    "type": "endcard",
-   "start": 99.867,
+   "start": 98.467,
    "piece": "close",
    "line1": "Jelajah Semarak Tani • Sarawak",
    "line2": "Dari ladang ke pasaran",
    "cta": "Kongsi & sokong produk tani tempatan!",
-   "dur": 6.2,
+   "dur": 5.6,
    "y": 1000,
    "h": 420
   }
@@ -1796,7 +1731,7 @@
   },
   {
    "name": "positive",
-   "start": 99.867,
+   "start": 98.467,
    "volume": 0.3
   }
  ],
@@ -2025,8 +1960,7 @@
   91.433,
   93.667,
   96.067,
-  98.667,
-  101.067
+  98.467
  ],
  "pieces": [
   {
@@ -2092,7 +2026,7 @@
   {
    "id": "close",
    "start": 93.66666666666667,
-   "end": 106.06666666666666
+   "end": 104.06666666666666
   }
  ],
  "vo": [

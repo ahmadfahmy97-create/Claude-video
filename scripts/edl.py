@@ -29,8 +29,8 @@ VO = {
         tts="dalam majlis yang sama,|insentif input pertanian diserahkan kepada pengusaha nanas zon utara.",
     ),
     "vo4": dict(
-        text="Dari ladang, ke kilang, hingga ke pasaran. FAMA terus memperkukuh rantaian bekalan agromakanan di Sarawak.",
-        tts="dari ladang, ke kilang, hingga ke pasaran.|fama terus memperkukuh rantaian bekalan agromakanan di sarawak.",
+        text="Dari ladang, ke kilang, hingga ke pasaran.",
+        tts="dari ladang, ke kilang, hingga ke pasaran.",
     ),
 }
 
@@ -138,9 +138,9 @@ PIECES = [
     # ------------------------------------------------------------------ 8. CLOSE (VO4)
     dict(
         id="close", vo="vo4", vo_at=0.2, nat=0.30,
-        shots=[("0479", 10.5, 2.4), ("0465", 60.0, 2.6), ("0464", 84.0, 2.4), ("0461", 56.0, 5.0)],
+        shots=[("0479", 10.5, 2.4), ("0465", 60.0, 2.4), ("0461", 56.0, 5.6)],
         gfx=[(0.3, "journey", dict(steps=["LADANG", "KILANG", "PASARAN"], at=[0.3, 1.25, 2.3], dur=4.4)),
-             (6.2, "endcard", dict(line1="Jelajah Semarak Tani • Sarawak", line2="Dari ladang ke pasaran", cta="Kongsi & sokong produk tani tempatan!", dur=6.2))],
-        sfx=[(0.3, "pop_whoosh", 0.35), (1.25, "pop_whoosh", 0.35), (2.3, "pop_whoosh", 0.35), (6.2, "positive", 0.3)],
+             (4.8, "endcard", dict(line1="Jelajah Semarak Tani • Sarawak", line2="Dari ladang ke pasaran", cta="Kongsi & sokong produk tani tempatan!", dur=6.2))],
+        sfx=[(0.3, "pop_whoosh", 0.35), (1.25, "pop_whoosh", 0.35), (2.3, "pop_whoosh", 0.35), (4.8, "positive", 0.3)],
     ),
 ]
