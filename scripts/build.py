@@ -325,6 +325,10 @@ for po in pieces_out:
         props = dict(props)
         if typ == "checklist":
             props["items"] = [[name, round(to_out(tt), 3)] for name, tt in props["items"]]
+        if typ == "campaign":
+            props["prices"] = [[name, round(to_out(tt), 3)] for name, tt in props["prices"]]
+            if "noteAt" in props:
+                props["noteAt"] = round(to_out(props["noteAt"]), 3)
         g = dict(type=typ, start=round(to_out(t), 3), piece=p["id"], **props)
         # never spill into the next section
         spill = {"bigstat": 0.5, "stamp": 0.6, "sticker": 0.7}.get(typ, 0.0)  # let the big number breathe over the cut

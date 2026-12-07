@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, interpolate, random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ANTON, C, CX, MONT, SAFE, SAFE_W, stroke} from './theme';
 
 type G = {type: string; start: number; dur: number; y?: number; [k: string]: any};
@@ -401,7 +401,7 @@ const Checklist: React.FC<{g: G}> = ({g}) => {
   const {frame, fps, exit} = useAnim(g.dur);
   return (
     <Centered y={g.y ?? 420} style={{opacity: exit}}>
-      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>UNTUNG BERSAMA</div>
+      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>{g.title ?? 'UNTUNG BERSAMA'}</div>
       <div style={{display: 'flex', gap: 16, flexWrap: 'wrap', justifyContent: 'center'}}>
         {(g.items as [string, number][]).map(([name, at], i) => {
           const f = Math.round((at - g.start) * fps);
@@ -685,6 +685,149 @@ const PhotoFlash: React.FC<{g: G}> = ({g}) => {
   );
 };
 
+// ------------------------------------------------------------------ campaign reveal (full-screen cutaway: footage blurred behind the poster)
+const Campaign: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, D} = useAnim(g.dur);
+  const inS = spring({frame, fps, config: {damping: 14, stiffness: 150, mass: 0.8}});
+  const out = interpolate(frame, [D - 7, D], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const drift = interpolate(frame, [0, D], [1, 1.05]);
+  const shine = interpolate(frame, [10, 30], [-120, 220], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const W = 620; // poster 853x1280 -> 620x930, inside the safe band
+  const prices: [string, number][] = g.prices ?? [];
+  return (
+    <AbsoluteFill style={{opacity: out}}>
+      <AbsoluteFill
+        style={{
+          backdropFilter: 'blur(26px) saturate(1.2)',
+          WebkitBackdropFilter: 'blur(26px) saturate(1.2)',
+          background: 'radial-gradient(ellipse at 50% 40%, rgba(6,78,59,0.35), rgba(6,78,59,0.85))',
+          opacity: interpolate(frame, [0, 6], [0, 1], {extrapolateRight: 'clamp'}),
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          left: CX - W / 2,
+          top: 250,
+          width: W,
+          height: (W * 1280) / 853,
+          borderRadius: 26,
+          overflow: 'hidden',
+          border: '6px solid white',
+          boxShadow: '0 30px 80px rgba(0,0,0,0.6)',
+          transform: `translateY(${interpolate(inS, [0, 1], [1400, 0])}px) rotate(${interpolate(inS, [0, 1], [14, -2])}deg) scale(${drift})`,
+        }}
+      >
+        <Img src={staticFile('campaign/super_jimat.jpg')} style={{width: '100%', height: '100%'}} />
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            bottom: 0,
+            left: `${shine}%`,
+            width: '35%',
+            background: 'linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,0.55), rgba(255,255,255,0))',
+            transform: 'skewX(-18deg)',
+          }}
+        />
+      </div>
+      <div style={{position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: 1250, display: 'flex', justifyContent: 'center', gap: 22}}>
+        {prices.map(([p, at], i) => {
+          const f = Math.round((at - g.start) * fps);
+          const s = spring({frame: frame - f, fps, config: {damping: 8, stiffness: 300, mass: 0.5}});
+          return (
+            <div
+              key={i}
+              style={{
+                fontFamily: ANTON,
+                fontSize: 96,
+                lineHeight: 1.1,
+                color: 'white',
+                background: C.red,
+                border: `6px solid ${C.yellow}`,
+                borderRadius: 22,
+                padding: '0 24px',
+                boxShadow: '0 14px 30px rgba(0,0,0,0.5)',
+                transform: `scale(${interpolate(s, [0, 1], [2.2, 1])}) rotate(${i % 2 ? 4 : -4}deg)`,
+                opacity: interpolate(s, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'}),
+              }}
+            >
+              {p}
+            </div>
+          );
+        })}
+      </div>
+      {g.note ? (
+        <div style={{position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: 1410, textAlign: 'center', fontFamily: MONT, fontWeight: 800, fontSize: 34, color: 'white', opacity: interpolate(frame, [g.noteAt ? Math.round((g.noteAt - g.start) * fps) : 20, (g.noteAt ? Math.round((g.noteAt - g.start) * fps) : 20) + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}), ...stroke(8)}}>
+          {g.note}
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// ------------------------------------------------------------------ Selangor pioneer -> other states follow
+const Rollout: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur);
+  const badge = spring({frame, fps, config: {damping: 9, stiffness: 260, mass: 0.6}});
+  const line = interpolate(frame, [10, 34], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const n = 4;
+  return (
+    <Centered y={g.y ?? 1000} style={{opacity: exit}}>
+      <div style={{display: 'flex', alignItems: 'center', width: SAFE_W - 40}}>
+        <div
+          style={{
+            position: 'relative',
+            background: 'white',
+            borderRadius: 24,
+            padding: '10px 22px 12px',
+            border: `6px solid ${C.yellow}`,
+            boxShadow: '0 14px 34px rgba(0,0,0,0.45)',
+            transform: `scale(${interpolate(badge, [0, 1], [2.2, 1])}) rotate(-3deg)`,
+            opacity: interpolate(badge, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'}),
+            textAlign: 'center',
+            flexShrink: 0,
+          }}
+        >
+          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 24, color: 'white', background: C.red, borderRadius: 8, padding: '2px 10px', letterSpacing: 2}}>★ PERINTIS ★</div>
+          <div style={{fontFamily: ANTON, fontSize: 70, color: C.deep, lineHeight: 1.1}}>{g.lead ?? 'SELANGOR'}</div>
+        </div>
+        <div style={{flex: 1, position: 'relative', height: 120, marginLeft: 10}}>
+          <div style={{position: 'absolute', left: 0, top: 58, height: 8, width: `${line * 100}%`, backgroundImage: `repeating-linear-gradient(90deg, ${C.yellow} 0 18px, transparent 18px 30px)`, borderRadius: 4}} />
+          {Array.from({length: n}).map((_, i) => {
+            const at = 14 + i * 6;
+            const s = spring({frame: frame - at, fps, config: {damping: 9, stiffness: 280, mass: 0.5}});
+            return (
+              <div key={i} style={{position: 'absolute', left: `${((i + 1) / n) * 100 - 14}%`, top: 4, transform: `scale(${s}) translateY(${interpolate(s, [0, 1], [-40, 0])}px)`}}>
+                <Pin size={66} />
+              </div>
+            );
+          })}
+        </div>
+      </div>
+      <div
+        style={{
+          marginTop: 14,
+          fontFamily: MONT,
+          fontWeight: 900,
+          fontSize: 40,
+          color: 'white',
+          background: 'rgba(6,78,59,0.92)',
+          borderLeft: `10px solid ${C.yellow}`,
+          padding: '8px 22px',
+          borderRadius: 10,
+          opacity: interpolate(frame, [30, 38], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
+          transform: `translateY(${interpolate(frame, [30, 38], [24, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}px)`,
+          whiteSpace: 'nowrap',
+          boxShadow: '0 8px 20px rgba(0,0,0,0.35)',
+        }}
+      >
+        {g.follow ?? 'Diikuti negeri & lokasi lain'}
+      </div>
+    </Centered>
+  );
+};
+
 export const Graphic: React.FC<{g: G}> = ({g}) => {
   switch (g.type) {
     case 'headline':
@@ -719,6 +862,10 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Chapter g={g} />;
     case 'lowerthird':
       return <LowerThird g={g} />;
+    case 'campaign':
+      return <Campaign g={g} />;
+    case 'rollout':
+      return <Rollout g={g} />;
     case 'photo':
       return <PhotoFlash g={g} />;
     case 'endcard':

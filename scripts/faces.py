@@ -111,7 +111,7 @@ SIZES = {  # height, candidate centre ys (inside the 230..1480 safe band)
     "price": (280, [980, 420, 1100]),
     "calendar": (340, [960, 420, 1060]),
     "sara": (240, [980, 400, 1100]),
-    "checklist": (150, [1060, 380, 980]),
+    "checklist": (170, [1080, 1000, 380]),
     "warning": (290, [980, 410, 1080]),
     "question": (240, [400, 980]),
     "endcard": (420, [1000, 1080, 440]),
@@ -120,13 +120,16 @@ SIZES = {  # height, candidate centre ys (inside the 230..1480 safe band)
     "sticker": (180, [1020, 420, 640]),
     "chapter": (230, [400, 1000, 1100]),
     "lowerthird": (150, [1180, 1080, 330]),
+    "rollout": (240, [1020, 1120, 420]),
 }
 placed = []
 for g in tl["gfx"]:
     if g["type"] not in SIZES:
         continue
     h, ys = SIZES[g["type"]]
-    if g.get("over"):
+    if g.get("fixY"):  # manual override where the detector misses a face (caps, profiles)
+        g["y"] = g["fixY"]
+    elif g.get("over"):
         base = next(q for q in reversed(placed) if q["type"] == "combo")
         g["y"] = base["y"] + 150
     else:
