@@ -1,0 +1,37 @@
+{
+ "clip": "0826_38",
+ "duration": 10.981625,
+ "segments": [
+  {
+   "start": 3.4,
+   "end": 9.84,
+   "text": "Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 3.4,
+     "e": 4.8,
+     "p": 0.533
+    },
+    {
+     "w": " kasih",
+     "s": 4.8,
+     "e": 6.2,
+     "p": 0.997
+    },
+    {
+     "w": " kerana",
+     "s": 6.2,
+     "e": 6.6,
+     "p": 0.745
+    },
+    {
+     "w": " menonton!",
+     "s": 6.6,
+     "e": 9.84,
+     "p": 0.968
+    }
+   ]
+  }
+ ]
+}

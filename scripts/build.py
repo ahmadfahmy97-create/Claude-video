@@ -15,15 +15,21 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
-from edl import PIECES  # noqa: E402
+import importlib  # noqa: E402
+_edl = importlib.import_module(os.environ.get("EDL", "edl"))
+PIECES = _edl.PIECES
+META = getattr(_edl, "META", {})
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.environ.get("RAW_DIR", "/home/user/raw")
 WORK = os.environ.get("WORK_DIR", "/home/user/work")
+TRANSCRIPTS = os.environ.get("TRANSCRIPTS", "transcripts")
+TIMELINE_OUT = os.environ.get("TIMELINE_OUT", "src/timeline.json")
+FOOTAGE_OUT = os.environ.get("FOOTAGE_OUT", "public/footage/base.mp4")
 FPS = 30
 SR = 48000
 os.makedirs(WORK, exist_ok=True)
-os.makedirs(f"{ROOT}/public/footage", exist_ok=True)
+os.makedirs(os.path.dirname(f"{ROOT}/{os.environ.get('FOOTAGE_OUT', 'public/footage/base.mp4')}"), exist_ok=True)
 SKIP_VIDEO = "--skip-video" in sys.argv
 
 # ------------------------------------------------------------------ audio helpers
@@ -55,7 +61,7 @@ def band_db(x):
 
 
 def words_of(clip):
-    d = json.load(open(f"{ROOT}/transcripts/{clip}.json"))
+    d = json.load(open(f"{ROOT}/{TRANSCRIPTS}/{clip}.json"))
     return [w for s in d["segments"] for w in s["words"]]
 
 
@@ -220,8 +226,8 @@ if not SKIP_VIDEO:
             f.write(f"file '{fn}'\n")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/concat.txt",
                     "-i", f"{WORK}/voice.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-c:a", "aac", "-b:a", "256k", "-shortest", f"{ROOT}/public/footage/base.mp4"], check=True)
-    print("wrote public/footage/base.mp4")
+                    "-c:a", "aac", "-b:a", "256k", "-shortest", f"{ROOT}/{FOOTAGE_OUT}"], check=True)
+    print("wrote", FOOTAGE_OUT)
 
 # ------------------------------------------------------------------ captions
 def norm_tok(t):
@@ -313,7 +319,7 @@ for s, e in speech:
 gfx, sfx, zooms, pieces_meta = [], [], [], []
 for po in pieces_out:
     p, to_out = po["p"], po["to_out"]
-    pieces_meta.append(dict(id=p["id"], start=po["start"] / FPS, end=po["end"] / FPS))
+    pieces_meta.append(dict(id=p["id"], start=po["start"] / FPS, end=po["end"] / FPS, flash=p.get("flash", True)))
     pg = []
     for (t, typ, props) in p.get("gfx", []):
         props = dict(props)
@@ -327,7 +333,7 @@ for po in pieces_out:
     pg.sort(key=lambda g: g["start"])
     # a new box graphic replaces the previous one (a stamp may sit on top of a combo card)
     for a, b in zip(pg, pg[1:]):
-        if a["type"] in ("heat",) or b["type"] in ("heat",):
+        if a["type"] in ("heat", "photo", "location") or b["type"] in ("heat", "photo", "lowerthird"):
             continue
         if a["type"] == "combo" and b["type"] == "stamp":
             b["over"] = True
@@ -353,6 +359,6 @@ for (clip, src, n) in video_chunks:
 
 zooms.sort(key=lambda z: z["start"])
 json.dump(dict(fps=FPS, durationInFrames=TOTAL, captions=pages_out, speech=speech_m, gfx=gfx, sfx=sfx,
-               zooms=zooms, cuts=cuts, pieces=pieces_meta),
-          open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
-print("wrote src/timeline.json:", len(pages_out), "caption pages,", len(gfx), "graphics,", len(sfx), "sfx")
+               zooms=zooms, cuts=cuts, pieces=pieces_meta, **META),
+          open(f"{ROOT}/{TIMELINE_OUT}", "w"), ensure_ascii=False, indent=1)
+print("wrote", TIMELINE_OUT, len(pages_out), "caption pages,", len(gfx), "graphics,", len(sfx), "sfx")

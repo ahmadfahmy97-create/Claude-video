@@ -31,3 +31,15 @@ Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (to
 ## Assets
 - SFX & music: Mixkit (free licence, commercial use, no attribution required).
 - Fonts: Montserrat, Anton (SIL Open Font Licence), bundled in `public/fonts`.
+
+## Projek 2: Pasar Tani Seksyen 13, Shah Alam (komposisi `S13`)
+
+- Footage: 21 klip WhatsApp (Drive) di `/home/user/raw2`, transkrip di `transcripts/s13/`.
+- Edit: `scripts/edl_s13.py` (hook suara Pengerusi + montaj dipotong ikut beat lagu Mixkit #474, 123 BPM).
+- Skrip VO, teks skrin, kapsyen & cadangan muzik: `docs/s13_skrip_kapsyen.md`.
+
+```bash
+npm run build:s13      # footage + timeline + kedudukan grafik ikut muka
+npm run preview:s13    # -> out/s13_preview.mp4
+npm run render:s13     # -> out/s13_final.mp4 (final, belum dijalankan)
+```

@@ -10,18 +10,21 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import timeline from './timeline.json';
+import mainTimeline from './timeline.json';
 import {Captions} from './Captions';
 import {Graphic} from './Graphics';
 
 type Zoom = {start: number; scale: number; piece: string; ox?: number; oy?: number};
-const zooms = timeline.zooms as Zoom[];
-const pieces = timeline.pieces as {id: string; start: number; end: number}[];
+type Piece = {id: string; start: number; end: number; flash?: boolean};
+export type Timeline = typeof mainTimeline & {music?: {src: string; from: number; open: number; under: number; loud?: string[]}};
 
-const MUSIC = 'music/m473.mp3';
+export type EditProps = {timeline: Timeline; footage: string; music: string; musicFrom?: number};
+
 // Closing logo sting (landscape 1920x1080, 5 s, no audio) appended after the edit.
 export const CLOSING_FRAMES = 150;
-const MAIN_FRAMES = timeline.durationInFrames;
+
+const Ctx = React.createContext<{tl: Timeline; zooms: Zoom[]; pieces: Piece[]; MAIN_FRAMES: number; footage: string}>(null as any);
+const useTl = () => React.useContext(Ctx);
 
 const Closing: React.FC = () => {
   const frame = useCurrentFrame();
@@ -38,12 +41,14 @@ const Closing: React.FC = () => {
 
 const FadeToBlack: React.FC = () => {
   const frame = useCurrentFrame();
+  const {MAIN_FRAMES} = useTl();
   const o = interpolate(frame, [MAIN_FRAMES - 10, MAIN_FRAMES - 1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{backgroundColor: 'black', opacity: o}} />;
 };
 
 const useZoom = () => {
   const frame = useCurrentFrame();
+  const {zooms} = useTl();
   const {fps} = useVideoConfig();
   const t = frame / fps;
   let i = -1;
@@ -60,6 +65,7 @@ const useZoom = () => {
 
 const Footage: React.FC = () => {
   const frame = useCurrentFrame();
+  const {pieces, footage} = useTl();
   const {fps} = useVideoConfig();
   const {scale, ox, oy} = useZoom();
   // little "push" at every new section
@@ -70,7 +76,7 @@ const Footage: React.FC = () => {
   }
   return (
     <AbsoluteFill style={{transform: `scale(${scale * bump})`, transformOrigin: `${ox * 100}% ${oy * 100}%`}}>
-      <OffthreadVideo src={staticFile('footage/base.mp4')} />
+      <OffthreadVideo src={staticFile(footage)} muted={false} />
     </AbsoluteFill>
   );
 };
@@ -78,8 +84,10 @@ const Footage: React.FC = () => {
 const SectionFlash: React.FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const {pieces} = useTl();
   let o = 0;
   for (const p of pieces) {
+    if (p.flash === false) continue;
     const f0 = Math.round(p.start * fps);
     if (f0 > 0 && frame >= f0 && frame < f0 + 6) o = interpolate(frame - f0, [0, 5], [0.45, 0]);
   }
@@ -96,8 +104,10 @@ const Grade: React.FC = () => (
   />
 );
 
-const musicVolume = (frame: number, fps: number, total: number) => {
+const musicVolume = (tl: Timeline, pieces: Piece[], MAIN_FRAMES: number, frame: number, fps: number, total: number) => {
   const t = frame / fps;
+  const timeline = tl;
+  const m = tl.music;
   let d = 99;
   for (const [s, e] of timeline.speech as number[][]) {
     if (t >= s && t <= e) {
@@ -107,17 +117,23 @@ const musicVolume = (frame: number, fps: number, total: number) => {
     d = Math.min(d, Math.abs(t - s), Math.abs(t - e));
   }
   const piece = pieces.find((p) => t >= p.start && t < p.end)?.id;
-  const open = piece === 'react' ? 0.34 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
-  const under = 0.075; // music sits ~-22 dB under the voice
+  const open = m ? (frame >= MAIN_FRAMES ? m.open * 1.1 : (m.loud ?? []).includes(piece ?? '') ? m.open * 1.15 : m.open) : piece === 'react' ? 0.34 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
+  const under = m ? m.under : 0.075; // music sits ~-22 dB under the voice
   let v = interpolate(d, [0, 0.35], [under, open], {extrapolateRight: 'clamp'});
   v *= interpolate(frame, [0, 12], [0.6, 1], {extrapolateRight: 'clamp'});
   v *= interpolate(frame, [total - 75, total - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return v;
 };
 
-export const Main: React.FC = () => {
+export const Edit: React.FC<EditProps> = ({timeline, footage, music, musicFrom}) => {
   const {fps, durationInFrames} = useVideoConfig();
+  const ctx = React.useMemo(
+    () => ({tl: timeline, zooms: timeline.zooms as Zoom[], pieces: timeline.pieces as Piece[], MAIN_FRAMES: timeline.durationInFrames, footage}),
+    [timeline, footage],
+  );
+  const {MAIN_FRAMES, pieces} = ctx;
   return (
+    <Ctx.Provider value={ctx}>
     <AbsoluteFill style={{backgroundColor: 'black'}}>
       <Sequence durationInFrames={MAIN_FRAMES}>
         <Footage />
@@ -127,7 +143,7 @@ export const Main: React.FC = () => {
             <Graphic g={g} />
           </Sequence>
         ))}
-        <Captions />
+        <Captions pages={timeline.captions as any} />
         <SectionFlash />
         <FadeToBlack />
       </Sequence>
@@ -138,12 +154,15 @@ export const Main: React.FC = () => {
         <Audio src={staticFile('sfx/impact_logo.mp3')} volume={0.4} />
       </Sequence>
 
-      <Audio src={staticFile(MUSIC)} loop volume={(f) => musicVolume(f, fps, durationInFrames)} />
+      <Audio src={staticFile(music)} loop={!musicFrom} startFrom={Math.round((musicFrom ?? 0) * fps)} volume={(f) => musicVolume(timeline, pieces, MAIN_FRAMES, f, fps, durationInFrames)} />
       {(timeline.sfx as {name: string; start: number; volume: number}[]).map((s, i) => (
         <Sequence key={`s${i}`} from={Math.round(s.start * fps)} durationInFrames={fps * 6} layout="none">
           <Audio src={staticFile(`sfx/${s.name}.mp3`)} volume={s.volume} />
         </Sequence>
       ))}
     </AbsoluteFill>
+    </Ctx.Provider>
   );
 };
+
+export const Main: React.FC = () => <Edit timeline={mainTimeline as Timeline} footage="footage/base.mp4" music="music/m473.mp3" />;

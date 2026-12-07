@@ -12,15 +12,17 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL = os.environ.get("YUNET", "/home/user/models/yunet.onnx")
-CACHE = f"{ROOT}/src/faces.json"
+TL = f"{ROOT}/" + os.environ.get("TIMELINE", "src/timeline.json")
+FOOT = f"{ROOT}/" + os.environ.get("FOOTAGE", "public/footage/base.mp4")
+CACHE = os.path.join(os.path.dirname(TL), "faces.json")
 W, H, STEP = 540, 960, 3  # analyse at half res, every 3rd frame (10 fps)
 
-tl = json.load(open(f"{ROOT}/src/timeline.json"))
+tl = json.load(open(TL))
 FPS = tl["fps"]
 
-if not os.path.exists(CACHE) or os.path.getmtime(CACHE) < os.path.getmtime(f"{ROOT}/public/footage/base.mp4"):
+if not os.path.exists(CACHE) or os.path.getmtime(CACHE) < os.path.getmtime(FOOT):
     det = cv2.FaceDetectorYN.create(MODEL, "", (W, H), 0.55)
-    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", f"{ROOT}/public/footage/base.mp4", "-vf",
+    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-i", FOOT, "-vf",
                              f"select='not(mod(n\\,{STEP}))',scale={W}:{H}", "-vsync", "0", "-f", "rawvideo",
                              "-pix_fmt", "bgr24", "-"], stdout=subprocess.PIPE)
     faces = []
@@ -116,6 +118,8 @@ SIZES = {  # height, candidate centre ys (inside the 230..1480 safe band)
     "location": (110, [300, 1080]),
     "tag": (80, [290, 1080]),
     "sticker": (180, [1020, 420, 640]),
+    "chapter": (230, [400, 1000, 1100]),
+    "lowerthird": (150, [1180, 1080, 330]),
 }
 placed = []
 for g in tl["gfx"]:
@@ -163,5 +167,5 @@ for p in tl["captions"]:
     moved += best[1] != 1300
 print("captions moved:", moved)
 
-json.dump(tl, open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
-print("updated src/timeline.json")
+json.dump(tl, open(TL, "w"), ensure_ascii=False, indent=1)
+print("updated", TL)

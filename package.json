@@ -5,7 +5,10 @@
   "scripts": {
     "studio": "remotion studio",
     "preview": "scripts/render.sh preview",
-    "render": "scripts/render.sh final"
+    "render": "scripts/render.sh final",
+    "build:s13": "RAW_DIR=${RAW_DIR:-/home/user/raw2} WORK_DIR=${WORK_DIR:-/home/user/work_s13} TRANSCRIPTS=transcripts/s13 EDL=edl_s13 TIMELINE_OUT=src/s13/timeline.json FOOTAGE_OUT=public/s13/base.mp4 python3 scripts/build.py && TIMELINE=src/s13/timeline.json FOOTAGE=public/s13/base.mp4 python3 scripts/faces.py",
+    "preview:s13": "scripts/render.sh preview S13",
+    "render:s13": "scripts/render.sh final S13"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",

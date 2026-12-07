@@ -565,6 +565,126 @@ const Sticker: React.FC<{g: G}> = ({g}) => {
   );
 };
 
+// ------------------------------------------------------------------ chapter title (bab)
+const Chapter: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur, 7);
+  const wipe = spring({frame: frame - 2, fps, config: {damping: 16, stiffness: 170, mass: 0.7}});
+  const sub = spring({frame: frame - 7, fps, config: {damping: 12, stiffness: 220, mass: 0.5}});
+  const em = spring({frame: frame - 5, fps, config: {damping: 7, stiffness: 300, mass: 0.5}});
+  return (
+    <Centered y={g.y ?? 400} style={{opacity: exit}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 18}}>
+        <div
+          style={{
+            fontFamily: ANTON,
+            fontSize: 74,
+            color: C.black,
+            background: C.yellow,
+            borderRadius: 16,
+            padding: '0 18px',
+            lineHeight: 1.2,
+            transform: `scale(${interpolate(enter, [0, 1], [0.3, 1])}) rotate(-6deg)`,
+            opacity: enter,
+            boxShadow: '0 10px 26px rgba(0,0,0,0.4)',
+          }}
+        >
+          {g.num}
+        </div>
+        <div style={{overflow: 'hidden', padding: '6px 10px'}}>
+          <div
+            style={{
+              fontFamily: ANTON,
+              fontSize: g.title.length > 13 ? 92 : 108,
+              lineHeight: 1.02,
+              color: 'white',
+              whiteSpace: 'nowrap',
+              transform: `translateX(${interpolate(wipe, [0, 1], [-520, 0])}px)`,
+              textShadow: '0 10px 30px rgba(0,0,0,0.55)',
+              ...stroke(14),
+            }}
+          >
+            {g.title}
+          </div>
+        </div>
+        {g.emoji ? (
+          <div style={{fontSize: 84, transform: `scale(${em}) rotate(${interpolate(em, [0, 1], [-40, 8])}deg)`}}>{g.emoji}</div>
+        ) : null}
+      </div>
+      <div
+        style={{
+          marginTop: 8,
+          fontFamily: MONT,
+          fontWeight: 800,
+          fontSize: 36,
+          color: 'white',
+          background: 'rgba(6,78,59,0.92)',
+          borderLeft: `10px solid ${C.yellow}`,
+          padding: '8px 22px',
+          borderRadius: 10,
+          opacity: sub,
+          transform: `translateY(${interpolate(sub, [0, 1], [30, 0])}px)`,
+          boxShadow: '0 8px 20px rgba(0,0,0,0.35)',
+          whiteSpace: 'nowrap',
+        }}
+      >
+        {g.sub}
+      </div>
+    </Centered>
+  );
+};
+
+// ------------------------------------------------------------------ name strip (lower third)
+const LowerThird: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur, 8);
+  const bar = spring({frame, fps, config: {damping: 18, stiffness: 160, mass: 0.8}});
+  const t1 = spring({frame: frame - 5, fps, config: {damping: 15, stiffness: 200, mass: 0.6}});
+  const t2 = spring({frame: frame - 10, fps, config: {damping: 15, stiffness: 200, mass: 0.6}});
+  return (
+    <div style={{position: 'absolute', left: SAFE.left, top: g.y ?? 1180, transform: 'translateY(-50%)', opacity: exit}}>
+      <div style={{display: 'flex', alignItems: 'stretch', boxShadow: '0 14px 34px rgba(0,0,0,0.45)', borderRadius: 14, overflow: 'hidden', clipPath: `inset(0 ${(1 - bar) * 100}% 0 0)`}}>
+        <div style={{width: 16, background: `linear-gradient(${C.orange}, ${C.red})`}} />
+        <div style={{background: 'rgba(255,255,255,0.97)', padding: '14px 30px 12px 24px'}}>
+          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 50, color: C.deep, lineHeight: 1.05, letterSpacing: 0.5, opacity: t1, transform: `translateX(${interpolate(t1, [0, 1], [-40, 0])}px)`}}>
+            {g.name}
+          </div>
+          <div style={{fontFamily: MONT, fontWeight: 700, fontSize: 30, color: C.black, opacity: t2 * 0.85, transform: `translateX(${interpolate(t2, [0, 1], [-40, 0])}px)`}}>
+            {g.role}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+// ------------------------------------------------------------------ camera flash + viewfinder (photo session)
+const PhotoFlash: React.FC<{g: G}> = ({g}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const shots: number[] = g.shots ?? [0];
+  let o = 0;
+  for (const s of shots) {
+    const f0 = Math.round(s * fps);
+    if (frame >= f0 && frame < f0 + 7) o = Math.max(o, interpolate(frame - f0, [0, 6], [0.85, 0]));
+  }
+  const vf = interpolate(frame, [0, 6], [1.12, 1], {extrapolateRight: 'clamp'});
+  const corner = (r: number): React.CSSProperties => ({
+    position: 'absolute', width: 90, height: 90, borderColor: 'rgba(255,255,255,0.9)', borderStyle: 'solid', borderWidth: 0,
+    ...(r === 0 ? {left: 0, top: 0, borderLeftWidth: 8, borderTopWidth: 8} : r === 1 ? {right: 0, top: 0, borderRightWidth: 8, borderTopWidth: 8} : r === 2 ? {left: 0, bottom: 0, borderLeftWidth: 8, borderBottomWidth: 8} : {right: 0, bottom: 0, borderRightWidth: 8, borderBottomWidth: 8}),
+  });
+  return (
+    <AbsoluteFill>
+      <div style={{position: 'absolute', left: SAFE.left + 10, top: SAFE.top + 20, width: SAFE_W - 20, height: SAFE.bottom - SAFE.top - 40, transform: `scale(${vf})`}}>
+        {[0, 1, 2, 3].map((r) => <div key={r} style={corner(r)} />)}
+        <div style={{position: 'absolute', right: 20, top: 18, display: 'flex', alignItems: 'center', gap: 10, fontFamily: MONT, fontWeight: 900, fontSize: 30, color: 'white', ...stroke(6)}}>
+          <div style={{width: 22, height: 22, borderRadius: '50%', background: C.red, opacity: Math.floor(frame / 8) % 2 ? 1 : 0.3}} />
+          {g.label ?? 'SESI BERGAMBAR'}
+        </div>
+      </div>
+      <AbsoluteFill style={{backgroundColor: 'white', opacity: o}} />
+    </AbsoluteFill>
+  );
+};
+
 export const Graphic: React.FC<{g: G}> = ({g}) => {
   switch (g.type) {
     case 'headline':
@@ -595,6 +715,12 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Sticker g={g} />;
     case 'question':
       return <Question g={g} />;
+    case 'chapter':
+      return <Chapter g={g} />;
+    case 'lowerthird':
+      return <LowerThird g={g} />;
+    case 'photo':
+      return <PhotoFlash g={g} />;
     case 'endcard':
       return <EndCard g={g} />;
     default:
