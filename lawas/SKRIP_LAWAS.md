@@ -8,6 +8,32 @@ Video rasmi · Pejabat Pengerusi FAMA · Format 9:16 (1080×1920) · Durasi 1:10
 
 ---
 
+## 0. Versi semasa (v2) — tanpa VO, dialog sebenar dengan peniaga · 1:29
+
+| Masa | Babak | Isi (bunyi asal) | Teks skrin |
+|---|---|---|---|
+| 0:00 | Hook | “Boleh bergambar kah?” — “Kalau selfie, dua ringgit!” | 😂 · RM2 SEKALI SELFIE! |
+| 0:04 | Tajuk (muzik) | Suasana pasar | JELAJAH SEMARAK TANI · 📍 Pasar Tani Pekan Lawas |
+| 0:07 | Ketibaan | “Selamat datang ke Lawas! Pasar Tani Lawas.” | 2 DIS 2026 • 7:30 PAGI |
+| 0:10 | Ketibaan (muzik) | Rombongan tiba | Lower third Menteri KPKM & Pengerusi FAMA |
+| 0:15 | Gerai ikan | “Oh, ada lagi, ada lagi. Sila, sila.” · “Oh, yang ni RM10. Ini yang besar tadi.” | JALAN-JALAN PASAR TANI · RM10 |
+| 0:22 | Kuih | “Kelupis? … Kuih pulut dia dalam air gula tu.” | KUIH KELUPIS |
+| 0:27 | Menyantuni | “Bagaimana bisnis, okey? Ini kena ribut kemarin kan? … Semua kedai kena?” | BERTANYA KHABAR PENIAGA |
+| 0:34 | Udang kering | “Udang kering. 20 ringgit, sudah kopek bagus.” | RM20 |
+| 0:38 | Brownies | “Brownies pun dia buat kecil-kecil macam ni lah. One bite, one bite.” | 🍫 |
+| 0:42 | Nyaman | “Kami rasa di Semenanjung bila sebut sedap… Nang nyaman! Nyaman, memang sedap.” | NYAMAN = SEDAP (bahasa Sarawak) |
+| 0:49 | Nostalgia | “Ini kat sekolah dulu jual ni… kat kantin sekolah.” | 🏫 |
+| 0:54 | Mesej FAMA (muzik) | Urus niaga di gerai | PETANI ➜ PASAR TANI FAMA ➜ PENGGUNA |
+| 0:59 | Sayur | “Oh, sikit tiga ringgit. Ini daun halus. Boleh bungkus lah?” | RM3 |
+| 1:05 | Nangka | “Nangka muda. Pakai kilo, lima ringgit.” | RM5 SEKILO |
+| 1:11 | Buah nona | “Buah nona, isinya macam ni? Oh, durian Belanda.” | BUAH NONA • DURIAN BELANDA |
+| 1:18 | Penutup (muzik) | Bangunan ikonik Lawas | PERTANIAN TERAS EKONOMI RAKYAT · kad KPKM • FAMA • MADANI |
+| 1:24 | Logo | Abang Kerdee · Pejabat Pengerusi FAMA | |
+
+> Skrip VO di bawah tidak digunakan dalam v2. Ia disimpan sebagai pilihan (contohnya untuk versi Facebook yang lebih panjang).
+
+---
+
 ## 1. Skrip Voice-Over (VO)
 
 **Nada:** bertenaga, mesra rakyat, berwibawa. Tempo sederhana laju (±2.1 patah perkataan sesaat).

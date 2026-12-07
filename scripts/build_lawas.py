@@ -38,7 +38,7 @@ SKIP_VIDEO = "--skip-video" in sys.argv
 for d in (WORK, OUT_PUB, os.path.dirname(OUT_TL), f"{WORK}/cache"):
     os.makedirs(d, exist_ok=True)
 
-VO_TEXT = dict(json.load(open(f"{ROOT}/lawas/vo_lines.json")))
+VO_TEXT = dict(json.load(open(f"{ROOT}/lawas/vo_lines.json"))) if os.path.exists(f"{ROOT}/lawas/vo_lines.json") else {}
 
 
 def run(cmd, **kw):
@@ -159,14 +159,21 @@ def snap(t, lo, hi):
 beats = []
 for it in SEQ:
     b = dict(it)
+    if it["kind"] == "broll":
+        b["audio"], b["text"], b["dur"], b["words"] = np.zeros(1, np.float32), "", sum(sh[2] for sh in it["shots"]), []
+        beats.append(b)
+        continue
     if it["kind"] == "bite":
         parts = [fade(load_audio(f"{RAW}/{it['clip']}.MP4", a, e - a)) for a, e in it["ranges"]]
-        x = loudnorm(np.concatenate(parts), -19.0)
-        # word timings per range, shifted to the beat clock
+        x = loudnorm(np.concatenate(parts), -17.0)
+        # word timings per range (transcribed with 1.5 s of context each side), shifted to the beat clock
         words, off = [], 0.0
         for (a, e), px in zip(it["ranges"], parts):
-            ws = whisper_words(px, f"bite_{it['clip']}_{a:.2f}_{e:.2f}", "Pasar tani Lawas, Sarawak.")
-            words += [dict(w=w["w"], s=w["s"] + off, e=w["e"] + off) for w in ws]
+            pad = min(1.5, a)
+            ctx = load_audio(f"{RAW}/{it['clip']}.MP4", a - pad, e - a + 2 * pad)
+            ws = whisper_words(ctx, f"bitectx_{it['clip']}_{a:.2f}_{e:.2f}", "Lawatan ke Pasar Tani Lawas, Sarawak. Berbual dengan peniaga.")
+            ws = [w for w in ws if pad - 0.15 <= (w["s"] + w["e"]) / 2 <= pad + (e - a) + 0.15]
+            words += [dict(w=w["w"], s=max(0.0, w["s"] - pad) + off, e=min(e - a, w["e"] - pad) + off) for w in ws]
             off += len(px) / SR
         b["audio"], b["text"] = x, it["caption"]
     else:
@@ -217,15 +224,35 @@ for i, b in enumerate(beats):
     f0 = int(round(b["start"] * FPS))
     f1 = TOTAL if i == len(beats) - 1 else int(round(beats[i + 1]["start"] * FPS))
     if b["kind"] == "bite":
-        f = f0
-        for k, (a, e) in enumerate(b["ranges"]):
-            n = int(round((e - a) * FPS))
-            if k == len(b["ranges"]) - 1:
-                n = f1 - f
-            chunks.append((b["clip"], a, n, 1.0, 0.0))  # bite audio is laid separately
-            if f > 0:
-                cuts.append(f / FPS)
-            f += n
+        # sync picture: range k starts at frame rs[k]; cover shots replace it from their anchor on
+        rs, f = [], f0
+        for (a, e) in b["ranges"]:
+            rs.append((f, a))
+            f += int(round((e - a) * FPS))
+        covers = sorted((int(round(anchor_time(b, an) * FPS)), clip, src) for (an, clip, src) in b.get("cover", []))
+        bounds = sorted(set([r[0] for r in rs] + [c[0] for c in covers] + [f1]))
+        for g0, g1 in zip(bounds[:-1], bounds[1:]):
+            if g1 <= g0:
+                continue
+            cov = None
+            for c in covers:
+                if c[0] <= g0:
+                    cov = c
+            if cov is not None and cov[1] is not None:
+                chunks.append((cov[1], cov[2] + (g0 - cov[0]) / FPS, g1 - g0, 1.0, 0.0))
+            else:
+                rf, ra = [r for r in rs if r[0] <= g0][-1]
+                chunks.append((b["clip"], ra + (g0 - rf) / FPS, g1 - g0, 1.0, 0.0))  # bite audio is laid separately
+            if g0 > 0:
+                cuts.append(g0 / FPS)
+    elif b["kind"] == "broll":
+        g0 = f0
+        for k, sh in enumerate(b["shots"]):
+            g1 = f1 if k == len(b["shots"]) - 1 else g0 + int(round(sh[2] * FPS))
+            chunks.append((sh[0], sh[1], g1 - g0, sh[3] if len(sh) > 3 else 1.0, AMBIENCE))
+            if g0 > 0:
+                cuts.append(g0 / FPS)
+            g0 = g1
     else:
         shots = b["shots"]
         bounds = [f0]
@@ -259,7 +286,7 @@ for b in beats:
     s = int(b["start"] * SR)
     if b["kind"] == "bite":
         nat[s: s + len(b["audio"])] += b["audio"]
-    else:
+    elif b["kind"] == "vo":
         vo[s: s + len(b["audio"])] += b["audio"]
 nat[:].tofile(f"{WORK}/nat.f32")
 vo.tofile(f"{WORK}/vo.f32")
@@ -310,7 +337,8 @@ for b in beats:
             page = []
     if page:
         pages.append(dict(kind=b["kind"], words=page))
-    speech.append([round(b["start"], 3), round(b["start"] + b["dur"], 3), b["kind"]])
+    if b["kind"] != "broll":
+        speech.append([round(b["start"], 3), round(b["start"] + b["dur"], 3), b["kind"]])
 for p in pages:  # a lone dash is not a word on screen
     p["words"] = [w for w in p["words"] if w["text"] != "—"]
 pages = [p for p in pages if p["words"]]

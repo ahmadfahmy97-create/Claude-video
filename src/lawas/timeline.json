@@ -1,31 +1,31 @@
 {
  "fps": 30,
- "durationInFrames": 2186,
+ "durationInFrames": 2528,
  "musicStart": 0.335,
  "beat": 0.4693,
- "scratchVO": true,
+ "scratchVO": false,
  "captions": [
   {
    "kind": "bite",
    "words": [
     {
      "text": "Boleh",
-     "start": 0.0,
-     "end": 0.36
+     "start": 0.44,
+     "end": 1.12
     },
     {
      "text": "bergambar",
-     "start": 0.36,
-     "end": 1.01
+     "start": 1.12,
+     "end": 1.8
     },
     {
      "text": "kah?",
-     "start": 1.01,
-     "end": 1.66
+     "start": 1.8,
+     "end": 2.48
     }
    ],
-   "start": 0.0,
-   "end": 1.7,
+   "start": 0.44,
+   "end": 2.48,
    "y": 1400
   },
   {
@@ -33,7 +33,7 @@
    "words": [
     {
      "text": "Kalau",
-     "start": 1.7,
+     "start": 2.48,
      "end": 3.28
     },
     {
@@ -42,7 +42,7 @@
      "end": 3.7
     }
    ],
-   "start": 1.7,
+   "start": 2.48,
    "end": 3.7,
    "y": 1400
   },
@@ -57,121 +57,11 @@
     {
      "text": "ringgit!",
      "start": 3.88,
-     "end": 4.24
+     "end": 4.26
     }
    ],
    "start": 3.7,
-   "end": 4.51,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Pagi",
-     "start": 4.51,
-     "end": 4.77
-    },
-    {
-     "text": "di",
-     "start": 4.77,
-     "end": 4.93
-    },
-    {
-     "text": "Pasar",
-     "start": 4.93,
-     "end": 5.19
-    },
-    {
-     "text": "Tani",
-     "start": 5.19,
-     "end": 5.41
-    }
-   ],
-   "start": 4.51,
-   "end": 5.41,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Pekan",
-     "start": 5.41,
-     "end": 5.69
-    },
-    {
-     "text": "Lawas",
-     "start": 5.69,
-     "end": 6.09
-    }
-   ],
-   "start": 5.41,
-   "end": 6.21,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "riuh",
-     "start": 6.21,
-     "end": 6.45
-    },
-    {
-     "text": "dengan",
-     "start": 6.45,
-     "end": 6.65
-    },
-    {
-     "text": "sapaan,",
-     "start": 6.65,
-     "end": 7.15
-    }
-   ],
-   "start": 6.21,
-   "end": 7.37,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "segar",
-     "start": 7.37,
-     "end": 7.61
-    },
-    {
-     "text": "dengan",
-     "start": 7.61,
-     "end": 7.79
-    },
-    {
-     "text": "hasil",
-     "start": 7.79,
-     "end": 8.13
-    },
-    {
-     "text": "bumi",
-     "start": 8.13,
-     "end": 8.41
-    }
-   ],
-   "start": 7.37,
-   "end": 8.41,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Sarawak.",
-     "start": 8.41,
-     "end": 8.77
-    }
-   ],
-   "start": 8.41,
-   "end": 8.989,
+   "end": 4.56,
    "y": 1300
   },
   {
@@ -179,27 +69,27 @@
    "words": [
     {
      "text": "Selamat",
-     "start": 8.989,
-     "end": 9.509
+     "start": 7.69,
+     "end": 8.21
     },
     {
      "text": "datang",
-     "start": 9.509,
-     "end": 9.809
+     "start": 8.21,
+     "end": 8.51
     },
     {
      "text": "ke",
-     "start": 9.809,
-     "end": 9.949
+     "start": 8.51,
+     "end": 8.63
     },
     {
      "text": "Lawas!",
-     "start": 9.949,
-     "end": 10.309
+     "start": 8.63,
+     "end": 8.99
     }
    ],
-   "start": 8.989,
-   "end": 10.569,
+   "start": 7.69,
+   "end": 9.25,
    "y": 760
   },
   {
@@ -207,303 +97,133 @@
    "words": [
     {
      "text": "Pasar",
-     "start": 10.569,
-     "end": 10.849
+     "start": 9.25,
+     "end": 9.55
     },
     {
      "text": "Tani",
-     "start": 10.849,
-     "end": 11.029
+     "start": 9.55,
+     "end": 9.73
     },
     {
      "text": "Lawas.",
-     "start": 11.029,
-     "end": 11.409
+     "start": 9.73,
+     "end": 10.13
     }
    ],
-   "start": 10.569,
-   "end": 11.709,
+   "start": 9.25,
+   "end": 10.43,
    "y": 1400
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "Sempena",
-     "start": 11.739,
-     "end": 12.139
-    },
-    {
-     "text": "Jelajah",
-     "start": 12.139,
-     "end": 12.539
-    },
-    {
-     "text": "Semarak",
-     "start": 12.539,
-     "end": 12.879
+     "text": "Oh,",
+     "start": 15.72,
+     "end": 16.16
     }
    ],
-   "start": 11.739,
-   "end": 12.879,
+   "start": 15.72,
+   "end": 16.16,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "Tani",
-     "start": 12.879,
-     "end": 13.159
+     "text": "ada",
+     "start": 16.16,
+     "end": 16.4
     },
     {
-     "text": "di",
-     "start": 13.159,
-     "end": 13.319
-    },
-    {
-     "text": "Sarawak,",
-     "start": 13.319,
-     "end": 13.739
+     "text": "lagi,",
+     "start": 16.4,
+     "end": 16.64
     }
    ],
-   "start": 12.879,
-   "end": 13.879,
+   "start": 16.16,
+   "end": 16.68,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "YB",
-     "start": 13.879,
-     "end": 14.239
+     "text": "ada",
+     "start": 16.68,
+     "end": 16.76
     },
     {
-     "text": "Menteri",
-     "start": 14.239,
-     "end": 15.019
-    },
-    {
-     "text": "KPKM",
-     "start": 15.019,
-     "end": 15.599
-    },
-    {
-     "text": "bersama",
-     "start": 15.599,
-     "end": 15.959
+     "text": "lagi.",
+     "start": 16.76,
+     "end": 16.98
     }
    ],
-   "start": 13.879,
-   "end": 15.959,
+   "start": 16.68,
+   "end": 17.18,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "Pengerusi",
-     "start": 15.959,
-     "end": 16.399
-    },
-    {
-     "text": "FAMA",
-     "start": 16.399,
-     "end": 16.939
-    },
-    {
-     "text": "turun",
-     "start": 16.939,
-     "end": 17.339
-    },
-    {
-     "text": "padang",
-     "start": 17.339,
-     "end": 17.719
+     "text": "Sila,",
+     "start": 17.18,
+     "end": 17.62
     }
    ],
-   "start": 15.959,
-   "end": 17.819,
+   "start": 17.18,
+   "end": 17.7,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "disambut",
-     "start": 17.819,
-     "end": 18.719
-    },
-    {
-     "text": "mesra",
-     "start": 18.719,
-     "end": 19.039
-    },
-    {
-     "text": "peniaga",
-     "start": 19.039,
-     "end": 19.419
+     "text": "sila.",
+     "start": 17.7,
+     "end": 17.82
     }
    ],
-   "start": 17.819,
-   "end": 19.419,
+   "start": 17.7,
+   "end": 18.12,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "dan",
-     "start": 19.419,
-     "end": 19.619
-    },
-    {
-     "text": "warga",
-     "start": 19.619,
-     "end": 19.879
-    },
-    {
-     "text": "Lawas.",
-     "start": 19.879,
-     "end": 20.299
+     "text": "Oh,",
+     "start": 18.16,
+     "end": 18.56
     }
    ],
-   "start": 19.419,
-   "end": 20.513,
-   "y": 760
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Dari",
-     "start": 20.513,
-     "end": 20.813
-    },
-    {
-     "text": "sayur-sayuran",
-     "start": 20.813,
-     "end": 21.393
-    },
-    {
-     "text": "segar,",
-     "start": 21.393,
-     "end": 21.793
-    }
-   ],
-   "start": 20.513,
-   "end": 22.053,
+   "start": 18.16,
+   "end": 18.58,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "ikan",
-     "start": 22.053,
-     "end": 22.393
+     "text": "yang",
+     "start": 18.58,
+     "end": 18.66
     },
     {
-     "text": "laut,",
-     "start": 22.393,
-     "end": 22.633
+     "text": "ni",
+     "start": 18.66,
+     "end": 18.84
+    },
+    {
+     "text": "RM10.",
+     "start": 18.84,
+     "end": 19.08
     }
    ],
-   "start": 22.053,
-   "end": 22.933,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "buah-buahan",
-     "start": 22.973,
-     "end": 23.413
-    },
-    {
-     "text": "tempatan",
-     "start": 23.413,
-     "end": 23.873
-    },
-    {
-     "text": "hingga",
-     "start": 23.873,
-     "end": 24.193
-    }
-   ],
-   "start": 22.973,
-   "end": 24.193,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "produk",
-     "start": 24.193,
-     "end": 24.393
-    },
-    {
-     "text": "usahawan",
-     "start": 24.393,
-     "end": 24.893
-    },
-    {
-     "text": "desa",
-     "start": 24.893,
-     "end": 25.353
-    }
-   ],
-   "start": 24.193,
-   "end": 25.653,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "setiap",
-     "start": 25.733,
-     "end": 26.013
-    },
-    {
-     "text": "gerai",
-     "start": 26.013,
-     "end": 26.313
-    },
-    {
-     "text": "disinggahi,",
-     "start": 26.313,
-     "end": 26.933
-    }
-   ],
-   "start": 25.733,
-   "end": 27.233,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "setiap",
-     "start": 27.353,
-     "end": 27.613
-    },
-    {
-     "text": "peniaga",
-     "start": 27.613,
-     "end": 27.973
-    },
-    {
-     "text": "disapa.",
-     "start": 27.973,
-     "end": 28.413
-    }
-   ],
-   "start": 27.353,
-   "end": 28.713,
+   "start": 18.58,
+   "end": 19.38,
    "y": 1300
   },
   {
@@ -511,173 +231,594 @@
    "words": [
     {
      "text": "Ini",
-     "start": 28.817,
-     "end": 29.357
+     "start": 20.76,
+     "end": 21.16
     },
     {
-     "text": "kat",
-     "start": 29.357,
-     "end": 29.497
+     "text": "yang",
+     "start": 21.16,
+     "end": 21.28
     },
     {
-     "text": "sekolah",
-     "start": 29.497,
-     "end": 29.877
+     "text": "besar",
+     "start": 21.28,
+     "end": 21.5
     },
     {
-     "text": "dulu",
-     "start": 29.877,
-     "end": 30.037
+     "text": "tadi.",
+     "start": 21.66,
+     "end": 21.8
     }
    ],
-   "start": 28.817,
-   "end": 30.237,
+   "start": 20.76,
+   "end": 22.1,
    "y": 1300
   },
   {
    "kind": "bite",
    "words": [
     {
-     "text": "jual",
-     "start": 30.237,
-     "end": 30.417
-    },
-    {
-     "text": "ni.",
-     "start": 30.417,
-     "end": 30.537
+     "text": "Kelupis?",
+     "start": 22.8,
+     "end": 23.18
     }
    ],
-   "start": 30.237,
-   "end": 30.737,
+   "start": 22.8,
+   "end": 23.18,
    "y": 1300
   },
   {
    "kind": "bite",
    "words": [
     {
-     "text": "Macam",
-     "start": 30.737,
-     "end": 31.077
+     "text": "Kelupis.",
+     "start": 23.18,
+     "end": 23.58
+    }
+   ],
+   "start": 23.18,
+   "end": 23.58,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Oh,",
+     "start": 23.58,
+     "end": 23.98
+    }
+   ],
+   "start": 23.58,
+   "end": 24.1,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "daun",
+     "start": 24.1,
+     "end": 24.3
+    },
+    {
+     "text": "lain",
+     "start": 24.3,
+     "end": 24.5
+    },
+    {
+     "text": "tau.",
+     "start": 24.5,
+     "end": 24.816
+    }
+   ],
+   "start": 24.1,
+   "end": 24.816,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Kuih",
+     "start": 24.816,
+     "end": 25.133
+    },
+    {
+     "text": "pulut",
+     "start": 25.133,
+     "end": 25.449
+    },
+    {
+     "text": "dia",
+     "start": 25.449,
+     "end": 25.765
+    },
+    {
+     "text": "dalam",
+     "start": 25.765,
+     "end": 26.081
+    }
+   ],
+   "start": 24.816,
+   "end": 26.081,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "air",
+     "start": 26.081,
+     "end": 26.398
+    },
+    {
+     "text": "gula",
+     "start": 26.398,
+     "end": 26.714
+    },
+    {
+     "text": "tu.",
+     "start": 26.714,
+     "end": 27.03
+    }
+   ],
+   "start": 26.081,
+   "end": 27.33,
+   "y": 1400
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Bagaimana",
+     "start": 27.33,
+     "end": 27.89
+    },
+    {
+     "text": "bisnis,",
+     "start": 27.89,
+     "end": 28.15
+    }
+   ],
+   "start": 27.33,
+   "end": 28.28,
+   "y": 1400
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "okey?",
+     "start": 28.28,
+     "end": 28.58
+    }
+   ],
+   "start": 28.28,
+   "end": 28.58,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Ini",
+     "start": 28.58,
+     "end": 28.88
+    },
+    {
+     "text": "kena",
+     "start": 28.88,
+     "end": 29.12
+    },
+    {
+     "text": "ribut",
+     "start": 29.12,
+     "end": 29.44
+    },
+    {
+     "text": "kemarin",
+     "start": 29.44,
+     "end": 30.61
+    }
+   ],
+   "start": 28.58,
+   "end": 30.61,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "kan?",
+     "start": 30.61,
+     "end": 30.69
+    }
+   ],
+   "start": 30.61,
+   "end": 30.61,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "6",
+     "start": 30.61,
+     "end": 30.79
+    },
+    {
+     "text": "kemah",
+     "start": 30.79,
+     "end": 31.05
+    },
+    {
+     "text": "habis.",
+     "start": 31.05,
+     "end": 31.31
+    }
+   ],
+   "start": 30.61,
+   "end": 31.47,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Eh,",
+     "start": 31.47,
+     "end": 31.55
+    }
+   ],
+   "start": 31.47,
+   "end": 31.67,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "7.",
+     "start": 31.67,
+     "end": 31.77
+    }
+   ],
+   "start": 31.67,
+   "end": 32.07,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Minggu",
+     "start": 32.27,
+     "end": 32.67
+    },
+    {
+     "text": "lepas",
+     "start": 32.67,
+     "end": 32.87
+    },
+    {
+     "text": "kena",
+     "start": 32.87,
+     "end": 33.01
+    },
+    {
+     "text": "ribut.",
+     "start": 33.01,
+     "end": 33.16
+    }
+   ],
+   "start": 32.27,
+   "end": 33.46,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Semua",
+     "start": 33.48,
+     "end": 34.0
+    },
+    {
+     "text": "kedai",
+     "start": 34.0,
+     "end": 34.26
+    },
+    {
+     "text": "kena?",
+     "start": 34.26,
+     "end": 34.41
+    }
+   ],
+   "start": 33.48,
+   "end": 34.71,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Udang",
+     "start": 34.71,
+     "end": 35.15
+    },
+    {
+     "text": "kering.",
+     "start": 35.15,
+     "end": 35.23
+    }
+   ],
+   "start": 34.71,
+   "end": 35.29,
+   "y": 1400
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "20",
+     "start": 35.29,
+     "end": 35.51
+    },
+    {
+     "text": "ringgit,",
+     "start": 35.51,
+     "end": 35.73
+    }
+   ],
+   "start": 35.29,
+   "end": 35.91,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "sudah",
+     "start": 35.91,
+     "end": 36.17
+    },
+    {
+     "text": "kopek",
+     "start": 36.53,
+     "end": 36.87
+    },
+    {
+     "text": "bagus.",
+     "start": 37.03,
+     "end": 37.11
+    }
+   ],
+   "start": 35.91,
+   "end": 37.03,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Ini",
+     "start": 37.03,
+     "end": 37.55
+    },
+    {
+     "text": "yang",
+     "start": 37.55,
+     "end": 37.69
+    },
+    {
+     "text": "kecil",
+     "start": 37.69,
+     "end": 37.79
+    },
+    {
+     "text": "kah?",
+     "start": 37.79,
+     "end": 37.79
+    }
+   ],
+   "start": 37.03,
+   "end": 38.05,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Oh,",
+     "start": 38.05,
+     "end": 38.803
+    }
+   ],
+   "start": 38.05,
+   "end": 38.803,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "brownies.",
+     "start": 38.803,
+     "end": 39.557
+    }
+   ],
+   "start": 38.803,
+   "end": 39.557,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Brownies",
+     "start": 39.557,
+     "end": 40.31
+    },
+    {
+     "text": "pun",
+     "start": 40.31,
+     "end": 40.51
+    },
+    {
+     "text": "dia",
+     "start": 40.51,
+     "end": 40.63
+    },
+    {
+     "text": "buat",
+     "start": 40.63,
+     "end": 40.75
+    }
+   ],
+   "start": 39.557,
+   "end": 40.75,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "kecil-kecil",
+     "start": 40.75,
+     "end": 41.11
+    },
+    {
+     "text": "macam",
+     "start": 41.11,
+     "end": 41.29
     },
     {
      "text": "ni",
-     "start": 31.077,
-     "end": 31.157
+     "start": 41.29,
+     "end": 41.43
     },
     {
-     "text": "lah,",
-     "start": 31.137,
-     "end": 31.237
+     "text": "lah.",
+     "start": 41.43,
+     "end": 41.68
     }
    ],
-   "start": 30.737,
-   "end": 31.337,
+   "start": 40.75,
+   "end": 41.68,
    "y": 1300
   },
   {
    "kind": "bite",
    "words": [
     {
-     "text": "kat",
-     "start": 31.337,
-     "end": 31.477
+     "text": "One",
+     "start": 41.68,
+     "end": 42.06
     },
     {
-     "text": "kantin",
-     "start": 31.477,
-     "end": 31.777
-    },
-    {
-     "text": "sekolah.",
-     "start": 31.777,
-     "end": 32.117
+     "text": "bite,",
+     "start": 42.06,
+     "end": 42.24
     }
    ],
-   "start": 31.337,
-   "end": 32.397,
+   "start": 41.68,
+   "end": 42.3,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "Bertanya",
-     "start": 32.397,
-     "end": 32.797
+     "text": "one",
+     "start": 42.3,
+     "end": 42.4
     },
     {
-     "text": "khabar,",
-     "start": 32.797,
-     "end": 33.217
+     "text": "bite.",
+     "start": 42.4,
+     "end": 42.57
     }
    ],
-   "start": 32.397,
-   "end": 33.397,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "mendengar",
-     "start": 33.397,
-     "end": 33.697
-    },
-    {
-     "text": "suara",
-     "start": 33.697,
-     "end": 33.917
-    },
-    {
-     "text": "mereka,",
-     "start": 33.917,
-     "end": 34.277
-    }
-   ],
-   "start": 33.397,
-   "end": 34.477,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "melihat",
-     "start": 34.477,
-     "end": 34.777
-    },
-    {
-     "text": "sendiri",
-     "start": 34.777,
-     "end": 35.097
-    },
-    {
-     "text": "harga",
-     "start": 35.097,
-     "end": 35.437
-    }
-   ],
-   "start": 34.477,
-   "end": 35.437,
+   "start": 42.3,
+   "end": 42.87,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "dan",
-     "start": 35.437,
-     "end": 35.597
-    },
-    {
-     "text": "bekalan.",
-     "start": 35.597,
-     "end": 35.977
+     "text": "Nyaman,",
+     "start": 42.99,
+     "end": 43.36
     }
    ],
-   "start": 35.437,
-   "end": 36.277,
+   "start": 42.99,
+   "end": 43.36,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "nyaman.",
+     "start": 43.36,
+     "end": 43.73
+    }
+   ],
+   "start": 43.36,
+   "end": 43.73,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Kami",
+     "start": 43.73,
+     "end": 44.1
+    },
+    {
+     "text": "rasa",
+     "start": 44.1,
+     "end": 44.62
+    },
+    {
+     "text": "di",
+     "start": 44.62,
+     "end": 44.92
+    },
+    {
+     "text": "Semenanjung",
+     "start": 44.92,
+     "end": 46.42
+    }
+   ],
+   "start": 43.73,
+   "end": 46.42,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "bila",
+     "start": 46.42,
+     "end": 46.76
+    },
+    {
+     "text": "sebut",
+     "start": 46.84,
+     "end": 47.02
+    },
+    {
+     "text": "sedap.",
+     "start": 47.02,
+     "end": 47.15
+    }
+   ],
+   "start": 46.42,
+   "end": 47.17,
    "y": 1300
   },
   {
@@ -685,618 +826,505 @@
    "words": [
     {
      "text": "Nang",
-     "start": 36.367,
-     "end": 36.847
+     "start": 47.17,
+     "end": 47.87
     },
     {
      "text": "nyaman!",
-     "start": 36.847,
-     "end": 37.167
+     "start": 47.87,
+     "end": 47.95
     }
    ],
-   "start": 36.367,
-   "end": 37.317,
+   "start": 47.17,
+   "end": 47.95,
    "y": 1300
   },
   {
    "kind": "bite",
    "words": [
     {
-     "text": "Memang",
-     "start": 37.317,
-     "end": 37.997
+     "text": "Nyaman,",
+     "start": 47.95,
+     "end": 48.43
+    }
+   ],
+   "start": 47.95,
+   "end": 48.43,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "memang",
+     "start": 48.43,
+     "end": 48.99
     },
     {
      "text": "sedap.",
-     "start": 37.997,
-     "end": 38.257
+     "start": 48.99,
+     "end": 49.2
     }
    ],
-   "start": 37.317,
-   "end": 38.557,
+   "start": 48.43,
+   "end": 49.5,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "Kerana",
-     "start": 38.647,
-     "end": 38.967
+     "text": "Ini",
+     "start": 49.6,
+     "end": 49.92
     },
     {
-     "text": "di",
-     "start": 38.967,
-     "end": 39.067
+     "text": "kat",
+     "start": 49.92,
+     "end": 50.06
     },
     {
-     "text": "sebalik",
-     "start": 39.067,
-     "end": 39.427
+     "text": "sekolah",
+     "start": 50.06,
+     "end": 50.44
     },
     {
-     "text": "setiap",
-     "start": 39.427,
-     "end": 39.727
+     "text": "dulu",
+     "start": 50.44,
+     "end": 50.6
     }
    ],
-   "start": 38.647,
-   "end": 39.727,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "hasil",
-     "start": 39.727,
-     "end": 40.027
-    },
-    {
-     "text": "tani",
-     "start": 40.027,
-     "end": 40.267
-    },
-    {
-     "text": "ini,",
-     "start": 40.267,
-     "end": 40.547
-    }
-   ],
-   "start": 39.727,
-   "end": 40.787,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "ada",
-     "start": 40.787,
-     "end": 41.127
-    },
-    {
-     "text": "keringat",
-     "start": 41.127,
-     "end": 41.507
-    },
-    {
-     "text": "petani,",
-     "start": 41.507,
-     "end": 41.927
-    }
-   ],
-   "start": 40.787,
-   "end": 42.227,
+   "start": 49.6,
+   "end": 50.82,
    "y": 1400
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "nelayan",
-     "start": 42.287,
-     "end": 42.627
+     "text": "jual",
+     "start": 50.82,
+     "end": 50.98
     },
     {
-     "text": "dan",
-     "start": 42.627,
-     "end": 42.767
-    },
-    {
-     "text": "usahawan",
-     "start": 42.767,
-     "end": 43.247
-    },
-    {
-     "text": "Sarawak",
-     "start": 43.247,
-     "end": 43.707
+     "text": "ni.",
+     "start": 50.98,
+     "end": 51.1
     }
    ],
-   "start": 42.287,
-   "end": 43.707,
+   "start": 50.82,
+   "end": 51.32,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Macam",
+     "start": 51.32,
+     "end": 51.64
+    },
+    {
+     "text": "ni",
+     "start": 51.64,
+     "end": 51.72
+    },
+    {
+     "text": "lah,",
+     "start": 51.7,
+     "end": 51.82
+    }
+   ],
+   "start": 51.32,
+   "end": 51.92,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "kat",
+     "start": 51.92,
+     "end": 52.04
+    },
+    {
+     "text": "kantin",
+     "start": 52.04,
+     "end": 52.34
+    },
+    {
+     "text": "sekolah.",
+     "start": 52.34,
+     "end": 52.7
+    }
+   ],
+   "start": 51.92,
+   "end": 53.0,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Lama",
+     "start": 53.16,
+     "end": 53.4
+    },
+    {
+     "text": "tak",
+     "start": 53.4,
+     "end": 53.5
+    },
+    {
+     "text": "jumpa",
+     "start": 53.5,
+     "end": 53.8
+    },
+    {
+     "text": "ni.",
+     "start": 53.8,
+     "end": 53.88
+    }
+   ],
+   "start": 53.16,
+   "end": 54.18,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Oh,",
+     "start": 59.04,
+     "end": 59.325
+    }
+   ],
+   "start": 59.04,
+   "end": 59.325,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "tinggal",
+     "start": 59.325,
+     "end": 59.61
+    },
+    {
+     "text": "satu",
+     "start": 59.61,
+     "end": 59.895
+    },
+    {
+     "text": "lah.",
+     "start": 59.895,
+     "end": 60.18
+    }
+   ],
+   "start": 59.325,
+   "end": 60.18,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Oh,",
+     "start": 60.18,
+     "end": 60.465
+    }
+   ],
+   "start": 60.18,
+   "end": 60.465,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "sikit",
+     "start": 60.465,
+     "end": 60.75
+    },
+    {
+     "text": "tiga",
+     "start": 60.75,
+     "end": 61.035
+    },
+    {
+     "text": "ringgit.",
+     "start": 61.035,
+     "end": 61.32
+    }
+   ],
+   "start": 60.465,
+   "end": 61.49,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Ini",
+     "start": 61.49,
+     "end": 62.03
+    },
+    {
+     "text": "daun",
+     "start": 62.03,
+     "end": 62.19
+    },
+    {
+     "text": "halus.",
+     "start": 62.19,
+     "end": 62.53
+    }
+   ],
+   "start": 61.49,
+   "end": 62.83,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Boleh",
+     "start": 63.77,
+     "end": 64.43
+    },
+    {
+     "text": "bungkus",
+     "start": 64.43,
+     "end": 64.77
+    },
+    {
+     "text": "lah?",
+     "start": 64.77,
+     "end": 64.89
+    }
+   ],
+   "start": 63.77,
+   "end": 65.07,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Apa",
+     "start": 65.07,
+     "end": 65.17
+    },
+    {
+     "text": "itu?",
+     "start": 65.17,
+     "end": 65.29
+    }
+   ],
+   "start": 65.07,
+   "end": 65.35,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Nangka.",
+     "start": 65.35,
+     "end": 65.71
+    }
+   ],
+   "start": 65.35,
+   "end": 65.89,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Oh,",
+     "start": 65.89,
+     "end": 66.17
+    }
+   ],
+   "start": 65.89,
+   "end": 66.25,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "nangka.",
+     "start": 66.25,
+     "end": 66.63
+    }
+   ],
+   "start": 66.25,
+   "end": 66.93,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Nangka",
+     "start": 67.69,
+     "end": 68.05
+    },
+    {
+     "text": "muda.",
+     "start": 68.17,
+     "end": 68.649
+    }
+   ],
+   "start": 67.69,
+   "end": 68.649,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Pakai",
+     "start": 68.649,
+     "end": 69.127
+    },
+    {
+     "text": "kilo.",
+     "start": 69.127,
+     "end": 69.606
+    }
+   ],
+   "start": 68.649,
+   "end": 69.606,
+   "y": 1300
+  },
+  {
+   "kind": "bite",
+   "words": [
+    {
+     "text": "Pakai",
+     "start": 69.606,
+     "end": 70.084
+    },
+    {
+     "text": "kilo,",
+     "start": 70.084,
+     "end": 70.563
+    }
+   ],
+   "start": 69.606,
+   "end": 70.563,
    "y": 1400
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "yang",
-     "start": 43.707,
-     "end": 43.847
+     "text": "lima",
+     "start": 70.563,
+     "end": 71.041
     },
     {
-     "text": "wajar",
-     "start": 43.847,
-     "end": 44.227
-    },
-    {
-     "text": "dihargai.",
-     "start": 44.227,
-     "end": 44.727
+     "text": "ringgit.",
+     "start": 71.041,
+     "end": 71.52
     }
    ],
-   "start": 43.707,
-   "end": 45.027,
-   "y": 760
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Melalui",
-     "start": 45.099,
-     "end": 45.479
-    },
-    {
-     "text": "Pasar",
-     "start": 45.479,
-     "end": 45.819
-    },
-    {
-     "text": "Tani",
-     "start": 45.819,
-     "end": 46.059
-    },
-    {
-     "text": "FAMA,",
-     "start": 46.059,
-     "end": 46.679
-    }
-   ],
-   "start": 45.099,
-   "end": 46.979,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "usahawan",
-     "start": 47.219,
-     "end": 47.699
-    },
-    {
-     "text": "tani",
-     "start": 47.699,
-     "end": 47.999
-    },
-    {
-     "text": "mendapat",
-     "start": 47.999,
-     "end": 48.399
-    }
-   ],
-   "start": 47.219,
-   "end": 48.399,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "saluran",
-     "start": 48.399,
-     "end": 48.759
-    },
-    {
-     "text": "pemasaran",
-     "start": 48.759,
-     "end": 49.239
-    },
-    {
-     "text": "terus",
-     "start": 49.239,
-     "end": 49.519
-    }
-   ],
-   "start": 48.399,
-   "end": 49.519,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "kepada",
-     "start": 49.519,
-     "end": 49.839
-    },
-    {
-     "text": "pengguna",
-     "start": 49.839,
-     "end": 50.299
-    }
-   ],
-   "start": 49.519,
-   "end": 50.599,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "mengurangkan",
-     "start": 50.719,
-     "end": 51.199
-    },
-    {
-     "text": "orang",
-     "start": 51.199,
-     "end": 51.379
-    },
-    {
-     "text": "tengah,",
-     "start": 51.379,
-     "end": 51.759
-    }
-   ],
-   "start": 50.719,
-   "end": 51.919,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "harga",
-     "start": 51.919,
-     "end": 52.279
-    },
-    {
-     "text": "lebih",
-     "start": 52.279,
-     "end": 52.459
-    },
-    {
-     "text": "adil",
-     "start": 52.459,
-     "end": 52.819
-    },
-    {
-     "text": "untuk",
-     "start": 52.819,
-     "end": 53.019
-    }
-   ],
-   "start": 51.919,
-   "end": 53.019,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "peniaga,",
-     "start": 53.019,
-     "end": 53.399
-    }
-   ],
-   "start": 53.019,
-   "end": 53.699,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "lebih",
-     "start": 53.779,
-     "end": 54.099
-    },
-    {
-     "text": "berpatutan",
-     "start": 54.099,
-     "end": 54.719
-    },
-    {
-     "text": "untuk",
-     "start": 54.719,
-     "end": 54.939
-    }
-   ],
-   "start": 53.779,
-   "end": 54.939,
+   "start": 70.563,
+   "end": 71.7,
    "y": 1400
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "rakyat.",
-     "start": 54.939,
-     "end": 55.299
+     "text": "Buah",
+     "start": 71.7,
+     "end": 72.54
+    },
+    {
+     "text": "nona,",
+     "start": 72.54,
+     "end": 72.88
     }
    ],
-   "start": 54.939,
-   "end": 55.508,
+   "start": 71.7,
+   "end": 73.18,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "Inilah",
-     "start": 55.508,
-     "end": 55.868
+     "text": "isinya",
+     "start": 73.48,
+     "end": 74.44
     },
     {
-     "text": "komitmen",
-     "start": 55.868,
-     "end": 56.308
+     "text": "macam",
+     "start": 74.44,
+     "end": 74.62
     },
     {
-     "text": "FAMA",
-     "start": 56.308,
-     "end": 56.868
-    },
-    {
-     "text": "memperkasa",
-     "start": 56.868,
-     "end": 57.508
+     "text": "ni?",
+     "start": 74.62,
+     "end": 74.72
     }
    ],
-   "start": 55.508,
-   "end": 57.508,
+   "start": 73.48,
+   "end": 75.02,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "ekonomi",
-     "start": 57.508,
-     "end": 57.948
-    },
-    {
-     "text": "usahawan",
-     "start": 57.948,
-     "end": 58.388
-    },
-    {
-     "text": "tani",
-     "start": 58.388,
-     "end": 58.668
+     "text": "Oh,",
+     "start": 75.23,
+     "end": 75.49
     }
    ],
-   "start": 57.508,
-   "end": 58.668,
+   "start": 75.23,
+   "end": 75.61,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "hingga",
-     "start": 58.668,
-     "end": 58.988
+     "text": "durian",
+     "start": 75.61,
+     "end": 75.79
     },
     {
-     "text": "ke",
-     "start": 58.988,
-     "end": 59.108
-    },
-    {
-     "text": "wilayah",
-     "start": 59.108,
-     "end": 59.468
-    },
-    {
-     "text": "dan",
-     "start": 59.468,
-     "end": 59.628
+     "text": "Belanda.",
+     "start": 75.79,
+     "end": 76.17
     }
    ],
-   "start": 58.668,
-   "end": 59.628,
+   "start": 75.61,
+   "end": 76.47,
    "y": 1300
   },
   {
-   "kind": "vo",
+   "kind": "bite",
    "words": [
     {
-     "text": "pedalaman",
-     "start": 59.628,
-     "end": 60.028
+     "text": "Spesies",
+     "start": 76.83,
+     "end": 77.47
     },
     {
-     "text": "Sarawak.",
-     "start": 60.028,
-     "end": 60.488
+     "text": "durian.",
+     "start": 77.47,
+     "end": 77.85
     }
    ],
-   "start": 59.628,
-   "end": 60.69,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Pertanian",
-     "start": 60.69,
-     "end": 61.13
-    },
-    {
-     "text": "teras",
-     "start": 61.13,
-     "end": 61.43
-    },
-    {
-     "text": "ekonomi",
-     "start": 61.43,
-     "end": 61.83
-    }
-   ],
-   "start": 60.69,
-   "end": 61.83,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "rakyat.",
-     "start": 61.83,
-     "end": 62.25
-    }
-   ],
-   "start": 61.83,
-   "end": 62.35,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "Bersama",
-     "start": 62.35,
-     "end": 62.83
-    },
-    {
-     "text": "KPKM",
-     "start": 62.83,
-     "end": 63.57
-    },
-    {
-     "text": "dan",
-     "start": 63.57,
-     "end": 63.75
-    },
-    {
-     "text": "FAMA,",
-     "start": 63.75,
-     "end": 64.29
-    }
-   ],
-   "start": 62.35,
-   "end": 64.59,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "kita",
-     "start": 64.85,
-     "end": 65.11
-    },
-    {
-     "text": "semarakkan",
-     "start": 65.11,
-     "end": 65.65
-    },
-    {
-     "text": "sektor",
-     "start": 65.65,
-     "end": 65.97
-    }
-   ],
-   "start": 64.85,
-   "end": 65.97,
-   "y": 1300
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "tani",
-     "start": 65.97,
-     "end": 66.27
-    },
-    {
-     "text": "dan",
-     "start": 66.27,
-     "end": 66.45
-    },
-    {
-     "text": "perkukuh",
-     "start": 66.45,
-     "end": 66.91
-    },
-    {
-     "text": "keterjaminan",
-     "start": 66.91,
-     "end": 67.53
-    }
-   ],
-   "start": 65.97,
-   "end": 67.53,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "makanan",
-     "start": 67.53,
-     "end": 67.85
-    },
-    {
-     "text": "negara",
-     "start": 67.85,
-     "end": 68.27
-    }
-   ],
-   "start": 67.53,
-   "end": 68.43,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "selaras",
-     "start": 68.43,
-     "end": 69.05
-    },
-    {
-     "text": "aspirasi",
-     "start": 69.05,
-     "end": 69.53
-    },
-    {
-     "text": "Malaysia",
-     "start": 69.53,
-     "end": 69.89
-    }
-   ],
-   "start": 68.43,
-   "end": 69.89,
-   "y": 1400
-  },
-  {
-   "kind": "vo",
-   "words": [
-    {
-     "text": "MADANI.",
-     "start": 69.89,
-     "end": 70.35
-    }
-   ],
-   "start": 69.89,
-   "end": 70.65,
+   "start": 76.83,
+   "end": 78.15,
    "y": 1400
   }
  ],
@@ -1307,59 +1335,64 @@
    "bite"
   ],
   [
-   4.51,
-   8.809,
-   "vo"
-  ],
-  [
-   8.989,
-   11.559,
+   7.69,
+   10.26,
    "bite"
   ],
   [
-   11.739,
-   20.333,
-   "vo"
-  ],
-  [
-   20.513,
-   28.637,
-   "vo"
-  ],
-  [
-   28.817,
-   32.217,
+   15.62,
+   17.82,
    "bite"
   ],
   [
-   32.397,
-   36.187,
-   "vo"
-  ],
-  [
-   36.367,
-   38.467,
+   18.0,
+   21.8,
    "bite"
   ],
   [
-   38.647,
-   44.919,
-   "vo"
+   21.98,
+   27.03,
+   "bite"
   ],
   [
-   45.099,
-   55.328,
-   "vo"
+   27.21,
+   34.41,
+   "bite"
   ],
   [
-   55.508,
-   60.51,
-   "vo"
+   34.59,
+   37.79,
+   "bite"
   ],
   [
-   60.69,
-   70.453,
-   "vo"
+   37.97,
+   42.57,
+   "bite"
+  ],
+  [
+   42.75,
+   49.2,
+   "bite"
+  ],
+  [
+   49.38,
+   53.88,
+   "bite"
+  ],
+  [
+   59.04,
+   64.89,
+   "bite"
+  ],
+  [
+   65.07,
+   71.52,
+   "bite"
+  ],
+  [
+   71.7,
+   77.9,
+   "bite"
   ]
  ],
  "gfx": [
@@ -1385,10 +1418,10 @@
   {
    "type": "headline",
    "start": 4.51,
-   "beat": "L1",
+   "beat": "title",
    "kicker": "MENTERI KPKM DI SARAWAK",
    "text": "JELAJAH SEMARAK TANI",
-   "dur": 2.6,
+   "dur": 2.9,
    "hi": [
     "SEMARAK"
    ],
@@ -1397,17 +1430,17 @@
   },
   {
    "type": "location",
-   "start": 6.65,
-   "beat": "L1",
+   "start": 5.41,
+   "beat": "title",
    "title": "Pasar Tani Pekan Lawas",
    "sub": "Lawas, Sarawak",
-   "dur": 3.0,
+   "dur": 2.1,
    "y": 1080,
    "h": 110
   },
   {
    "type": "tag",
-   "start": 8.989,
+   "start": 7.69,
    "beat": "welcome",
    "text": "2 DIS 2026 • 7:30 PAGI",
    "dur": 2.4,
@@ -1416,68 +1449,109 @@
   },
   {
    "type": "lowerthird",
-   "start": 13.879,
-   "beat": "L2",
+   "start": 11.64,
+   "beat": "arrive",
    "name": "YB MENTERI KPKM",
    "role": "Menteri Pertanian dan Keterjaminan Makanan",
-   "dur": 3.2,
+   "dur": 1.9,
    "y": 330,
    "h": 140
   },
   {
    "type": "lowerthird",
-   "start": 15.959,
-   "beat": "L2",
+   "start": 13.54,
+   "beat": "arrive",
    "name": "PENGERUSI FAMA",
    "role": "Lembaga Pemasaran Pertanian Persekutuan",
-   "dur": 3.0,
+   "dur": 1.9,
    "accent": "red",
    "y": 1120,
    "h": 140
   },
   {
+   "type": "tag",
+   "start": 15.62,
+   "beat": "sila",
+   "text": "JALAN-JALAN PASAR TANI",
+   "dur": 2.2,
+   "y": 290,
+   "h": 80
+  },
+  {
    "type": "stamp",
-   "start": 16.939,
-   "beat": "L2",
-   "text": "TURUN PADANG!",
-   "dur": 1.5,
+   "start": 18.84,
+   "beat": "rm10",
+   "text": "RM10",
+   "dur": 1.6,
    "y": 420,
    "h": 190
   },
   {
-   "type": "chips",
-   "start": 20.513,
-   "beat": "L3a",
-   "title": "HASIL BUMI SARAWAK",
-   "items": [
-    [
-     "🥬",
-     "Sayur",
-     20.813
-    ],
-    [
-     "🐟",
-     "Ikan",
-     22.053
-    ],
-    [
-     "🍌",
-     "Buah",
-     22.973
-    ],
-    [
-     "🫙",
-     "Produk Desa",
-     24.193
-    ]
-   ],
-   "dur": 5.6,
-   "y": 440,
-   "h": 230
+   "type": "tag",
+   "start": 21.98,
+   "beat": "kelupis",
+   "text": "KUIH KELUPIS",
+   "dur": 2.4,
+   "y": 290,
+   "h": 80
   },
   {
    "type": "sticker",
-   "start": 31.477,
+   "start": 24.816,
+   "beat": "kelupis",
+   "emoji": "🍙",
+   "dur": 1.4,
+   "y": 420,
+   "h": 180
+  },
+  {
+   "type": "tag",
+   "start": 27.21,
+   "beat": "bisnes",
+   "text": "BERTANYA KHABAR PENIAGA",
+   "dur": 2.6,
+   "y": 290,
+   "h": 80
+  },
+  {
+   "type": "stamp",
+   "start": 35.29,
+   "beat": "udang",
+   "text": "RM20",
+   "dur": 1.6,
+   "y": 420,
+   "h": 190
+  },
+  {
+   "type": "sticker",
+   "start": 41.68,
+   "beat": "brownies",
+   "emoji": "🍫",
+   "dur": 1.2,
+   "y": 420,
+   "h": 180
+  },
+  {
+   "type": "tag",
+   "start": 42.75,
+   "beat": "nyaman",
+   "text": "NYAMAN = SEDAP (bahasa Sarawak)",
+   "dur": 3.0,
+   "y": 290,
+   "h": 80
+  },
+  {
+   "type": "stamp",
+   "start": 47.17,
+   "beat": "nyaman",
+   "text": "NANG NYAMAN!",
+   "dur": 1.8,
+   "y": 420,
+   "h": 190
+  },
+  {
+   "type": "sticker",
+   "start": 52.04,
    "beat": "kantin",
    "emoji": "🏫",
    "dur": 1.4,
@@ -1485,111 +1559,64 @@
    "h": 180
   },
   {
-   "type": "tag",
-   "start": 32.397,
-   "beat": "L3b",
-   "text": "MENYANTUNI PENIAGA",
-   "dur": 2.6,
-   "y": 290,
-   "h": 80
-  },
-  {
-   "type": "stamp",
-   "start": 36.367,
-   "beat": "nyaman",
-   "text": "NYAMAN!",
-   "dur": 1.6,
-   "y": 420,
-   "h": 190
-  },
-  {
-   "type": "checklist",
-   "start": 41.507,
-   "beat": "L3c",
-   "title": "WIRA MAKANAN NEGARA",
-   "items": [
-    [
-     "Petani",
-     41.507
-    ],
-    [
-     "Nelayan",
-     42.287
-    ],
-    [
-     "Usahawan",
-     42.767
-    ]
-   ],
-   "dur": 3.4,
-   "y": 380,
-   "h": 150
-  },
-  {
    "type": "flow",
-   "start": 45.099,
-   "beat": "L4a",
+   "start": 54.16,
+   "beat": "fama",
    "steps": [
     "PETANI",
     "PASAR TANI FAMA",
     "PENGGUNA"
    ],
-   "dur": 4.2,
-   "y": 1000,
+   "dur": 4.7,
+   "y": 440,
    "h": 300
   },
   {
-   "type": "checklist",
-   "start": 51.919,
-   "beat": "L4a",
-   "title": "UNTUNG BERSAMA",
-   "items": [
-    [
-     "Harga adil untuk peniaga",
-     52.459
-    ],
-    [
-     "Berpatutan untuk rakyat",
-     54.099
-    ]
-   ],
-   "dur": 3.8,
-   "y": 380,
-   "h": 150
+   "type": "stamp",
+   "start": 60.75,
+   "beat": "daun",
+   "text": "RM3",
+   "dur": 1.5,
+   "y": 420,
+   "h": 190
+  },
+  {
+   "type": "stamp",
+   "start": 70.563,
+   "beat": "nangka",
+   "text": "RM5 SEKILO",
+   "dur": 1.6,
+   "y": 420,
+   "h": 190
+  },
+  {
+   "type": "tag",
+   "start": 75.61,
+   "beat": "nona",
+   "text": "BUAH NONA • DURIAN BELANDA",
+   "dur": 2.8,
+   "y": 290,
+   "h": 80
   },
   {
    "type": "headline",
-   "start": 55.868,
-   "beat": "L4b",
-   "kicker": "KOMITMEN FAMA",
-   "text": "MEMPERKASA USAHAWAN TANI",
-   "dur": 3.6,
-   "hi": [
-    "USAHAWAN",
-    "TANI"
-   ],
-   "y": 410,
-   "h": 360
-  },
-  {
-   "type": "headline",
-   "start": 60.69,
-   "beat": "L5",
+   "start": 78.08,
+   "beat": "tutup",
    "kicker": "KPKM • FAMA",
    "text": "PERTANIAN TERAS EKONOMI RAKYAT",
-   "dur": 3.4,
+   "dur": 2.2,
    "hi": [
     "PERTANIAN"
    ],
-   "y": 410,
+   "y": 1060,
    "h": 360
   },
   {
    "type": "logocard",
-   "start": 66.91,
-   "beat": "L5",
-   "dur": 5.957,
-   "y": 960,
+   "start": 80.28,
+   "beat": "tutup",
+   "dur": 3.987,
+   "y": 1000,
    "h": 560
   }
  ],
@@ -1601,7 +1628,7 @@
   },
   {
    "name": "shutter",
-   "start": 0.36,
+   "start": 1.12,
    "volume": 0.55
   },
   {
@@ -1626,137 +1653,117 @@
   },
   {
    "name": "pop_long",
-   "start": 6.65,
-   "volume": 0.4
+   "start": 5.41,
+   "volume": 0.35
   },
   {
    "name": "whoosh_fast",
-   "start": 8.989,
+   "start": 7.69,
    "volume": 0.22
   },
   {
    "name": "applause_small",
-   "start": 8.989,
+   "start": 7.69,
    "volume": 0.18
   },
   {
    "name": "swoosh_accent",
-   "start": 13.879,
+   "start": 11.64,
    "volume": 0.3
   },
   {
    "name": "swoosh_accent",
-   "start": 15.959,
+   "start": 13.54,
    "volume": 0.3
-  },
-  {
-   "name": "pop_hard",
-   "start": 16.939,
-   "volume": 0.4
   },
   {
    "name": "whoosh_air",
-   "start": 20.513,
-   "volume": 0.25
+   "start": 15.62,
+   "volume": 0.22
   },
   {
-   "name": "pop_bubble",
-   "start": 20.813,
-   "volume": 0.5
-  },
-  {
-   "name": "pop_bubble",
-   "start": 22.053,
-   "volume": 0.5
-  },
-  {
-   "name": "pop_bubble",
-   "start": 22.973,
-   "volume": 0.5
-  },
-  {
-   "name": "pop_bubble",
-   "start": 24.193,
-   "volume": 0.5
-  },
-  {
-   "name": "click_select",
-   "start": 27.973,
-   "volume": 0.35
-  },
-  {
-   "name": "pop_long",
-   "start": 31.477,
-   "volume": 0.4
+   "name": "coins",
+   "start": 18.84,
+   "volume": 0.45
   },
   {
    "name": "swoosh_accent",
-   "start": 32.397,
+   "start": 21.98,
    "volume": 0.25
   },
   {
-   "name": "pop_hard",
-   "start": 36.367,
+   "name": "pop_long",
+   "start": 24.816,
    "volume": 0.4
   },
   {
-   "name": "click_ui",
-   "start": 41.507,
-   "volume": 0.55
+   "name": "whoosh_cine",
+   "start": 27.21,
+   "volume": 0.25
   },
   {
-   "name": "click_ui",
-   "start": 42.287,
-   "volume": 0.55
+   "name": "coins",
+   "start": 35.29,
+   "volume": 0.45
   },
   {
-   "name": "click_ui",
-   "start": 42.767,
-   "volume": 0.55
+   "name": "pop_bubble",
+   "start": 41.68,
+   "volume": 0.5
+  },
+  {
+   "name": "pop_hard",
+   "start": 47.17,
+   "volume": 0.4
+  },
+  {
+   "name": "pop_long",
+   "start": 52.04,
+   "volume": 0.4
   },
   {
    "name": "whoosh_cine",
-   "start": 45.099,
+   "start": 54.06,
    "volume": 0.3
   },
   {
    "name": "riser",
-   "start": 45.099,
+   "start": 54.16,
    "volume": 0.25
   },
   {
    "name": "impact_whoosh",
-   "start": 49.239,
+   "start": 55.06,
    "volume": 0.3
   },
   {
-   "name": "correct",
-   "start": 52.459,
-   "volume": 0.35
+   "name": "coins",
+   "start": 60.75,
+   "volume": 0.45
   },
   {
-   "name": "correct",
-   "start": 54.099,
-   "volume": 0.35
+   "name": "coins",
+   "start": 70.563,
+   "volume": 0.45
   },
   {
-   "name": "impact_big",
-   "start": 55.868,
-   "volume": 0.3
+   "name": "pop_bubble",
+   "start": 75.61,
+   "volume": 0.45
   },
   {
    "name": "whoosh_cine",
-   "start": 60.69,
+   "start": 78.08,
    "volume": 0.3
   },
   {
    "name": "impact_logo",
-   "start": 66.91,
+   "start": 80.28,
    "volume": 0.45
   },
   {
    "name": "positive",
-   "start": 69.89,
+   "start": 80.68,
    "volume": 0.3
   }
  ],
@@ -1769,92 +1776,224 @@
    "oy": 0.538
   },
   {
-   "start": 1.7,
+   "start": 2.48,
    "scale": 1.12,
    "piece": "hook",
-   "ox": 0.217,
-   "oy": 0.586
+   "ox": 0.2,
+   "oy": 0.589
   },
   {
-   "start": 8.989,
+   "start": 7.69,
    "scale": 1.0,
    "piece": "welcome",
    "ox": 0.767,
    "oy": 0.578
   },
   {
-   "start": 10.569,
+   "start": 9.25,
    "scale": 1.1,
    "piece": "welcome",
    "ox": 0.662,
    "oy": 0.586
   },
   {
-   "start": 28.817,
+   "start": 15.62,
    "scale": 1.0,
-   "piece": "kantin",
-   "ox": 0.417,
-   "oy": 0.446
+   "piece": "sila",
+   "ox": 0.459,
+   "oy": 0.537
   },
   {
-   "start": 30.737,
-   "scale": 1.14,
-   "piece": "kantin",
+   "start": 17.18,
+   "scale": 1.1,
+   "piece": "sila",
+   "ox": 0.357,
+   "oy": 0.43
+  },
+  {
+   "start": 18.0,
+   "scale": 1.0,
+   "piece": "rm10",
+   "ox": 0.376,
+   "oy": 0.421
+  },
+  {
+   "start": 21.28,
+   "scale": 1.12,
+   "piece": "rm10",
+   "ox": 0.702,
+   "oy": 0.41
+  },
+  {
+   "start": 21.98,
+   "scale": 1.0,
+   "piece": "kelupis",
+   "ox": 0.637,
+   "oy": 0.552
+  },
+  {
+   "start": 24.816,
+   "scale": 1.1,
+   "piece": "kelupis",
    "ox": 0.8,
-   "oy": 0.433
+   "oy": 0.517
   },
   {
-   "start": 36.367,
-   "scale": 1.06,
+   "start": 27.21,
+   "scale": 1.0,
+   "piece": "bisnes",
+   "ox": 0.8,
+   "oy": 0.577
+  },
+  {
+   "start": 29.12,
+   "scale": 1.1,
+   "piece": "bisnes",
+   "ox": 0.2,
+   "oy": 0.497
+  },
+  {
+   "start": 34.59,
+   "scale": 1.05,
+   "piece": "udang",
+   "ox": 0.8,
+   "oy": 0.631
+  },
+  {
+   "start": 35.29,
+   "scale": 1.14,
+   "piece": "udang",
+   "ox": 0.274,
+   "oy": 0.524
+  },
+  {
+   "start": 37.97,
+   "scale": 1.0,
+   "piece": "brownies",
+   "ox": 0.8,
+   "oy": 0.562
+  },
+  {
+   "start": 41.68,
+   "scale": 1.12,
+   "piece": "brownies",
+   "ox": 0.8,
+   "oy": 0.589
+  },
+  {
+   "start": 42.75,
+   "scale": 1.0,
    "piece": "nyaman",
-   "ox": 0.364,
+   "ox": 0.711,
+   "oy": 0.476
+  },
+  {
+   "start": 47.17,
+   "scale": 1.14,
+   "piece": "nyaman",
+   "ox": 0.278,
    "oy": 0.478
   },
   {
-   "start": 37.317,
-   "scale": 1.16,
-   "piece": "nyaman",
+   "start": 49.38,
+   "scale": 1.0,
+   "piece": "kantin",
+   "ox": 0.383,
+   "oy": 0.469
+  },
+  {
+   "start": 51.32,
+   "scale": 1.14,
+   "piece": "kantin",
+   "ox": 0.8,
+   "oy": 0.434
+  },
+  {
+   "start": 59.04,
+   "scale": 1.0,
+   "piece": "daun",
+   "ox": 0.65,
+   "oy": 0.523
+  },
+  {
+   "start": 61.49,
+   "scale": 1.1,
+   "piece": "daun",
+   "ox": 0.402,
+   "oy": 0.53
+  },
+  {
+   "start": 65.07,
+   "scale": 1.0,
+   "piece": "nangka",
+   "ox": 0.641,
+   "oy": 0.495
+  },
+  {
+   "start": 68.649,
+   "scale": 1.1,
+   "piece": "nangka",
+   "ox": 0.64,
+   "oy": 0.438
+  },
+  {
+   "start": 71.7,
+   "scale": 1.0,
+   "piece": "nona",
+   "ox": 0.329,
+   "oy": 0.482
+  },
+  {
+   "start": 75.61,
+   "scale": 1.12,
+   "piece": "nona",
    "ox": 0.2,
-   "oy": 0.509
+   "oy": 0.445
   }
  ],
  "cuts": [
   1.067,
   4.5,
-  5.633,
-  6.567,
-  7.967,
-  9.0,
-  11.733,
-  14.067,
-  15.967,
-  18.3,
-  20.5,
-  22.067,
-  23.933,
-  25.333,
-  27.233,
-  28.833,
-  32.4,
-  34.267,
-  36.367,
-  37.3,
-  38.633,
-  40.367,
-  41.767,
-  43.633,
-  45.1,
-  47.4,
-  49.267,
-  51.167,
-  53.5,
-  55.5,
+  6.0,
+  7.7,
+  10.433,
+  11.633,
+  13.533,
+  15.633,
+  18.0,
+  21.967,
+  23.167,
+  24.567,
+  27.2,
+  28.267,
+  30.633,
+  31.833,
+  32.267,
+  33.167,
+  33.467,
+  34.6,
+  35.2,
+  37.0,
+  37.967,
+  41.533,
+  42.767,
+  43.7,
+  47.167,
+  47.967,
+  49.367,
+  52.767,
+  54.067,
+  55.667,
   57.267,
-  59.133,
-  60.7,
-  63.833,
-  66.633,
-  69.933
+  59.033,
+  61.467,
+  65.067,
+  68.167,
+  71.7,
+  74.767,
+  78.067,
+  80.067,
+  81.867
  ],
  "pieces": [
   {
@@ -1865,27 +2004,32 @@
   {
    "id": "buka",
    "start": 4.51,
-   "end": 8.989
+   "end": 7.69
   },
   {
    "id": "tiba",
-   "start": 8.989,
-   "end": 20.513
+   "start": 7.69,
+   "end": 15.62
   },
   {
-   "id": "jalan",
-   "start": 20.513,
-   "end": 45.099
+   "id": "dalam",
+   "start": 15.62,
+   "end": 27.21
   },
   {
-   "id": "impak",
-   "start": 45.099,
-   "end": 60.69
+   "id": "luar",
+   "start": 27.21,
+   "end": 54.06
+  },
+  {
+   "id": "fama",
+   "start": 54.06,
+   "end": 78.08
   },
   {
    "id": "tutup",
-   "start": 60.69,
-   "end": 72.867
+   "start": 78.08,
+   "end": 84.267
   }
  ],
  "beats": [
@@ -1896,70 +2040,100 @@
    "end": 4.33
   },
   {
-   "id": "L1",
-   "kind": "vo",
+   "id": "title",
+   "kind": "broll",
    "start": 4.51,
-   "end": 8.809
+   "end": 7.51
   },
   {
    "id": "welcome",
    "kind": "bite",
-   "start": 8.989,
-   "end": 11.559
+   "start": 7.69,
+   "end": 10.26
   },
   {
-   "id": "L2",
-   "kind": "vo",
-   "start": 11.739,
-   "end": 20.333
+   "id": "arrive",
+   "kind": "broll",
+   "start": 10.44,
+   "end": 15.44
   },
   {
-   "id": "L3a",
-   "kind": "vo",
-   "start": 20.513,
-   "end": 28.637
-  },
-  {
-   "id": "kantin",
+   "id": "sila",
    "kind": "bite",
-   "start": 28.817,
-   "end": 32.217
+   "start": 15.62,
+   "end": 17.82
   },
   {
-   "id": "L3b",
-   "kind": "vo",
-   "start": 32.397,
-   "end": 36.187
+   "id": "rm10",
+   "kind": "bite",
+   "start": 18.0,
+   "end": 21.8
+  },
+  {
+   "id": "kelupis",
+   "kind": "bite",
+   "start": 21.98,
+   "end": 27.03
+  },
+  {
+   "id": "bisnes",
+   "kind": "bite",
+   "start": 27.21,
+   "end": 34.41
+  },
+  {
+   "id": "udang",
+   "kind": "bite",
+   "start": 34.59,
+   "end": 37.79
+  },
+  {
+   "id": "brownies",
+   "kind": "bite",
+   "start": 37.97,
+   "end": 42.57
   },
   {
    "id": "nyaman",
    "kind": "bite",
-   "start": 36.367,
-   "end": 38.467
+   "start": 42.75,
+   "end": 49.2
   },
   {
-   "id": "L3c",
-   "kind": "vo",
-   "start": 38.647,
-   "end": 44.919
+   "id": "kantin",
+   "kind": "bite",
+   "start": 49.38,
+   "end": 53.88
   },
   {
-   "id": "L4a",
-   "kind": "vo",
-   "start": 45.099,
-   "end": 55.328
+   "id": "fama",
+   "kind": "broll",
+   "start": 54.06,
+   "end": 58.86
   },
   {
-   "id": "L4b",
-   "kind": "vo",
-   "start": 55.508,
-   "end": 60.51
+   "id": "daun",
+   "kind": "bite",
+   "start": 59.04,
+   "end": 64.89
   },
   {
-   "id": "L5",
-   "kind": "vo",
-   "start": 60.69,
-   "end": 70.453
+   "id": "nangka",
+   "kind": "bite",
+   "start": 65.07,
+   "end": 71.52
+  },
+  {
+   "id": "nona",
+   "kind": "bite",
+   "start": 71.7,
+   "end": 77.9
+  },
+  {
+   "id": "tutup",
+   "kind": "broll",
+   "start": 78.08,
+   "end": 84.28
   }
  ]
 }

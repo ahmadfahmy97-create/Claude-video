@@ -36,7 +36,8 @@ Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (to
 
 # Jelajah Semarak Tani – Pasar Tani Pekan Lawas, Sarawak (composition `Lawas`)
 
-Montage edit (no to-camera talk in the footage): voice-over + natural-sound bites + motion graphics.
+v2 (current): no voice-over – the real conversations with the traders carry the story, with short music-only
+b-roll moments (title, arrival, FAMA message, close). The v1 voice-over EDL is kept in `scripts/edl_lawas_vo.py`.
 Script, lower thirds, social captions and hashtags: [`lawas/SKRIP_LAWAS.md`](lawas/SKRIP_LAWAS.md).
 
 1. `scripts/transcribe.py /home/user/raw_short transcripts_lawas` – clips symlinked as `04xx.MP4`.
