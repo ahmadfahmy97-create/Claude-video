@@ -1,11 +1,30 @@
-# Lawatan FAMA – Pasar Tani Kekal Simpang 4 (Remotion edit)
+# FAMA short-form edits (Remotion)
+
+## Current project: Maragang GreenValley Dairy, Lawas (Jelajah Semarak Tani KPKM, 2 Dis 2026)
+
+- Creative brief, 3 storyboards, hooks, post caption & hashtags: `docs/maragang/BRIEF_KREATIF.md`
+- Edit (concept B, mesra rakyat): `scripts/edl_maragang.py`; transcripts: `transcripts/maragang/`
+- Raw clips DJI_20261202*_0454_D … _0477_D in `/home/user/raw` (from the Drive folder).
+
+```bash
+python3 scripts/transcribe.py /home/user/raw transcripts/maragang
+EDL=edl_maragang TRANSCRIPTS=transcripts/maragang WORK_DIR=/home/user/work_maragang python3 scripts/build.py
+python3 scripts/faces.py
+npm run preview   # out/preview.mp4
+```
+
+Music: Mixkit #989 "Sports Highlights" (`public/music/m989.mp3`).
+
+---
+
+## Previous project: Lawatan FAMA – Pasar Tani Kekal Simpang 4
 
 Vertical 1080×1920 / 30 fps short for TikTok & Instagram Reels, built with Remotion.
 
 ## Pipeline
 
 1. `scripts/transcribe.py <raw_dir> transcripts` – faster-whisper (large-v3-turbo) with word timestamps.
-2. `scripts/edl.py` – the edit: which sentences are used, b-roll, motion graphics, SFX and punch-ins
+2. `scripts/edl.py` (select another with `EDL=edl_<name>`; `TRANSCRIPTS=<dir>`) – the edit: which sentences are used, b-roll, motion graphics, SFX and punch-ins
    (all anchored to source-audio timestamps).
 3. `scripts/build.py` – trims pauses, cuts the footage + cleaned voice into `public/footage/base.mp4`
    and writes `src/timeline.json` (captions, graphics, SFX, zooms, speech intervals).

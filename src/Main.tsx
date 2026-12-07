@@ -18,7 +18,9 @@ type Zoom = {start: number; scale: number; piece: string; ox?: number; oy?: numb
 const zooms = timeline.zooms as Zoom[];
 const pieces = timeline.pieces as {id: string; start: number; end: number}[];
 
-const MUSIC = 'music/m473.mp3';
+const MUSIC = 'music/m989.mp3';
+// sections with no dialogue: let the music breathe
+const MUSIC_UP = new Set(['react', 'tease', 'where', 'welcome', 'photo', 'labels', 'outro']);
 // Closing logo sting (landscape 1920x1080, 5 s, no audio) appended after the edit.
 export const CLOSING_FRAMES = 150;
 const MAIN_FRAMES = timeline.durationInFrames;
@@ -107,7 +109,7 @@ const musicVolume = (frame: number, fps: number, total: number) => {
     d = Math.min(d, Math.abs(t - s), Math.abs(t - e));
   }
   const piece = pieces.find((p) => t >= p.start && t < p.end)?.id;
-  const open = piece === 'react' ? 0.34 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
+  const open = piece && MUSIC_UP.has(piece) ? 0.36 : frame >= MAIN_FRAMES ? 0.3 : 0.24;
   const under = 0.075; // music sits ~-22 dB under the voice
   let v = interpolate(d, [0, 0.35], [under, open], {extrapolateRight: 'clamp'});
   v *= interpolate(frame, [0, 12], [0.6, 1], {extrapolateRight: 'clamp'});

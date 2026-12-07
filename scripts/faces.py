@@ -11,8 +11,9 @@ import cv2
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE_NAME = os.environ.get("FACES_CACHE", "faces.json")
 MODEL = os.environ.get("YUNET", "/home/user/models/yunet.onnx")
-CACHE = f"{ROOT}/src/faces.json"
+CACHE = f"{ROOT}/src/{CACHE_NAME}"
 W, H, STEP = 540, 960, 3  # analyse at half res, every 3rd frame (10 fps)
 
 tl = json.load(open(f"{ROOT}/src/timeline.json"))
@@ -109,7 +110,11 @@ SIZES = {  # height, candidate centre ys (inside the 230..1480 safe band)
     "price": (280, [980, 420, 1100]),
     "calendar": (340, [960, 420, 1060]),
     "sara": (240, [980, 400, 1100]),
-    "checklist": (150, [1060, 380, 980]),
+    "checklist": (210, [1060, 380, 980]),
+    "clock": (70, [300]),
+    "cheese": (210, [430, 1000, 1100]),
+    "flow": (330, [1000, 430, 1080]),
+    "nameplate": (140, [1100, 300]),
     "warning": (290, [980, 410, 1080]),
     "question": (240, [400, 980]),
     "endcard": (420, [1000, 1080, 440]),

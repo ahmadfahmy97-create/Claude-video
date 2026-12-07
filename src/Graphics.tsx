@@ -401,7 +401,7 @@ const Checklist: React.FC<{g: G}> = ({g}) => {
   const {frame, fps, exit} = useAnim(g.dur);
   return (
     <Centered y={g.y ?? 420} style={{opacity: exit}}>
-      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>UNTUNG BERSAMA</div>
+      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>{g.title ?? 'UNTUNG BERSAMA'}</div>
       <div style={{display: 'flex', gap: 16, flexWrap: 'wrap', justifyContent: 'center'}}>
         {(g.items as [string, number][]).map(([name, at], i) => {
           const f = Math.round((at - g.start) * fps);
@@ -565,6 +565,196 @@ const Sticker: React.FC<{g: G}> = ({g}) => {
   );
 };
 
+
+// ------------------------------------------------------------------------------ Maragang pieces
+const NamePlate: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur);
+  const bar = spring({frame: frame - 4, fps, config: {damping: 16, stiffness: 160}});
+  return (
+    <div style={{position: 'absolute', left: SAFE.left, top: g.y ?? 1100, transform: 'translateY(-50%)', opacity: exit, maxWidth: SAFE_W}}>
+      <div
+        style={{
+          display: 'inline-block',
+          fontFamily: MONT,
+          fontWeight: 900,
+          fontSize: 28,
+          letterSpacing: 2,
+          color: C.black,
+          background: C.yellow,
+          padding: '6px 16px',
+          borderRadius: '10px 10px 0 0',
+          transform: `translateX(${interpolate(enter, [0, 1], [-500, 0])}px)`,
+        }}
+      >
+        {g.kicker}
+      </div>
+      <div
+        style={{
+          background: 'rgba(6,78,59,0.93)',
+          borderLeft: `12px solid ${C.yellow}`,
+          padding: '14px 26px 16px',
+          borderRadius: '0 16px 16px 16px',
+          boxShadow: '0 12px 30px rgba(0,0,0,0.4)',
+          clipPath: `inset(0 ${(1 - bar) * 100}% 0 0)`,
+        }}
+      >
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 40, color: 'white', lineHeight: 1.1}}>{g.name}</div>
+        <div style={{fontFamily: MONT, fontWeight: 700, fontSize: 28, color: '#BBF7D0', marginTop: 4}}>{g.role}</div>
+      </div>
+    </div>
+  );
+};
+
+// POV time stamp, e.g. "09:27 PG" with a ticking REC dot
+const Clock: React.FC<{g: G}> = ({g}) => {
+  const {frame, enter, exit} = useAnim(g.dur, 6);
+  const blink = Math.floor(frame / 15) % 2 === 0 ? 1 : 0.25;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: SAFE.left,
+        top: g.y ?? 300,
+        transform: `translateY(-50%) translateY(${interpolate(enter, [0, 1], [-40, 0])}px)`,
+        opacity: Math.min(enter, exit),
+        display: 'flex',
+        alignItems: 'center',
+        gap: 14,
+        background: 'rgba(0,0,0,0.62)',
+        padding: '10px 22px',
+        borderRadius: 14,
+        border: '2px solid rgba(255,255,255,0.35)',
+      }}
+    >
+      <div style={{width: 22, height: 22, borderRadius: '50%', background: C.red, opacity: blink}} />
+      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 40, color: 'white', letterSpacing: 2, fontVariantNumeric: 'tabular-nums'}}>{g.time}</div>
+      {g.label ? <div style={{fontFamily: MONT, fontWeight: 800, fontSize: 30, color: C.yellow, letterSpacing: 1}}>{g.label}</div> : null}
+    </div>
+  );
+};
+
+// product label card for the cheese platter
+const Cheese: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur, 6);
+  const s = spring({frame, fps, config: {damping: 11, stiffness: 230, mass: 0.6}});
+  return (
+    <Centered y={g.y ?? 420} style={{opacity: exit}}>
+      <div
+        style={{
+          transform: `scale(${interpolate(s, [0, 1], [0.4, 1])}) rotate(${interpolate(s, [0, 1], [-14, -3])}deg)`,
+          opacity: interpolate(s, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'}),
+          background: 'white',
+          borderRadius: 26,
+          padding: '16px 34px 18px',
+          boxShadow: '0 16px 44px rgba(0,0,0,0.45)',
+          border: `7px solid ${C.yellow}`,
+          textAlign: 'center',
+        }}
+      >
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 28, color: C.green, letterSpacing: 2}}>{g.kicker ?? 'KEJU TEMPATAN'}</div>
+        <div style={{fontFamily: ANTON, fontSize: 92, color: C.black, lineHeight: 1.02}}>{g.text}</div>
+      </div>
+    </Centered>
+  );
+};
+
+// Kerbau -> Susu -> Keju value chain
+const Flow: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur);
+  const steps: [string, string][] = g.steps;
+  return (
+    <Centered y={g.y ?? 430} style={{opacity: exit}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 10}}>
+        {steps.map(([icon, label], i) => {
+          const at = Math.round((g.at?.[i] ?? i * 0.5) * fps);
+          const s = spring({frame: frame - at, fps, config: {damping: 10, stiffness: 240, mass: 0.5}});
+          const arrow = spring({frame: frame - at - 6, fps, config: {damping: 14, stiffness: 200}});
+          return (
+            <React.Fragment key={i}>
+              <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s})`, opacity: s}}>
+                <div
+                  style={{
+                    width: 190,
+                    height: 190,
+                    borderRadius: '50%',
+                    background: 'white',
+                    border: `8px solid ${i === steps.length - 1 ? C.yellow : C.green}`,
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontSize: 104,
+                    boxShadow: '0 12px 30px rgba(0,0,0,0.4)',
+                  }}
+                >
+                  {icon}
+                </div>
+                <div style={{fontFamily: ANTON, fontSize: 58, color: i === steps.length - 1 ? C.yellow : 'white', marginTop: 6, ...stroke(10)}}>{label}</div>
+              </div>
+              {i < steps.length - 1 ? (
+                <div style={{fontFamily: ANTON, fontSize: 70, color: C.yellow, opacity: arrow, transform: `translateX(${interpolate(arrow, [0, 1], [-20, 0])}px)`, marginBottom: 60, ...stroke(8)}}>
+                  ➜
+                </div>
+              ) : null}
+            </React.Fragment>
+          );
+        })}
+      </div>
+    </Centered>
+  );
+};
+
+// camera-flash for the group photo
+const Flash: React.FC<{g: G}> = ({g}) => {
+  const frame = useCurrentFrame();
+  return <AbsoluteFill style={{background: 'white', opacity: interpolate(frame, [0, 2, 9], [0, 0.85, 0], {extrapolateRight: 'clamp'})}} />;
+};
+
+// big opening title with letterbox bars
+const Title: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur, 10);
+  const lines: string[] = g.lines;
+  return (
+    <AbsoluteFill style={{opacity: exit}}>
+      <Centered y={g.y ?? 440}>
+        <div
+          style={{
+            fontFamily: MONT,
+            fontWeight: 900,
+            fontSize: 32,
+            letterSpacing: 6,
+            color: C.yellow,
+            opacity: interpolate(frame, [0, 10], [0, 1], {extrapolateRight: 'clamp'}),
+            ...stroke(6),
+          }}
+        >
+          {g.kicker}
+        </div>
+        {lines.map((l, i) => {
+          const s = spring({frame: frame - 4 - i * 5, fps, config: {damping: 14, stiffness: 180, mass: 0.6}});
+          return (
+            <div
+              key={i}
+              style={{
+                fontFamily: ANTON,
+                fontSize: i === 0 ? 118 : 96,
+                lineHeight: 1.02,
+                color: i === lines.length - 1 && g.accentLast ? C.yellow : 'white',
+                clipPath: `inset(${(1 - s) * 100}% 0 0 0)`,
+                transform: `translateY(${interpolate(s, [0, 1], [60, 0])}px)`,
+                textShadow: '0 10px 30px rgba(0,0,0,0.6)',
+                ...stroke(12),
+                textAlign: 'center',
+              }}
+            >
+              {l}
+            </div>
+          );
+        })}
+      </Centered>
+    </AbsoluteFill>
+  );
+};
+
 export const Graphic: React.FC<{g: G}> = ({g}) => {
   switch (g.type) {
     case 'headline':
@@ -597,6 +787,18 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Question g={g} />;
     case 'endcard':
       return <EndCard g={g} />;
+    case 'nameplate':
+      return <NamePlate g={g} />;
+    case 'clock':
+      return <Clock g={g} />;
+    case 'cheese':
+      return <Cheese g={g} />;
+    case 'flow':
+      return <Flow g={g} />;
+    case 'flash':
+      return <Flash g={g} />;
+    case 'title':
+      return <Title g={g} />;
     default:
       return null;
   }

@@ -15,10 +15,30 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
-from edl import PIECES  # noqa: E402
+import importlib  # noqa: E402
+PIECES = importlib.import_module(os.environ.get("EDL", "edl")).PIECES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.environ.get("RAW_DIR", "/home/user/raw")
+TRANS = os.environ.get("TRANSCRIPTS", "transcripts")
+
+
+def rawpath(clip):
+    """Clip id -> raw file. Accepts a bare stem or a DJI sequence number like '0457'."""
+    p = f"{RAW}/{clip}.MP4"
+    if os.path.exists(p):
+        return p
+    import glob
+    m = glob.glob(f"{RAW}/*_{clip}_D.MP4")
+    return m[0] if m else p
+
+
+def trans(clip):
+    p = f"{ROOT}/{TRANS}/{clip}.json"
+    if os.path.exists(p):
+        return p
+    import glob
+    return glob.glob(f"{ROOT}/{TRANS}/*_{clip}_D.json")[0]
 WORK = os.environ.get("WORK_DIR", "/home/user/work")
 FPS = 30
 SR = 48000
@@ -34,7 +54,7 @@ def audio(clip):
     if clip not in _audio:
         npy = f"{WORK}/{clip}_48k.npy"
         if not os.path.exists(npy):
-            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{RAW}/{clip}.MP4", "-vn", "-ac", "1",
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", rawpath(clip), "-vn", "-ac", "1",
                                   "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
             np.save(npy, np.frombuffer(raw, dtype=np.float32))
         _audio[clip] = np.load(npy)
@@ -55,7 +75,7 @@ def band_db(x):
 
 
 def words_of(clip):
-    d = json.load(open(f"{ROOT}/transcripts/{clip}.json"))
+    d = json.load(open(trans(clip)))
     return [w for s in d["segments"] for w in s["words"]]
 
 
@@ -203,7 +223,7 @@ def render_chunk(i_c):
     key = f"{clip}|{src:.4f}|{n}"
     if os.path.exists(out) and os.path.exists(out + ".key") and open(out + ".key").read() == key:
         return out
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{src:.4f}", "-i", f"{RAW}/{clip}.MP4",
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{src:.4f}", "-i", rawpath(clip),
                     "-map", "0:v:0", "-an", "-vf",
                     "fps=30,scale=1080:1920:flags=lanczos,eq=contrast=1.04:saturation=1.10,format=yuv420p",
                     "-frames:v", str(n), "-c:v", "libx264", "-preset", "fast", "-crf", "15",
@@ -327,7 +347,8 @@ for po in pieces_out:
     pg.sort(key=lambda g: g["start"])
     # a new box graphic replaces the previous one (a stamp may sit on top of a combo card)
     for a, b in zip(pg, pg[1:]):
-        if a["type"] in ("heat",) or b["type"] in ("heat",):
+        free = ("heat", "clock", "flash", "sticker")  # overlays that may sit alongside a box graphic
+        if a["type"] in free or b["type"] in free:
             continue
         if a["type"] == "combo" and b["type"] == "stamp":
             b["over"] = True
