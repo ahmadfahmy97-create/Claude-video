@@ -46,7 +46,7 @@ SEQ = [
     ),
     dict(
         id="L2", kind="vo", section="tiba",
-        shots=[("0434", 19.0), ("0433", 1.8), ("0424", 21.6), ("0431", 0.8)],
+        shots=[("0434", 19.0), ("0431", 0.8), ("0433", 1.8), ("0424", 21.6)],
         gfx=[
             ("YB", "lowerthird", dict(name="YB MENTERI KPKM", role="Menteri Pertanian dan Keterjaminan Makanan", dur=3.2)),
             ("Pengerusi", "lowerthird", dict(name="PENGERUSI FAMA", role="Lembaga Pemasaran Pertanian Persekutuan", dur=3.0, accent="red")),
