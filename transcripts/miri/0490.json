@@ -1,0 +1,37 @@
+{
+ "clip": "0490",
+ "duration": 31.104,
+ "segments": [
+  {
+   "start": 0.08,
+   "end": 7.66,
+   "text": "Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 0.08,
+     "e": 0.66,
+     "p": 0.516
+    },
+    {
+     "w": " kasih",
+     "s": 0.66,
+     "e": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": " kerana",
+     "s": 0.84,
+     "e": 6.06,
+     "p": 0.847
+    },
+    {
+     "w": " menonton!",
+     "s": 6.06,
+     "e": 7.66,
+     "p": 0.954
+    }
+   ]
+  }
+ ]
+}

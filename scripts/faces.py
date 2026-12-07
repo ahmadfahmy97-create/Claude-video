@@ -116,6 +116,11 @@ SIZES = {  # height, candidate centre ys (inside the 230..1480 safe band)
     "location": (110, [300, 1080]),
     "tag": (80, [290, 1080]),
     "sticker": (180, [1020, 420, 640]),
+    "lowerthird": (150, [1110, 1000, 400]),
+    "title": (420, [820, 900, 700]),
+    "datechip": (70, [300, 1080]),
+    "chips": (330, [440, 980, 1040]),
+    "journey": (240, [450, 1000, 1080]),
 }
 placed = []
 for g in tl["gfx"]:

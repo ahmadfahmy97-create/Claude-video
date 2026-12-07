@@ -1,0 +1,91 @@
+{
+ "clip": "vo3",
+ "duration": 7.264,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.92,
+   "text": "Dalam majlis yang sama, insentif input pertanian diserahkan kepada pengusaha nanas Zon Utara.",
+   "words": [
+    {
+     "w": " Dalam",
+     "s": 0.0,
+     "e": 0.8,
+     "p": 0.992
+    },
+    {
+     "w": " majlis",
+     "s": 0.8,
+     "e": 1.22,
+     "p": 0.982
+    },
+    {
+     "w": " yang",
+     "s": 1.22,
+     "e": 1.38,
+     "p": 1.0
+    },
+    {
+     "w": " sama,",
+     "s": 1.38,
+     "e": 1.72,
+     "p": 0.999
+    },
+    {
+     "w": " insentif",
+     "s": 2.66,
+     "e": 3.08,
+     "p": 0.972
+    },
+    {
+     "w": " input",
+     "s": 3.08,
+     "e": 3.4,
+     "p": 0.987
+    },
+    {
+     "w": " pertanian",
+     "s": 3.4,
+     "e": 3.96,
+     "p": 0.998
+    },
+    {
+     "w": " diserahkan",
+     "s": 3.96,
+     "e": 4.62,
+     "p": 0.999
+    },
+    {
+     "w": " kepada",
+     "s": 4.62,
+     "e": 4.94,
+     "p": 0.999
+    },
+    {
+     "w": " pengusaha",
+     "s": 4.94,
+     "e": 5.5,
+     "p": 0.663
+    },
+    {
+     "w": " nanas",
+     "s": 5.5,
+     "e": 6.0,
+     "p": 0.892
+    },
+    {
+     "w": " Zon",
+     "s": 6.0,
+     "e": 6.48,
+     "p": 0.713
+    },
+    {
+     "w": " Utara.",
+     "s": 6.48,
+     "e": 6.92,
+     "p": 0.997
+    }
+   ]
+  }
+ ]
+}

@@ -72,7 +72,7 @@ const Headline: React.FC<{g: G}> = ({g}) => {
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px', marginTop: 14, maxWidth: SAFE_W}}>
         {words.map((w, i) => {
           const s = spring({frame: frame - 3 - i * 2, fps, config: {damping: 12, stiffness: 220, mass: 0.5}});
-          const hi = w === 'SARA';
+          const hi = (g.hi ?? ['SARA']).some((h: string) => w.replace(/[^A-Z0-9]/gi, '') === h);
           return (
             <span
               key={i}
@@ -401,7 +401,7 @@ const Checklist: React.FC<{g: G}> = ({g}) => {
   const {frame, fps, exit} = useAnim(g.dur);
   return (
     <Centered y={g.y ?? 420} style={{opacity: exit}}>
-      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>UNTUNG BERSAMA</div>
+      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>{g.title ?? 'UNTUNG BERSAMA'}</div>
       <div style={{display: 'flex', gap: 16, flexWrap: 'wrap', justifyContent: 'center'}}>
         {(g.items as [string, number][]).map(([name, at], i) => {
           const f = Math.round((at - g.start) * fps);
@@ -565,6 +565,126 @@ const Sticker: React.FC<{g: G}> = ({g}) => {
   );
 };
 
+
+// ------------------------------------------------------------------ Miri additions
+const LowerThird: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur, 10);
+  const bar = spring({frame, fps, config: {damping: 16, stiffness: 160}});
+  const txt = spring({frame: frame - 5, fps, config: {damping: 15, stiffness: 170}});
+  const sweep = interpolate(frame, [8, 30], [-120, 120], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div style={{position: 'absolute', left: SAFE.left, top: g.y ?? 1110, transform: 'translateY(-50%)', opacity: exit, maxWidth: SAFE_W}}>
+      <div style={{display: 'flex', alignItems: 'stretch', filter: 'drop-shadow(0 10px 24px rgba(0,0,0,0.45))'}}>
+        <div style={{width: 12, background: 'linear-gradient(#FFE27A, #C9971C)', transform: `scaleY(${bar})`, borderRadius: 6}} />
+        <div
+          style={{
+            marginLeft: 10,
+            overflow: 'hidden',
+            borderRadius: 14,
+            clipPath: `inset(0 ${interpolate(bar, [0, 1], [100, 0])}% 0 0)`,
+            background: 'linear-gradient(120deg, rgba(6,78,59,0.94), rgba(10,110,60,0.90))',
+            padding: '14px 28px 16px 24px',
+            position: 'relative',
+          }}
+        >
+          <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(100deg, transparent 40%, rgba(255,255,255,0.22) 50%, transparent 60%)', transform: `translateX(${sweep}%)`}} />
+          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 44, color: 'white', lineHeight: 1.1, transform: `translateX(${interpolate(txt, [0, 1], [-30, 0])}px)`, opacity: txt}}>
+            {g.name}
+          </div>
+          <div style={{fontFamily: MONT, fontWeight: 700, fontSize: 30, color: '#FFE27A', letterSpacing: 0.5, marginTop: 2, transform: `translateX(${interpolate(txt, [0, 1], [-30, 0])}px)`, opacity: txt}}>
+            {g.role}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const TitleCard: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur, 7);
+  const words: string[] = g.text.split(' ');
+  const sub = spring({frame: frame - 12, fps, config: {damping: 14, stiffness: 180}});
+  return (
+    <AbsoluteFill style={{opacity: exit}}>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0.15), rgba(0,0,0,0.55))', opacity: enter}} />
+      <Centered y={g.y ?? 820}>
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, letterSpacing: 4, color: C.black, background: C.yellow, padding: '10px 26px', borderRadius: 12,
+          transform: `scale(${interpolate(enter, [0, 1], [0.6, 1])})`, opacity: enter}}>{g.kicker}</div>
+        <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 22px', marginTop: 10}}>
+          {words.map((w, i) => {
+            const s = spring({frame: frame - 2 - i * 3, fps, config: {damping: 10, stiffness: 240, mass: 0.6}});
+            return (
+              <span key={i} style={{fontFamily: ANTON, fontSize: 150, lineHeight: 1.0, color: i === words.length - 1 ? C.yellow : 'white',
+                transform: `translateY(${interpolate(s, [0, 1], [80, 0])}px) scale(${interpolate(s, [0, 1], [1.6, 1])})`, opacity: s,
+                textShadow: '0 14px 40px rgba(0,0,0,0.6)', ...stroke(14)}}>{w}</span>
+            );
+          })}
+        </div>
+        <div style={{display: 'flex', alignItems: 'center', gap: 12, marginTop: 14, opacity: sub, transform: `translateY(${interpolate(sub, [0, 1], [24, 0])}px)`}}>
+          <Pin size={50} />
+          <span style={{fontFamily: MONT, fontWeight: 800, fontSize: 40, color: 'white', ...stroke(8)}}>{g.sub}</span>
+        </div>
+      </Centered>
+    </AbsoluteFill>
+  );
+};
+
+const DateChip: React.FC<{g: G}> = ({g}) => {
+  const {enter, exit} = useAnim(g.dur);
+  return (
+    <div style={{position: 'absolute', left: SAFE.left, top: g.y ?? 300, transform: `translateY(-50%) scale(${enter})`, transformOrigin: 'left center', opacity: exit,
+      background: 'white', borderRadius: 999, padding: '10px 26px', fontFamily: MONT, fontWeight: 900, fontSize: 36, color: C.deep, boxShadow: '0 10px 26px rgba(0,0,0,0.35)'}}>
+      📅 {g.text}
+    </div>
+  );
+};
+
+const Chips: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, enter, exit} = useAnim(g.dur);
+  return (
+    <Centered y={g.y ?? 430} style={{opacity: exit}}>
+      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 36, color: 'white', background: C.green, borderRadius: 999, padding: '8px 24px', letterSpacing: 1, opacity: enter}}>{g.title}</div>
+      <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 8}}>
+        {(g.items as [string, number][]).map(([v, at], i) => {
+          const f = Math.round((at - g.start) * fps);
+          const s = spring({frame: frame - f, fps, config: {damping: 9, stiffness: 260, mass: 0.6}});
+          return (
+            <div key={i} style={{fontFamily: ANTON, fontSize: 120, lineHeight: 1.05, color: i % 2 ? C.yellow : 'white', opacity: interpolate(s, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'}),
+              transform: `scale(${interpolate(s, [0, 1], [2, 1])}) rotate(${i % 2 ? 3 : -3}deg)`, textShadow: '0 12px 30px rgba(0,0,0,0.5)', ...stroke(14)}}>{v}</div>
+          );
+        })}
+      </div>
+    </Centered>
+  );
+};
+
+const Journey: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, exit} = useAnim(g.dur);
+  const icons = ['🌱', '🏭', '🛒'];
+  const steps: string[] = g.steps;
+  const at: number[] = g.at;
+  const W = 760;
+  const lineP = interpolate(frame, [Math.round((at[0] - g.start) * fps), Math.round((at[at.length - 1] - g.start) * fps)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <Centered y={g.y ?? 450} style={{opacity: exit}}>
+      <div style={{position: 'relative', width: W, height: 230}}>
+        <div style={{position: 'absolute', left: 90, top: 78, width: W - 180, height: 10, borderRadius: 5, background: 'rgba(255,255,255,0.35)'}} />
+        <div style={{position: 'absolute', left: 90, top: 78, width: (W - 180) * lineP, height: 10, borderRadius: 5, background: C.yellow, boxShadow: '0 0 18px rgba(255,214,10,0.8)'}} />
+        {steps.map((st, i) => {
+          const s = spring({frame: frame - Math.round((at[i] - g.start) * fps), fps, config: {damping: 9, stiffness: 240, mass: 0.6}});
+          const x = 90 + ((W - 180) * i) / (steps.length - 1);
+          return (
+            <div key={i} style={{position: 'absolute', left: x - 90, top: 0, width: 180, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s})`, opacity: s}}>
+              <div style={{width: 160, height: 160, borderRadius: '50%', background: 'white', border: `8px solid ${i === steps.length - 1 ? C.yellow : C.green}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 84, boxShadow: '0 12px 30px rgba(0,0,0,0.4)'}}>{icons[i]}</div>
+              <div style={{fontFamily: ANTON, fontSize: 54, color: 'white', marginTop: 6, ...stroke(9)}}>{st}</div>
+            </div>
+          );
+        })}
+      </div>
+    </Centered>
+  );
+};
+
 export const Graphic: React.FC<{g: G}> = ({g}) => {
   switch (g.type) {
     case 'headline':
@@ -597,6 +717,16 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Question g={g} />;
     case 'endcard':
       return <EndCard g={g} />;
+    case 'lowerthird':
+      return <LowerThird g={g} />;
+    case 'title':
+      return <TitleCard g={g} />;
+    case 'datechip':
+      return <DateChip g={g} />;
+    case 'chips':
+      return <Chips g={g} />;
+    case 'journey':
+      return <Journey g={g} />;
     default:
       return null;
   }

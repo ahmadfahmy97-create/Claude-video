@@ -15,11 +15,12 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(__file__))
-from edl import PIECES  # noqa: E402
+from edl import PIECES, VO  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW = os.environ.get("RAW_DIR", "/home/user/raw")
-WORK = os.environ.get("WORK_DIR", "/home/user/work")
+RAW = os.environ.get("RAW_DIR", "/home/user/raw2")
+TRANS = f"{ROOT}/transcripts/miri"
+WORK = os.environ.get("WORK_DIR", "/home/user/work2")
 FPS = 30
 SR = 48000
 os.makedirs(WORK, exist_ok=True)
@@ -55,7 +56,7 @@ def band_db(x):
 
 
 def words_of(clip):
-    d = json.load(open(f"{ROOT}/transcripts/{clip}.json"))
+    d = json.load(open(f"{TRANS}/{clip}.json"))
     return [w for s in d["segments"] for w in s["words"]]
 
 
@@ -102,7 +103,32 @@ voice_parts = []
 video_chunks = []  # (clip, src_in, nframes)
 pieces_out = []
 
+vo_events = []
 for p in PIECES:
+    if "shots" in p:
+        start = timeline_frames
+        gain = p.get("nat", 0.3)
+        for (clip, vin, dur) in p["shots"]:
+            n = round(dur * FPS)
+            seg = audio(clip)[int(round(vin * SR)): int(round(vin * SR)) + int(round(n * SR / FPS))].copy()
+            need = int(round(n * SR / FPS))
+            if len(seg) < need:
+                seg = np.pad(seg, (0, need - len(seg)))
+            fade = int(0.03 * SR)
+            seg[:fade] *= np.linspace(0, 1, fade)
+            seg[-fade:] *= np.linspace(1, 0, fade)
+            voice_parts.append((p["id"], seg, gain))
+            video_chunks.append((clip, vin, n))
+            timeline_frames += n
+        s0 = start / FPS
+
+        def to_out(t, s0=s0):
+            return s0 + t
+
+        if p.get("vo"):
+            vo_events.append(dict(file=f"vo/{p['vo']}.wav", start=round(s0 + p.get("vo_at", 0.2), 3), id=p["vo"]))
+        pieces_out.append(dict(p=p, mapped=None, to_out=to_out, start=start, end=timeline_frames))
+        continue
     subs = []
     for (a, b) in p["ranges"]:
         subs += tighten_range(p["clip"], a, b, p.get("tighten"))
@@ -232,6 +258,12 @@ caption_pages = []
 speech = []
 for po in pieces_out:
     p = po["p"]
+    if "shots" in p:
+        if not p.get("vo"):
+            continue
+        p = dict(p, caption=VO[p["vo"]]["text"], clip=p["vo"], ranges=[(0, 999)])
+        off = po["start"] / FPS + po["p"].get("vo_at", 0.2)
+        po = dict(po, to_out=lambda t, off=off: off + t)
     if not p.get("caption"):
         continue
     ws = [w for w in words_of(p["clip"])
@@ -317,8 +349,10 @@ for po in pieces_out:
     pg = []
     for (t, typ, props) in p.get("gfx", []):
         props = dict(props)
-        if typ == "checklist":
+        if typ in ("checklist", "chips"):
             props["items"] = [[name, round(to_out(tt), 3)] for name, tt in props["items"]]
+        if typ == "journey":
+            props["at"] = [round(to_out(tt), 3) for tt in props["at"]]
         g = dict(type=typ, start=round(to_out(t), 3), piece=p["id"], **props)
         # never spill into the next section
         spill = {"bigstat": 0.5, "stamp": 0.6, "sticker": 0.7}.get(typ, 0.0)  # let the big number breathe over the cut
@@ -353,6 +387,6 @@ for (clip, src, n) in video_chunks:
 
 zooms.sort(key=lambda z: z["start"])
 json.dump(dict(fps=FPS, durationInFrames=TOTAL, captions=pages_out, speech=speech_m, gfx=gfx, sfx=sfx,
-               zooms=zooms, cuts=cuts, pieces=pieces_meta),
+               zooms=zooms, cuts=cuts, pieces=pieces_meta, vo=vo_events),
           open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
 print("wrote src/timeline.json:", len(pages_out), "caption pages,", len(gfx), "graphics,", len(sfx), "sfx")
