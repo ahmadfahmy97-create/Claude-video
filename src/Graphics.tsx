@@ -72,7 +72,7 @@ const Headline: React.FC<{g: G}> = ({g}) => {
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px', marginTop: 14, maxWidth: SAFE_W}}>
         {words.map((w, i) => {
           const s = spring({frame: frame - 3 - i * 2, fps, config: {damping: 12, stiffness: 220, mass: 0.5}});
-          const hi = w === 'SARA';
+          const hi = ((g.hi as string[] | undefined) ?? ['SARA']).includes(w);
           return (
             <span
               key={i}
@@ -254,7 +254,7 @@ const Stamp: React.FC<{g: G}> = ({g}) => {
         <div
           style={{
             fontFamily: ANTON,
-            fontSize: 108,
+            fontSize: g.size ?? 108,
             color: C.yellow,
             padding: '10px 36px',
             border: `10px solid ${C.yellow}`,
@@ -401,7 +401,7 @@ const Checklist: React.FC<{g: G}> = ({g}) => {
   const {frame, fps, exit} = useAnim(g.dur);
   return (
     <Centered y={g.y ?? 420} style={{opacity: exit}}>
-      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>UNTUNG BERSAMA</div>
+      <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 38, color: 'white', marginBottom: 10, letterSpacing: 1, ...stroke(8)}}>{g.title ?? 'UNTUNG BERSAMA'}</div>
       <div style={{display: 'flex', gap: 16, flexWrap: 'wrap', justifyContent: 'center'}}>
         {(g.items as [string, number][]).map(([name, at], i) => {
           const f = Math.round((at - g.start) * fps);

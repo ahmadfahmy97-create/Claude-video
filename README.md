@@ -31,3 +31,23 @@ Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (to
 ## Assets
 - SFX & music: Mixkit (free licence, commercial use, no attribution required).
 - Fonts: Montserrat, Anton (SIL Open Font Licence), bundled in `public/fonts`.
+
+---
+
+# Jelajah Semarak Tani – Pasar Tani Pekan Lawas, Sarawak (composition `Lawas`)
+
+Montage edit (no to-camera talk in the footage): voice-over + natural-sound bites + motion graphics.
+Script, lower thirds, social captions and hashtags: [`lawas/SKRIP_LAWAS.md`](lawas/SKRIP_LAWAS.md).
+
+1. `scripts/transcribe.py /home/user/raw_short transcripts_lawas` – clips symlinked as `04xx.MP4`.
+2. `scripts/edl_lawas.py` – sequence of beats (bite / VO line), b-roll shots, graphics, SFX, punch-ins.
+   Graphics and SFX can be anchored to a spoken word, so they land on it whatever the VO timing.
+3. `scripts/build_lawas.py` – lays the beats end to end, cuts b-roll on the music beat (Mixkit #160, ~128 bpm),
+   writes `public/lawas/base.mp4` (picture + natural sound), `public/lawas/vo.wav`, `src/lawas/timeline.json`.
+4. `FACES_CACHE=/home/user/work_lawas/faces.json TIMELINE=src/lawas/timeline.json BASE_VIDEO=public/lawas/base.mp4 python3 scripts/faces.py`
+5. `npm run preview:lawas` → `out/preview_lawas.mp4`; `npm run render:lawas` → `out/final_lawas.mp4`.
+
+**Voice-over:** until the real VO is recorded, `vo.wav` is a scratch AI read (gTTS, sped up) and the video shows
+a "PREVIEW • VO SEMENTARA (AI)" tag. Put the recordings in `lawas/vo_recorded/<line id>.wav`
+(`L1`, `L2`, `L3a`, `L3b`, `L3c`, `L4a`, `L4b`, `L5` – text in `lawas/vo_lines.json`) and re-run steps 3–5:
+timing, captions, ducking and graphics all follow the new read, and the tag disappears.

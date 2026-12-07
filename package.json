@@ -5,7 +5,9 @@
   "scripts": {
     "studio": "remotion studio",
     "preview": "scripts/render.sh preview",
-    "render": "scripts/render.sh final"
+    "render": "scripts/render.sh final",
+    "preview:lawas": "scripts/render.sh preview Lawas",
+    "render:lawas": "scripts/render.sh final Lawas"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",
