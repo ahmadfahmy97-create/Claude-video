@@ -25,6 +25,7 @@ RAW = os.environ.get("RAW_DIR", "/home/user/raw")
 WORK = os.environ.get("WORK_DIR", "/home/user/work")
 TRANSCRIPTS = os.environ.get("TRANSCRIPTS", "transcripts")
 TIMELINE_OUT = os.environ.get("TIMELINE_OUT", "src/timeline.json")
+AUDIO_DIR = os.environ.get("AUDIO_DIR", "")
 FOOTAGE_OUT = os.environ.get("FOOTAGE_OUT", "public/footage/base.mp4")
 FPS = 30
 SR = 48000
@@ -40,7 +41,10 @@ def audio(clip):
     if clip not in _audio:
         npy = f"{WORK}/{clip}_48k.npy"
         if not os.path.exists(npy):
-            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{RAW}/{clip}.MP4", "-vn", "-ac", "1",
+            src = f"{RAW}/{clip}.MP4"
+            if AUDIO_DIR and os.path.exists(f"{AUDIO_DIR}/{clip}.wav"):
+                src = f"{AUDIO_DIR}/{clip}.wav"  # voice-lifted mix (demucs vocals + reduced crowd)
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-vn", "-ac", "1",
                                   "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
             np.save(npy, np.frombuffer(raw, dtype=np.float32))
         _audio[clip] = np.load(npy)
@@ -307,6 +311,9 @@ for k, pg in enumerate(caption_pages):
         end = min(end, caption_pages[k + 1][0]["start"])
     pages_out.append(dict(start=round(start, 3), end=round(end, 3), words=pg))
 
+for po in pieces_out:
+    if po["p"].get("duck"):
+        speech.append([po["start"] / FPS, po["end"] / FPS])
 speech.sort()
 speech_m = []
 for s, e in speech:
@@ -325,7 +332,7 @@ for po in pieces_out:
         props = dict(props)
         if typ == "checklist":
             props["items"] = [[name, round(to_out(tt), 3)] for name, tt in props["items"]]
-        if typ == "campaign":
+        if typ in ("campaign",):
             props["prices"] = [[name, round(to_out(tt), 3)] for name, tt in props["prices"]]
             if "noteAt" in props:
                 props["noteAt"] = round(to_out(props["noteAt"]), 3)

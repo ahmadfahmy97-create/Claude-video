@@ -35,7 +35,9 @@ Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (to
 ## Projek 2: Pasar Tani Seksyen 13, Shah Alam (komposisi `S13`)
 
 - Footage: 21 klip WhatsApp (Drive) di `/home/user/raw2`, transkrip di `transcripts/s13/`.
-- Edit: `scripts/edl_s13.py` (hook suara Pengerusi + montaj dipotong ikut beat lagu Mixkit #474, 123 BPM).
+- Edit: `scripts/edl_s13.py` (storyboard dokumentari Super Jimat RM2 | RM3 | RM5; potongan ikut beat lagu Mixkit #474, 121 BPM).
+- Audio: suara diasingkan dengan demucs (`python3 -m demucs --two-stems vocals`), dicampur semula (suara + riuh −8 dB) ke `/home/user/mix/<klip>.wav` (`AUDIO_DIR`).
+- Transkrip: `transcripts/s13v/` (stem suara), `transcripts/s13d/` (baris dialog yang disahkan, untuk subtitle).
 - Skrip VO, teks skrin, kapsyen & cadangan muzik: `docs/s13_skrip_kapsyen.md`.
 
 ```bash

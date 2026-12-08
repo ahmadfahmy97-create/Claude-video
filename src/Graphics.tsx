@@ -71,6 +71,7 @@ const Headline: React.FC<{g: G}> = ({g}) => {
       </div>
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px', marginTop: 14, maxWidth: SAFE_W}}>
         {words.map((w, i) => {
+          if (w === '|') return <div key={i} style={{flexBasis: '100%', height: 0}} />;
           const s = spring({frame: frame - 3 - i * 2, fps, config: {damping: 12, stiffness: 220, mass: 0.5}});
           const hi = w === 'SARA';
           return (
@@ -421,7 +422,11 @@ const Checklist: React.FC<{g: G}> = ({g}) => {
                 opacity: s,
               }}
             >
-              <Check size={46} />
+              {g.icon === 'q' ? (
+                <div style={{width: 46, height: 46, borderRadius: '50%', background: C.yellow, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: ANTON, fontSize: 34, color: C.black}}>?</div>
+              ) : (
+                <Check size={46} />
+              )}
               <span style={{fontFamily: MONT, fontWeight: 900, fontSize: 36, color: C.black}}>{name}</span>
             </div>
           );
@@ -731,7 +736,19 @@ const Campaign: React.FC<{g: G}> = ({g}) => {
           }}
         />
       </div>
-      <div style={{position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: 1250, display: 'flex', justifyContent: 'center', gap: 22}}>
+      {g.title ? (
+        <div
+          style={{
+            position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: 1196, textAlign: 'center', fontFamily: ANTON, fontSize: 84, lineHeight: 1,
+            color: C.yellow, letterSpacing: 2, textShadow: '0 10px 26px rgba(0,0,0,0.6)', ...stroke(12),
+            transform: `scale(${interpolate(spring({frame: frame - 4, fps, config: {damping: 10, stiffness: 240, mass: 0.6}}), [0, 1], [1.8, 1])})`,
+            opacity: interpolate(frame, [4, 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
+          }}
+        >
+          {g.title}
+        </div>
+      ) : null}
+      <div style={{position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: g.title ? 1300 : 1250, display: 'flex', justifyContent: 'center', gap: 22}}>
         {prices.map(([p, at], i) => {
           const f = Math.round((at - g.start) * fps);
           const s = spring({frame: frame - f, fps, config: {damping: 8, stiffness: 300, mass: 0.5}});

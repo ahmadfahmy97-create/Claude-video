@@ -154,7 +154,25 @@ export const Edit: React.FC<EditProps> = ({timeline, footage, music, musicFrom})
         <Audio src={staticFile('sfx/impact_logo.mp3')} volume={0.4} />
       </Sequence>
 
-      <Audio src={staticFile(music)} loop={!musicFrom} startFrom={Math.round((musicFrom ?? 0) * fps)} volume={(f) => musicVolume(timeline, pieces, MAIN_FRAMES, f, fps, durationInFrames)} />
+      {(() => {
+        const vol = (off: number) => (f: number) => musicVolume(timeline, pieces, MAIN_FRAMES, f + off, fps, durationInFrames);
+        const lp = (timeline.music as any)?.loop as {at: number; to: number} | undefined;
+        if (!musicFrom || !lp) {
+          return <Audio src={staticFile(music)} loop={!musicFrom} startFrom={Math.round((musicFrom ?? 0) * fps)} volume={vol(0)} />;
+        }
+        // beat- and phrase-aligned jump: play from musicFrom until track time `at`, then continue from `to`
+        const cut = Math.round((lp.at - musicFrom) * fps);
+        return (
+          <>
+            <Sequence durationInFrames={cut + 2} layout="none">
+              <Audio src={staticFile(music)} startFrom={Math.round(musicFrom * fps)} volume={(f) => vol(0)(f) * (f > cut ? 0.5 : 1)} />
+            </Sequence>
+            <Sequence from={cut} layout="none">
+              <Audio src={staticFile(music)} startFrom={Math.round(lp.to * fps)} volume={(f) => vol(cut)(f) * Math.min(1, (f + 1) / 3)} />
+            </Sequence>
+          </>
+        );
+      })()}
       {(timeline.sfx as {name: string; start: number; volume: number}[]).map((s, i) => (
         <Sequence key={`s${i}`} from={Math.round(s.start * fps)} durationInFrames={fps * 6} layout="none">
           <Audio src={staticFile(`sfx/${s.name}.mp3`)} volume={s.volume} />
