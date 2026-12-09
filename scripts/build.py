@@ -344,7 +344,7 @@ for po in pieces_out:
     pg.sort(key=lambda g: g["start"])
     # a new box graphic replaces the previous one (a stamp may sit on top of a combo card)
     for a, b in zip(pg, pg[1:]):
-        if a["type"] in ("heat", "photo", "location") or b["type"] in ("heat", "photo", "lowerthird"):
+        if a["type"] in ("heat", "photo", "location", "montage", "poster") or b["type"] in ("heat", "photo", "lowerthird"):
             continue
         if a["type"] == "combo" and b["type"] == "stamp":
             b["over"] = True

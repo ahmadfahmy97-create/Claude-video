@@ -536,7 +536,7 @@ const EndCard: React.FC<{g: G}> = ({g}) => {
             transform: `scale(${cta * pulse})`,
           }}
         >
-          ➦ {g.cta}
+          {g.cta}
         </div>
       </div>
     </Centered>
@@ -783,6 +783,68 @@ const Campaign: React.FC<{g: G}> = ({g}) => {
   );
 };
 
+
+// ------------------------------------------------------------------ full-frame campaign poster (opening shot)
+const Poster: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, D} = useAnim(g.dur);
+  const src = staticFile(g.src ?? 'campaign/super_baloi.jpg');
+  const inS = spring({frame, fps, config: {damping: 16, stiffness: 120, mass: 0.9}});
+  const drift = interpolate(frame, [0, D], [1, 1.035]);
+  const flash = interpolate(frame, [0, 5], [0.9, 0], {extrapolateRight: 'clamp'});
+  const shine = interpolate(frame, [14, 40], [-60, 160], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const H = (1080 * (g.h ?? 1536)) / (g.w ?? 1024);
+  return (
+    <AbsoluteFill style={{backgroundColor: 'black'}}>
+      <Img src={src} style={{position: 'absolute', left: -200, top: -100, width: 1480, height: 2120, objectFit: 'cover', filter: 'blur(40px) brightness(0.75) saturate(1.2)'}} />
+      <div
+        style={{
+          position: 'absolute', left: 0, top: (1920 - H) / 2, width: 1080, height: H, overflow: 'hidden',
+          transform: `scale(${interpolate(inS, [0, 1], [1.12, 1]) * drift})`, boxShadow: '0 0 80px rgba(0,0,0,0.6)',
+        }}
+      >
+        <Img src={src} style={{width: '100%', height: '100%'}} />
+        <div style={{position: 'absolute', top: 0, bottom: 0, left: `${shine}%`, width: '30%', background: 'linear-gradient(100deg, rgba(255,255,255,0), rgba(255,255,255,0.45), rgba(255,255,255,0))', transform: 'skewX(-18deg)'}} />
+      </div>
+      <AbsoluteFill style={{backgroundColor: 'white', opacity: flash}} />
+    </AbsoluteFill>
+  );
+};
+
+// ------------------------------------------------------------------ community photo montage (full-frame, beat cuts, Ken Burns)
+const Montage: React.FC<{g: G}> = ({g}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const photos: [string, number, number][] = g.photos; // [src, focusX 0..1, start (s, relative)]
+  let idx = 0;
+  photos.forEach((p, i) => {
+    if (frame >= Math.round(p[2] * fps)) idx = i;
+  });
+  const [src, fx, st] = photos[idx];
+  const f0 = Math.round(st * fps);
+  const f1 = idx + 1 < photos.length ? Math.round(photos[idx + 1][2] * fps) : Math.round(g.dur * fps);
+  const lf = frame - f0;
+  const top = g.top ?? 430;
+  const PH = g.ph ?? 1050;
+  const PW = PH * 1.5;
+  const zoom = interpolate(lf, [0, f1 - f0], [1.0, 1.07]) * interpolate(spring({frame: lf, fps, config: {damping: 14, stiffness: 220, mass: 0.6}}), [0, 1], [1.06, 1]);
+  const left = Math.min(0, Math.max(1080 - PW, 540 - fx * PW));
+  const flash = interpolate(lf, [0, 4], [idx === 0 ? 0.9 : 0.55, 0], {extrapolateRight: 'clamp'});
+  const title = spring({frame: frame - 2, fps, config: {damping: 13, stiffness: 200, mass: 0.6}});
+  return (
+    <AbsoluteFill style={{backgroundColor: 'black'}}>
+      <Img src={staticFile(src)} style={{position: 'absolute', left: -400, top: -60, width: 1880, height: 2040, objectFit: 'cover', filter: 'blur(36px) brightness(0.55) saturate(1.2)'}} />
+      <div style={{position: 'absolute', left: 0, top, width: 1080, height: PH, overflow: 'hidden', boxShadow: '0 20px 60px rgba(0,0,0,0.55)', borderTop: `8px solid ${C.yellow}`, borderBottom: `8px solid ${C.yellow}`}}>
+        <Img src={staticFile(src)} style={{position: 'absolute', left, top: 0, width: PW, height: PH, transform: `scale(${zoom})`, transformOrigin: `${fx * 100}% 45%`}} />
+      </div>
+      <div style={{position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: 250, textAlign: 'center', opacity: title, transform: `translateY(${interpolate(title, [0, 1], [-40, 0])}px)`}}>
+        <div style={{fontFamily: ANTON, fontSize: 88, lineHeight: 1.0, color: 'white', letterSpacing: 1, ...stroke(12)}}>{g.title ?? 'BERSAMA MASYARAKAT'}</div>
+        <div style={{display: 'inline-block', marginTop: 10, fontFamily: MONT, fontWeight: 900, fontSize: 32, color: C.black, background: C.yellow, padding: '6px 20px', borderRadius: 10}}>{g.sub ?? 'Pasar Tani Seksyen 13, Shah Alam'}</div>
+      </div>
+      <AbsoluteFill style={{backgroundColor: 'white', opacity: flash}} />
+    </AbsoluteFill>
+  );
+};
+
 // ------------------------------------------------------------------ Selangor pioneer -> other states follow
 const Rollout: React.FC<{g: G}> = ({g}) => {
   const {frame, fps, enter, exit} = useAnim(g.dur);
@@ -806,7 +868,7 @@ const Rollout: React.FC<{g: G}> = ({g}) => {
             flexShrink: 0,
           }}
         >
-          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 24, color: 'white', background: C.red, borderRadius: 8, padding: '2px 10px', letterSpacing: 2}}>★ PERINTIS ★</div>
+          <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 24, color: 'white', background: C.red, borderRadius: 8, padding: '2px 10px', letterSpacing: 2}}>PERINTIS</div>
           <div style={{fontFamily: ANTON, fontSize: 70, color: C.deep, lineHeight: 1.1}}>{g.lead ?? 'SELANGOR'}</div>
         </div>
         <div style={{flex: 1, position: 'relative', height: 120, marginLeft: 10}}>
@@ -885,6 +947,10 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Rollout g={g} />;
     case 'photo':
       return <PhotoFlash g={g} />;
+    case 'poster':
+      return <Poster g={g} />;
+    case 'montage':
+      return <Montage g={g} />;
     case 'endcard':
       return <EndCard g={g} />;
     default:

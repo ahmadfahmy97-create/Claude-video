@@ -1,272 +1,272 @@
 {
  "fps": 30,
- "durationInFrames": 2270,
+ "durationInFrames": 2275,
  "captions": [
   {
-   "start": 8.467,
-   "end": 10.247,
+   "start": 7.7,
+   "end": 9.48,
    "words": [
     {
      "text": "Ada",
-     "start": 8.467,
-     "end": 9.227
+     "start": 7.7,
+     "end": 8.46
     },
     {
      "text": "bayam,",
-     "start": 9.227,
-     "end": 10.227
+     "start": 8.46,
+     "end": 9.46
     }
    ],
    "y": 1300
   },
   {
-   "start": 10.247,
-   "end": 11.807,
+   "start": 9.48,
+   "end": 11.04,
    "words": [
     {
      "text": "ada",
-     "start": 10.247,
-     "end": 11.067
+     "start": 9.48,
+     "end": 10.3
     },
     {
      "text": "yang",
-     "start": 11.067,
-     "end": 11.267
+     "start": 10.3,
+     "end": 10.5
     },
     {
      "text": "ada",
-     "start": 11.267,
-     "end": 11.447
+     "start": 10.5,
+     "end": 10.68
     },
     {
      "text": "bayam,",
-     "start": 11.447,
-     "end": 11.807
+     "start": 10.68,
+     "end": 11.04
     }
    ],
    "y": 1400
   },
   {
-   "start": 11.807,
-   "end": 13.097,
+   "start": 11.04,
+   "end": 12.33,
    "words": [
     {
      "text": "ada",
-     "start": 11.807,
-     "end": 12.047
+     "start": 11.04,
+     "end": 11.28
     },
     {
      "text": "yang",
-     "start": 12.047,
-     "end": 12.247
+     "start": 11.28,
+     "end": 11.48
     },
     {
      "text": "ada",
-     "start": 12.247,
-     "end": 12.387
+     "start": 11.48,
+     "end": 11.62
     },
     {
      "text": "kangkung!",
-     "start": 12.387,
-     "end": 12.847
+     "start": 11.62,
+     "end": 12.08
     }
    ],
    "y": 1400
   },
   {
-   "start": 36.233,
-   "end": 37.223,
+   "start": 32.767,
+   "end": 33.757,
    "words": [
     {
      "text": "Dan",
-     "start": 36.233,
-     "end": 36.433
+     "start": 32.767,
+     "end": 32.967
     },
     {
      "text": "untuk",
-     "start": 36.263,
-     "end": 36.643
+     "start": 32.797,
+     "end": 33.177
     },
     {
      "text": "sayur,",
-     "start": 36.643,
-     "end": 37.223
+     "start": 33.177,
+     "end": 33.757
     }
    ],
    "y": 1300
   },
   {
-   "start": 37.223,
-   "end": 38.963,
+   "start": 33.757,
+   "end": 35.497,
    "words": [
     {
      "text": "harga",
-     "start": 37.223,
-     "end": 38.143
+     "start": 33.757,
+     "end": 34.677
     },
     {
      "text": "asal",
-     "start": 38.143,
-     "end": 38.483
+     "start": 34.677,
+     "end": 35.017
     },
     {
      "text": "satu",
-     "start": 38.483,
-     "end": 38.703
+     "start": 35.017,
+     "end": 35.237
     },
     {
      "text": "beg",
-     "start": 38.703,
-     "end": 38.963
+     "start": 35.237,
+     "end": 35.497
     }
    ],
    "y": 1300
   },
   {
-   "start": 38.963,
-   "end": 40.843,
+   "start": 35.497,
+   "end": 37.377,
    "words": [
     {
      "text": "plastik",
-     "start": 38.963,
-     "end": 39.443
+     "start": 35.497,
+     "end": 35.977
     },
     {
      "text": "RM5.",
-     "start": 39.443,
-     "end": 40.823
+     "start": 35.977,
+     "end": 37.357
     }
    ],
    "y": 1400
   },
   {
-   "start": 40.843,
-   "end": 42.42,
+   "start": 37.377,
+   "end": 38.953,
    "words": [
     {
      "text": "Kita",
-     "start": 40.843,
-     "end": 41.423
+     "start": 37.377,
+     "end": 37.957
     },
     {
      "text": "nak",
-     "start": 41.423,
-     "end": 41.743
+     "start": 37.957,
+     "end": 38.277
     },
     {
      "text": "jual",
-     "start": 41.743,
-     "end": 42.22
+     "start": 38.277,
+     "end": 38.753
     },
     {
      "text": "dengan",
-     "start": 42.22,
-     "end": 42.42
+     "start": 38.753,
+     "end": 38.953
     }
    ],
    "y": 1400
   },
   {
-   "start": 42.42,
-   "end": 44.25,
+   "start": 38.953,
+   "end": 40.783,
    "words": [
     {
      "text": "harga",
-     "start": 42.42,
-     "end": 43.06
+     "start": 38.953,
+     "end": 39.593
     },
     {
      "text": "RM3.",
-     "start": 43.06,
-     "end": 44.0
+     "start": 39.593,
+     "end": 40.533
     }
    ],
    "y": 1400
   },
   {
-   "start": 48.57,
-   "end": 49.13,
+   "start": 43.67,
+   "end": 44.23,
    "words": [
     {
      "text": "Ya,",
-     "start": 48.57,
-     "end": 49.01
+     "start": 43.67,
+     "end": 44.11
     }
    ],
    "y": 1300
   },
   {
-   "start": 49.13,
-   "end": 50.58,
+   "start": 44.23,
+   "end": 45.68,
    "words": [
     {
      "text": "kita",
-     "start": 49.13,
-     "end": 49.31
+     "start": 44.23,
+     "end": 44.41
     },
     {
      "text": "ada",
-     "start": 49.31,
-     "end": 49.59
+     "start": 44.41,
+     "end": 44.69
     },
     {
      "text": "sayur-sayur",
-     "start": 49.59,
-     "end": 50.13
+     "start": 44.69,
+     "end": 45.23
     },
     {
      "text": "lagi.",
-     "start": 50.13,
-     "end": 50.33
+     "start": 45.23,
+     "end": 45.43
     }
    ],
    "y": 1300
   },
   {
-   "start": 50.7,
-   "end": 52.86,
+   "start": 45.933,
+   "end": 48.093,
    "words": [
     {
      "text": "Bukan",
-     "start": 50.7,
-     "end": 51.32
+     "start": 45.933,
+     "end": 46.553
     },
     {
      "text": "saja",
-     "start": 51.32,
-     "end": 52.46
+     "start": 46.553,
+     "end": 47.693
     },
     {
      "text": "ayam,",
-     "start": 52.46,
-     "end": 52.86
+     "start": 47.693,
+     "end": 48.093
     }
    ],
    "y": 760
   },
   {
-   "start": 52.86,
-   "end": 54.37,
+   "start": 48.093,
+   "end": 49.603,
    "words": [
     {
      "text": "tapi",
-     "start": 52.86,
-     "end": 53.02
+     "start": 48.093,
+     "end": 48.253
     },
     {
      "text": "ada",
-     "start": 53.02,
-     "end": 53.34
+     "start": 48.253,
+     "end": 48.573
     },
     {
      "text": "sayur",
-     "start": 53.34,
-     "end": 53.9
+     "start": 48.573,
+     "end": 49.133
     },
     {
      "text": "juga.",
-     "start": 53.9,
-     "end": 54.12
+     "start": 49.133,
+     "end": 49.353
     }
    ],
    "y": 1400
@@ -274,30 +274,39 @@
  ],
  "speech": [
   [
-   0.0,
-   4.5
+   3.2,
+   12.08
   ],
   [
-   8.467,
-   12.847
+   15.633333333333333,
+   26.133333333333333
   ],
   [
-   18.866666666666667,
-   29.3
+   27.833333333333332,
+   40.533
   ],
   [
-   31.266666666666666,
-   44.0
+   43.67,
+   45.43
   ],
   [
-   48.57,
-   54.12
+   45.933,
+   49.353
   ]
  ],
  "gfx": [
   {
+   "type": "poster",
+   "start": 0.0,
+   "piece": "poster",
+   "src": "campaign/super_baloi.jpg",
+   "w": 1024,
+   "h": 1536,
+   "dur": 3.2
+  },
+  {
    "type": "headline",
-   "start": 0.02,
+   "start": 3.22,
    "piece": "hook",
    "kicker": "PENGERUSI FAMA TURUN PADANG",
    "text": "BERAPA HARGA JUAL? | ADA UNTUNG LAGI?",
@@ -306,78 +315,55 @@
    "h": 360
   },
   {
-   "type": "campaign",
-   "start": 4.5,
-   "piece": "tajuk",
-   "title": "SUPER JIMAT",
-   "prices": [
-    [
-     "RM2",
-     5.988
-    ],
-    [
-     "RM3",
-     6.483
-    ],
-    [
-     "RM5",
-     6.979
-    ]
-   ],
-   "dur": 3.967
-  },
-  {
    "type": "chapter",
-   "start": 8.517,
+   "start": 7.75,
    "piece": "sapa1",
    "num": "01",
    "title": "TURUN PADANG",
    "sub": "Menyapa usahawan & pengunjung",
-   "emoji": "👋",
    "dur": 2.4,
    "y": 1000,
    "h": 230
   },
   {
    "type": "lowerthird",
-   "start": 10.967,
+   "start": 10.2,
    "piece": "sapa1",
    "name": "PENGERUSI FAMA",
    "role": "Pasar Tani Seksyen 13, Shah Alam",
-   "dur": 1.966,
+   "dur": 2.0,
    "y": 1180,
    "h": 150
   },
   {
    "type": "chapter",
-   "start": 18.867,
+   "start": 15.633,
    "piece": "tanya1",
    "num": "02",
    "title": "TANYA TERUS",
    "sub": "Harga jual, kos & untung",
-   "emoji": "🎙️",
    "dur": 2.3,
    "y": 1000,
    "h": 230
   },
   {
    "type": "checklist",
-   "start": 21.267,
+   "start": 18.033,
    "piece": "tanya1",
    "title": "PENGERUSI BERTANYA",
    "icon": "q",
    "items": [
     [
      "Harga jual?",
-     21.467
+     18.233
     ],
     [
      "Kos?",
-     22.267
+     19.033
     ],
     [
      "Untung?",
-     23.067
+     19.833
     ]
    ],
    "dur": 3.6,
@@ -386,7 +372,7 @@
   },
   {
    "type": "price",
-   "start": 25.467,
+   "start": 22.233,
    "piece": "tanya2",
    "old": "RM13",
    "new": "RM10",
@@ -399,42 +385,42 @@
    "h": 280
   },
   {
-   "type": "tag",
-   "start": 31.467,
+   "type": "lowerthird",
+   "start": 28.033,
    "piece": "tanya4",
-   "text": "🎙️ DIALOG SPONTAN",
-   "dur": 2.6,
-   "y": 1080,
-   "h": 80
+   "name": "PERBINCANGAN TERUS",
+   "role": "Bersama Pengarah FAMA Negeri Selangor",
+   "dur": 3.4,
+   "y": 1180,
+   "h": 150
   },
   {
    "type": "price",
-   "start": 39.483,
+   "start": 36.017,
    "piece": "tanya5",
    "old": "RM5",
    "new": "RM3",
    "oldLabel": "HARGA ASAL",
    "newLabel": "HARGA FAMA",
    "strikeAt": 3.55,
-   "dur": 4.95,
+   "dur": 4.883,
    "y": 1100,
    "h": 280
   },
   {
    "type": "chapter",
-   "start": 44.433,
-   "piece": "produk1",
+   "start": 40.9,
+   "piece": "produk2",
    "num": "03",
    "title": "RAKYAT JIMAT",
    "sub": "Produk segar, harga mesra",
-   "emoji": "🥬",
-   "dur": 1.967,
-   "y": 1000,
+   "dur": 2.4,
+   "y": 400,
    "h": 230
   },
   {
    "type": "stamp",
-   "start": 54.2,
+   "start": 49.433,
    "piece": "produk4",
    "text": "SAYUR RM3",
    "dur": 1.6,
@@ -442,218 +428,274 @@
    "h": 190
   },
   {
-   "type": "sticker",
-   "start": 58.0,
-   "piece": "produk6",
-   "emoji": "😊",
-   "dur": 1.2,
-   "y": 1020,
-   "h": 180
-  },
-  {
    "type": "chapter",
-   "start": 59.8,
+   "start": 54.4,
    "piece": "perintis1",
    "num": "04",
    "title": "SELANGOR PERINTIS",
    "sub": "Jualan Super RM2, RM3 & RM5",
-   "emoji": "🚀",
-   "dur": 2.9,
+   "dur": 2.5,
    "y": 1000,
    "h": 230
   },
   {
    "type": "rollout",
-   "start": 62.767,
+   "start": 57.0,
    "piece": "perintis2",
    "lead": "SELANGOR",
    "follow": "Diperluas ke negeri & lokasi lain",
-   "dur": 2.966,
-   "y": 1120,
+   "dur": 3.4,
+   "y": 1020,
    "h": 240
   },
   {
    "type": "photo",
-   "start": 67.733,
+   "start": 60.4,
    "piece": "gambar",
    "label": "SESI BERGAMBAR",
    "shots": [
     0.95,
     1.93
    ],
-   "dur": 2.9
+   "dur": 2.571
+  },
+  {
+   "type": "montage",
+   "start": 63.0,
+   "piece": "masyarakat",
+   "photos": [
+    [
+     "s13/photos/p005.jpg",
+     0.4,
+     0.0
+    ],
+    [
+     "s13/photos/p027.jpg",
+     0.47,
+     1.286
+    ],
+    [
+     "s13/photos/p040.jpg",
+     0.45,
+     2.571
+    ],
+    [
+     "s13/photos/p053.jpg",
+     0.62,
+     3.857
+    ],
+    [
+     "s13/photos/p061.jpg",
+     0.52,
+     5.143
+    ],
+    [
+     "s13/photos/p079.jpg",
+     0.5,
+     6.429
+    ],
+    [
+     "s13/photos/p088.jpg",
+     0.5,
+     7.714
+    ]
+   ],
+   "title": "BERSAMA MASYARAKAT",
+   "sub": "Pasar Tani Seksyen 13, Shah Alam",
+   "dur": 12.833
   },
   {
    "type": "endcard",
-   "start": 71.0,
-   "piece": "akhir",
+   "start": 71.064,
+   "piece": "masyarakat",
    "line1": "Super Jimat RM2 | RM3 | RM5",
    "line2": "Harga Berpatutan, Usahawan Terbela",
-   "cta": "Diperluas ke negeri & lokasi lain!",
-   "dur": 4.6,
-   "y": 1080,
+   "cta": "Diperluas ke negeri & lokasi lain",
+   "fixY": 1250,
+   "dur": 4.769,
+   "y": 1250,
    "h": 420
   }
  ],
  "sfx": [
   {
-   "name": "pop_long",
+   "name": "impact_big",
+   "start": 0.0,
+   "volume": 0.4
+  },
+  {
+   "name": "whoosh_cine",
    "start": 0.02,
+   "volume": 0.26
+  },
+  {
+   "name": "pop_long",
+   "start": 3.22,
    "volume": 0.35
   },
   {
    "name": "riser",
-   "start": 1.88,
+   "start": 5.08,
    "volume": 0.14
   },
   {
    "name": "impact_big",
-   "start": 4.5,
-   "volume": 0.42
-  },
-  {
-   "name": "whoosh_cine",
-   "start": 4.52,
-   "volume": 0.28
-  },
-  {
-   "name": "pop_hard",
-   "start": 5.988,
-   "volume": 0.4
-  },
-  {
-   "name": "pop_hard",
-   "start": 6.483,
-   "volume": 0.4
-  },
-  {
-   "name": "pop_hard",
-   "start": 6.979,
-   "volume": 0.4
-  },
-  {
-   "name": "coin_win",
-   "start": 6.979,
-   "volume": 0.32
+   "start": 7.7,
+   "volume": 0.3
   },
   {
    "name": "swoosh_accent",
-   "start": 8.517,
+   "start": 7.75,
    "volume": 0.35
   },
   {
    "name": "click_ui",
-   "start": 10.967,
+   "start": 10.2,
    "volume": 0.4
   },
   {
    "name": "swoosh_accent",
-   "start": 18.867,
+   "start": 15.633,
    "volume": 0.35
   },
   {
    "name": "pop_bubble",
-   "start": 21.467,
+   "start": 18.233,
    "volume": 0.4
   },
   {
    "name": "pop_bubble",
-   "start": 22.267,
+   "start": 19.033,
    "volume": 0.4
   },
   {
    "name": "pop_bubble",
-   "start": 23.067,
+   "start": 19.833,
    "volume": 0.4
   },
   {
    "name": "coins",
-   "start": 26.767,
+   "start": 23.533,
    "volume": 0.45
   },
   {
    "name": "click_ui",
-   "start": 31.467,
+   "start": 28.033,
    "volume": 0.35
   },
   {
+   "name": "whoosh_cine",
+   "start": 37.377,
+   "volume": 0.18
+  },
+  {
    "name": "coins",
-   "start": 43.05,
+   "start": 39.583,
    "volume": 0.5
   },
   {
    "name": "pop_hard",
-   "start": 43.05,
+   "start": 39.583,
    "volume": 0.3
   },
   {
    "name": "swoosh_accent",
-   "start": 44.433,
+   "start": 40.9,
    "volume": 0.35
   },
   {
    "name": "pop_hard",
-   "start": 54.2,
+   "start": 49.433,
    "volume": 0.4
   },
   {
-   "name": "pop_bubble",
-   "start": 58.0,
-   "volume": 0.45
-  },
-  {
    "name": "swoosh_accent",
-   "start": 59.8,
+   "start": 54.4,
    "volume": 0.35
   },
   {
    "name": "impact_logo",
-   "start": 59.85,
+   "start": 54.45,
    "volume": 0.3
   },
   {
    "name": "impact_logo",
-   "start": 62.767,
+   "start": 57.0,
    "volume": 0.3
   },
   {
    "name": "pop_bubble",
-   "start": 63.233,
+   "start": 57.467,
    "volume": 0.3
   },
   {
    "name": "pop_bubble",
-   "start": 63.433,
+   "start": 57.667,
    "volume": 0.3
   },
   {
    "name": "pop_bubble",
-   "start": 63.633,
+   "start": 57.867,
    "volume": 0.3
   },
   {
    "name": "pop_bubble",
-   "start": 63.833,
+   "start": 58.067,
    "volume": 0.3
   },
   {
    "name": "shutter",
-   "start": 68.683,
+   "start": 61.35,
    "volume": 0.6
   },
   {
    "name": "shutter",
-   "start": 69.663,
+   "start": 62.33,
    "volume": 0.6
+  },
+  {
+   "name": "whoosh_cine",
+   "start": 63.0,
+   "volume": 0.25
+  },
+  {
+   "name": "shutter",
+   "start": 64.286,
+   "volume": 0.45
+  },
+  {
+   "name": "shutter",
+   "start": 65.571,
+   "volume": 0.45
+  },
+  {
+   "name": "shutter",
+   "start": 66.857,
+   "volume": 0.45
+  },
+  {
+   "name": "shutter",
+   "start": 68.143,
+   "volume": 0.45
+  },
+  {
+   "name": "shutter",
+   "start": 69.429,
+   "volume": 0.45
+  },
+  {
+   "name": "shutter",
+   "start": 70.714,
+   "volume": 0.45
   },
   {
    "name": "positive",
-   "start": 71.0,
+   "start": 71.064,
    "volume": 0.3
   },
   {
    "name": "applause_small",
-   "start": 71.05,
+   "start": 71.114,
    "volume": 0.18
   }
  ],
@@ -661,439 +703,398 @@
   {
    "start": 0.0,
    "scale": 1.0,
+   "piece": "poster",
+   "ox": 0.2,
+   "oy": 0.212
+  },
+  {
+   "start": 3.2,
+   "scale": 1.0,
    "piece": "hook",
    "ox": 0.2,
    "oy": 0.301
   },
   {
-   "start": 1.8,
+   "start": 5.0,
    "scale": 1.08,
    "piece": "hook",
    "ox": 0.2,
    "oy": 0.317
   },
   {
-   "start": 4.5,
-   "scale": 1.0,
-   "piece": "tajuk",
-   "ox": 0.7,
-   "oy": 0.289
-  },
-  {
-   "start": 8.467,
+   "start": 7.7,
    "scale": 1.0,
    "piece": "sapa1",
-   "ox": 0.368,
-   "oy": 0.291
+   "ox": 0.4,
+   "oy": 0.293
   },
   {
-   "start": 10.867,
+   "start": 10.1,
    "scale": 1.06,
    "piece": "sapa1",
-   "ox": 0.797,
-   "oy": 0.357
+   "ox": 0.799,
+   "oy": 0.361
   },
   {
-   "start": 12.933,
+   "start": 12.2,
    "scale": 1.05,
    "piece": "sapa2",
    "ox": 0.2,
-   "oy": 0.198
+   "oy": 0.193
   },
   {
-   "start": 14.9,
-   "scale": 1.04,
-   "piece": "sapa3",
-   "ox": 0.209,
-   "oy": 0.227
-  },
-  {
-   "start": 16.9,
+   "start": 13.9,
    "scale": 1.0,
    "piece": "sapa4",
    "ox": 0.8,
    "oy": 0.275
   },
   {
-   "start": 17.9,
+   "start": 14.9,
    "scale": 1.06,
    "piece": "sapa4",
    "ox": 0.8,
    "oy": 0.275
   },
   {
-   "start": 18.867,
+   "start": 15.633,
    "scale": 1.0,
    "piece": "tanya1",
    "ox": 0.2,
-   "oy": 0.301
+   "oy": 0.3
   },
   {
-   "start": 21.267,
+   "start": 18.033,
    "scale": 1.07,
    "piece": "tanya1",
    "ox": 0.2,
-   "oy": 0.298
+   "oy": 0.297
   },
   {
-   "start": 25.067,
+   "start": 21.833,
    "scale": 1.0,
    "piece": "tanya2",
-   "ox": 0.651,
-   "oy": 0.408
+   "ox": 0.687,
+   "oy": 0.405
   },
   {
-   "start": 26.267,
+   "start": 23.033,
    "scale": 1.1,
    "piece": "tanya2",
    "ox": 0.2,
-   "oy": 0.15
+   "oy": 0.155
   },
   {
-   "start": 29.3,
+   "start": 26.133,
    "scale": 1.05,
    "piece": "tanya3",
    "ox": 0.2,
-   "oy": 0.307
+   "oy": 0.188
   },
   {
-   "start": 31.267,
+   "start": 27.833,
    "scale": 1.0,
    "piece": "tanya4",
-   "ox": 0.252,
-   "oy": 0.215
+   "ox": 0.263,
+   "oy": 0.21
   },
   {
-   "start": 33.667,
+   "start": 30.233,
    "scale": 1.08,
    "piece": "tanya4",
-   "ox": 0.29,
-   "oy": 0.254
+   "ox": 0.289,
+   "oy": 0.253
   },
   {
-   "start": 36.233,
+   "start": 32.767,
    "scale": 1.0,
-   "piece": "tanya5",
-   "ox": 0.21,
-   "oy": 0.241
-  },
-  {
-   "start": 39.483,
-   "scale": 1.08,
    "piece": "tanya5",
    "ox": 0.8,
    "oy": 0.314
   },
   {
-   "start": 41.9,
-   "scale": 1.16,
+   "start": 36.017,
+   "scale": 1.08,
    "piece": "tanya5",
-   "ox": 0.368,
-   "oy": 0.312
+   "ox": 0.8,
+   "oy": 0.303
   },
   {
-   "start": 44.433,
+   "start": 37.377,
    "scale": 1.0,
-   "piece": "produk1",
+   "piece": "tanya5",
    "ox": 0.5,
    "oy": 0.4
   },
   {
-   "start": 45.433,
-   "scale": 1.06,
-   "piece": "produk1",
-   "ox": 0.629,
-   "oy": 0.221
+   "start": 38.433,
+   "scale": 1.08,
+   "piece": "tanya5",
+   "ox": 0.5,
+   "oy": 0.4
   },
   {
-   "start": 46.4,
-   "scale": 1.04,
+   "start": 40.9,
+   "scale": 1.0,
    "piece": "produk2",
-   "ox": 0.561,
-   "oy": 0.301
+   "ox": 0.584,
+   "oy": 0.282
   },
   {
-   "start": 48.4,
+   "start": 41.9,
+   "scale": 1.05,
+   "piece": "produk2",
+   "ox": 0.547,
+   "oy": 0.309
+  },
+  {
+   "start": 43.5,
    "scale": 1.05,
    "piece": "produk3",
    "ox": 0.8,
    "oy": 0.404
   },
   {
-   "start": 50.6,
+   "start": 45.833,
    "scale": 1.0,
    "piece": "produk4",
-   "ox": 0.531,
-   "oy": 0.677
+   "ox": 0.461,
+   "oy": 0.628
   },
   {
-   "start": 53.0,
+   "start": 48.233,
    "scale": 1.08,
    "piece": "produk4",
    "ox": 0.8,
-   "oy": 0.396
+   "oy": 0.4
   },
   {
-   "start": 55.833,
+   "start": 51.0,
    "scale": 1.0,
+   "piece": "produk5",
+   "ox": 0.2,
+   "oy": 0.183
+  },
+  {
+   "start": 52.0,
+   "scale": 1.08,
    "piece": "produk5",
    "ox": 0.2,
    "oy": 0.212
   },
   {
-   "start": 56.833,
-   "scale": 1.08,
-   "piece": "produk5",
-   "ox": 0.2,
+   "start": 52.7,
+   "scale": 1.0,
+   "piece": "produk6",
+   "ox": 0.205,
    "oy": 0.23
   },
   {
-   "start": 57.8,
-   "scale": 1.0,
-   "piece": "produk6",
-   "ox": 0.206,
-   "oy": 0.229
-  },
-  {
-   "start": 58.8,
+   "start": 53.7,
    "scale": 1.06,
    "piece": "produk6",
-   "ox": 0.207,
-   "oy": 0.242
+   "ox": 0.2,
+   "oy": 0.24
   },
   {
-   "start": 59.8,
+   "start": 54.4,
    "scale": 1.0,
    "piece": "perintis1",
-   "ox": 0.431,
+   "ox": 0.435,
+   "oy": 0.34
+  },
+  {
+   "start": 55.9,
+   "scale": 1.06,
+   "piece": "perintis1",
+   "ox": 0.458,
    "oy": 0.345
   },
   {
-   "start": 61.3,
-   "scale": 1.06,
-   "piece": "perintis1",
-   "ox": 0.453,
-   "oy": 0.345
-  },
-  {
-   "start": 62.767,
+   "start": 57.0,
    "scale": 1.04,
    "piece": "perintis2",
    "ox": 0.2,
-   "oy": 0.29
+   "oy": 0.291
   },
   {
-   "start": 65.733,
-   "scale": 1.0,
-   "piece": "perintis3",
-   "ox": 0.283,
-   "oy": 0.255
-  },
-  {
-   "start": 66.733,
-   "scale": 1.08,
-   "piece": "perintis3",
-   "ox": 0.2,
-   "oy": 0.334
-  },
-  {
-   "start": 67.733,
+   "start": 60.4,
    "scale": 1.0,
    "piece": "gambar",
    "ox": 0.2,
    "oy": 0.295
   },
   {
-   "start": 68.683,
+   "start": 61.35,
    "scale": 1.05,
    "piece": "gambar",
    "ox": 0.2,
-   "oy": 0.282
+   "oy": 0.295
   },
   {
-   "start": 69.663,
+   "start": 62.33,
    "scale": 1.1,
    "piece": "gambar",
    "ox": 0.2,
-   "oy": 0.28
+   "oy": 0.212
   },
   {
-   "start": 70.7,
+   "start": 63.0,
    "scale": 1.0,
-   "piece": "akhir",
-   "ox": 0.496,
-   "oy": 0.266
+   "piece": "masyarakat",
+   "ox": 0.2,
+   "oy": 0.212
   }
  ],
  "cuts": [
-  4.5,
-  8.467,
-  12.933,
-  14.9,
-  16.9,
-  18.867,
-  25.067,
-  29.3,
-  31.267,
-  36.233,
-  41.9,
-  44.433,
-  46.4,
-  48.4,
-  50.6,
-  55.833,
-  57.8,
-  59.8,
-  62.767,
-  65.733,
-  67.733,
-  70.7
+  3.2,
+  7.7,
+  12.2,
+  13.9,
+  15.633,
+  21.833,
+  26.133,
+  27.833,
+  32.767,
+  37.367,
+  40.9,
+  43.5,
+  45.833,
+  51.0,
+  52.7,
+  54.4,
+  57.0,
+  60.4,
+  63.0
  ],
  "pieces": [
   {
-   "id": "hook",
+   "id": "poster",
    "start": 0.0,
-   "end": 4.5,
+   "end": 3.2,
    "flash": false
   },
   {
-   "id": "tajuk",
-   "start": 4.5,
-   "end": 8.466666666666667,
-   "flash": false
+   "id": "hook",
+   "start": 3.2,
+   "end": 7.7,
+   "flash": true
   },
   {
    "id": "sapa1",
-   "start": 8.466666666666667,
-   "end": 12.933333333333334,
+   "start": 7.7,
+   "end": 12.2,
    "flash": true
   },
   {
    "id": "sapa2",
-   "start": 12.933333333333334,
-   "end": 14.9,
-   "flash": false
-  },
-  {
-   "id": "sapa3",
-   "start": 14.9,
-   "end": 16.9,
+   "start": 12.2,
+   "end": 13.9,
    "flash": false
   },
   {
    "id": "sapa4",
-   "start": 16.9,
-   "end": 18.866666666666667,
+   "start": 13.9,
+   "end": 15.633333333333333,
    "flash": false
   },
   {
    "id": "tanya1",
-   "start": 18.866666666666667,
-   "end": 25.066666666666666,
+   "start": 15.633333333333333,
+   "end": 21.833333333333332,
    "flash": true
   },
   {
    "id": "tanya2",
-   "start": 25.066666666666666,
-   "end": 29.3,
+   "start": 21.833333333333332,
+   "end": 26.133333333333333,
    "flash": false
   },
   {
    "id": "tanya3",
-   "start": 29.3,
-   "end": 31.266666666666666,
+   "start": 26.133333333333333,
+   "end": 27.833333333333332,
    "flash": false
   },
   {
    "id": "tanya4",
-   "start": 31.266666666666666,
-   "end": 36.233333333333334,
+   "start": 27.833333333333332,
+   "end": 32.766666666666666,
    "flash": false
   },
   {
    "id": "tanya5",
-   "start": 36.233333333333334,
-   "end": 44.43333333333333,
+   "start": 32.766666666666666,
+   "end": 40.9,
    "flash": false
-  },
-  {
-   "id": "produk1",
-   "start": 44.43333333333333,
-   "end": 46.4,
-   "flash": true
   },
   {
    "id": "produk2",
-   "start": 46.4,
-   "end": 48.4,
-   "flash": false
+   "start": 40.9,
+   "end": 43.5,
+   "flash": true
   },
   {
    "id": "produk3",
-   "start": 48.4,
-   "end": 50.6,
+   "start": 43.5,
+   "end": 45.833333333333336,
    "flash": false
   },
   {
    "id": "produk4",
-   "start": 50.6,
-   "end": 55.833333333333336,
+   "start": 45.833333333333336,
+   "end": 51.0,
    "flash": false
   },
   {
    "id": "produk5",
-   "start": 55.833333333333336,
-   "end": 57.8,
+   "start": 51.0,
+   "end": 52.7,
    "flash": false
   },
   {
    "id": "produk6",
-   "start": 57.8,
-   "end": 59.8,
+   "start": 52.7,
+   "end": 54.4,
    "flash": false
   },
   {
    "id": "perintis1",
-   "start": 59.8,
-   "end": 62.766666666666666,
+   "start": 54.4,
+   "end": 57.0,
    "flash": true
   },
   {
    "id": "perintis2",
-   "start": 62.766666666666666,
-   "end": 65.73333333333333,
-   "flash": false
-  },
-  {
-   "id": "perintis3",
-   "start": 65.73333333333333,
-   "end": 67.73333333333333,
+   "start": 57.0,
+   "end": 60.4,
    "flash": false
   },
   {
    "id": "gambar",
-   "start": 67.73333333333333,
-   "end": 70.7,
+   "start": 60.4,
+   "end": 63.0,
    "flash": false
   },
   {
-   "id": "akhir",
-   "start": 70.7,
-   "end": 75.66666666666667,
+   "id": "masyarakat",
+   "start": 63.0,
+   "end": 75.83333333333333,
    "flash": false
   }
  ],
  "music": {
-  "src": "music/s13_474.mp3",
-  "fromSec": 59.062,
+  "src": "music/s13_hype.mp3",
+  "fromSec": 22.015,
   "open": 0.36,
   "under": 0.07,
   "loud": [
-   "tajuk"
+   "poster",
+   "masyarakat"
   ],
   "loop": {
-   "at": 103.231,
-   "to": 15.959
+   "at": 84.572,
+   "to": 98.286
   }
  }
 }
