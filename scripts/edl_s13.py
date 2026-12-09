@@ -2,7 +2,7 @@
 
 Storyboard (documentary, spontaneous, close to the people – 60-90 s), v4:
   intro "PEMUGARAN INISIATIF SEDIA ADA" (kinetic title card)
-  open  poster "FAMA Super Baloi @ Pasar Tani" full frame
+  open  poster "Inisiatif Super Baloi – Pasar Tani 2, 3 & 5" full frame
   hook  "Berapa harga jual? Ada untung lagi?"  over the Chairman's real conversation at the chicken stall
   01    turun padang & menyapa usahawan
   02    tanya terus: harga jual, kos & untung (real audio; price tag RM13 -> RM10;
@@ -39,13 +39,13 @@ def add(pid, clip, ranges, **kw):
 I = 90 / FPS   # 7 beats
 add("intro", "0826_04", [(3.2, 3.2 + I)], flash=False, voice_gain=0.12,
     gfx=[(3.2, "intro", dict(lines=[["PEMUGARAN", 0.10], ["INISIATIF SEDIA ADA", 3 * B]],
-                             bg="campaign/super_baloi.jpg", dur=I))],
+                             bg="campaign/super_baloi_v2.jpg", dur=I))],
     sfx=[(3.2 + 0.10, "whoosh_cine", 0.25), (3.2 + 0.10, "pop_hard", 0.30), (3.2 + 3 * B, "impact_big", 0.32)])
 
 # ------------------------------------------------------------------ OPENER: campaign poster, full frame
 P = 96 / FPS   # 7.5 beats
 add("poster", "0826_04", [(0.0, P)], flash=False, voice_gain=0.12,
-    gfx=[(0.0, "poster", dict(src="campaign/super_baloi.jpg", w=1024, h=1536, dur=P))],
+    gfx=[(0.0, "poster", dict(src="campaign/super_baloi_v2.jpg", w=853, h=1280, dur=P))],
     sfx=[(0.0, "impact_big", 0.40), (0.02, "whoosh_cine", 0.26)])
 
 # ------------------------------------------------------------------ HOOK (before the drop)

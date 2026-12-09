@@ -80,16 +80,16 @@
      1.2857142857142856
     ]
    ],
-   "bg": "campaign/super_baloi.jpg",
+   "bg": "campaign/super_baloi_v2.jpg",
    "dur": 3.0
   },
   {
    "type": "poster",
    "start": 3.0,
    "piece": "poster",
-   "src": "campaign/super_baloi.jpg",
-   "w": 1024,
-   "h": 1536,
+   "src": "campaign/super_baloi_v2.jpg",
+   "w": 853,
+   "h": 1280,
    "dur": 3.2
   },
   {

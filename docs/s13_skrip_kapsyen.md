@@ -8,7 +8,7 @@ Konsep: spontan, mesra rakyat, dokumentari. Pengerusi bertanya sendiri kepada us
 | Masa | Babak | Audio | Teks / grafik |
 |---|---|---|---|
 | 0:00–0:03 | **TAJUK PEMBUKA** | Muzik | **PEMUGARAN / INISIATIF SEDIA ADA** (setiap baris masuk pada beat) |
-| 0:03–0:06 | **POSTER**: *FAMA Super Baloi @ Pasar Tani* penuh skrin | Muzik | Poster (RM2 · RM3 · RM5, Super Jimat) |
+| 0:03–0:06 | **POSTER**: *Inisiatif Super Baloi – Pasar Tani 2, 3 & 5* penuh skrin | Muzik | Poster (RM2 · RM3 · RM5) |
 | 0:06–0:11 | **HOOK**: Pengerusi berbual di gerai ayam | Perbualan sebenar (suara diangkat) | "PENGERUSI FAMA TURUN PADANG" · **BERAPA HARGA JUAL? / ADA UNTUNG LAGI?** |
 | 0:11–0:19 | Beat drop · **01 TURUN PADANG**: menyapa usahawan & pengunjung | Muzik + bunyi pasar (laungan peniaga dibuang) | Lower third Pengerusi FAMA |
 | 0:19–0:44 | **02 TANYA TERUS**: harga jual, kos & untung | Perbualan sebenar; 0:36–0:40 suara dibuang (bunyi pasar sahaja) | Cip "Harga jual? · Kos? · Untung?" · tanda harga ikan **RM13 → RM10** · **PERBINCANGAN TERUS / Bersama Pengarah FAMA Negeri Selangor** · Pengerusi atas syot sayur-sayuran: *"Kita nak jual dengan harga RM3."* · **RM5 → RM3** |
