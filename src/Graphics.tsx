@@ -806,7 +806,7 @@ const Intro: React.FC<{g: G}> = ({g}) => {
               key={i}
               style={{
                 fontFamily: ANTON,
-                fontSize: last ? 86 : 112,
+                fontSize: last ? 100 : 150,
                 lineHeight: 1.05,
                 color: last ? C.black : i === 1 ? C.yellow : 'white',
                 background: last ? C.yellow : 'transparent',

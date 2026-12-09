@@ -97,7 +97,7 @@ SEQ = [
         zoom=[(1.0, 1.0), (3.4, 1.08)])),
     # L-cut: after "...RM5," the picture moves to the vegetables while the Chairman says "kita nak jual dengan harga RM3"
     ("tanya5", "0826_29", 0.85, ("end", 9.63), dict(flash=False, voice_gain=1.0, cut=[(6.50, 7.30)],
-        broll=[(5.46, "0826_04", 27.4)], mute=[(0.85, 5.44)],
+        broll=[(5.46, "0826_04", 28.0)], mute=[(0.85, 5.44)],
         caption="Kita nak jual dengan harga RM3.", caption_from=5.40,
         gfx=[(4.10, "price", dict(old="RM5", new="RM3", oldLabel="HARGA ASAL", newLabel="HARGA FAMA", strikeAt=3.55, dur=5.0))],
         sfx=[(5.46, "whoosh_cine", 0.18), (8.45, "coins", 0.5), (8.45, "pop_hard", 0.3)],
