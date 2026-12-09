@@ -784,6 +784,51 @@ const Campaign: React.FC<{g: G}> = ({g}) => {
 };
 
 
+
+// ------------------------------------------------------------------ opening title card (kinetic lines on the beat)
+const Intro: React.FC<{g: G}> = ({g}) => {
+  const {frame, fps, D} = useAnim(g.dur);
+  const lines: [string, number][] = g.lines;
+  const bgZoom = interpolate(frame, [0, D], [1.15, 1.25]);
+  return (
+    <AbsoluteFill style={{backgroundColor: C.deep}}>
+      {g.bg ? (
+        <Img src={staticFile(g.bg)} style={{position: 'absolute', left: -200, top: -100, width: 1480, height: 2120, objectFit: 'cover', transform: `scale(${bgZoom})`, filter: 'blur(34px) brightness(0.5) saturate(1.3)'}} />
+      ) : null}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, rgba(6,78,59,0.35), rgba(6,40,30,0.9))'}} />
+      <div style={{position: 'absolute', left: CX - SAFE_W / 2, width: SAFE_W, top: 960, transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18}}>
+        {lines.map(([text, at], i) => {
+          const f = Math.round(at * fps);
+          const sp = spring({frame: frame - f, fps, config: {damping: 10, stiffness: 240, mass: 0.6}});
+          const last = i === lines.length - 1;
+          return (
+            <div
+              key={i}
+              style={{
+                fontFamily: ANTON,
+                fontSize: last ? 86 : 112,
+                lineHeight: 1.05,
+                color: last ? C.black : i === 1 ? C.yellow : 'white',
+                background: last ? C.yellow : 'transparent',
+                padding: last ? '4px 26px' : 0,
+                borderRadius: last ? 18 : 0,
+                whiteSpace: 'nowrap',
+                textAlign: 'center',
+                boxShadow: last ? '0 16px 40px rgba(0,0,0,0.5)' : 'none',
+                opacity: interpolate(sp, [0, 0.25], [0, 1], {extrapolateRight: 'clamp'}),
+                transform: `scale(${interpolate(sp, [0, 1], [1.9, 1])}) rotate(${last ? -2 : 0}deg)`,
+                ...(last ? {} : stroke(12)),
+              }}
+            >
+              {text}
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 // ------------------------------------------------------------------ full-frame campaign poster (opening shot)
 const Poster: React.FC<{g: G}> = ({g}) => {
   const {frame, fps, D} = useAnim(g.dur);
@@ -947,6 +992,8 @@ export const Graphic: React.FC<{g: G}> = ({g}) => {
       return <Rollout g={g} />;
     case 'photo':
       return <PhotoFlash g={g} />;
+    case 'intro':
+      return <Intro g={g} />;
     case 'poster':
       return <Poster g={g} />;
     case 'montage':

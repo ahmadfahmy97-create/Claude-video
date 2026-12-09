@@ -1,19 +1,19 @@
 # SUPER JIMAT RM2 | RM3 | RM5: Pengerusi FAMA turun padang
-Pasar Tani Seksyen 13, Shah Alam · video 9:16 · **81 s** (75.8 s suntingan + 5 s logo penutup)
+Pasar Tani Seksyen 13, Shah Alam · video 9:16 · **81 s** (76.3 s suntingan + 5 s logo penutup)
 
 Konsep: spontan, mesra rakyat, dokumentari. Pengerusi bertanya sendiri kepada usahawan tentang harga jual, kos dan untung, supaya harga meringankan beban rakyat tanpa menjejaskan pendapatan usahawan.
 
-## Storyboard v4 (ikut preview, komposisi `S13`)
+## Storyboard v5 (ikut preview, komposisi `S13`)
 
 | Masa | Babak | Audio | Teks / grafik |
 |---|---|---|---|
-| 0:00–0:03 | **PEMBUKA**: poster *FAMA Super Baloi @ Pasar Tani* penuh skrin | Muzik | Poster baharu (RM2 · RM3 · RM5, Super Jimat) |
-| 0:03–0:08 | **HOOK**: Pengerusi berbual di gerai ayam | Perbualan sebenar (suara diangkat) | "PENGERUSI FAMA TURUN PADANG" · **BERAPA HARGA JUAL? / ADA UNTUNG LAGI?** |
-| 0:08–0:16 | Beat drop · **01 TURUN PADANG**: menyapa usahawan & pengunjung | Laungan peniaga | Subtitle: *"Ada bayam, ada yang ada bayam, ada yang ada kangkung!"* · lower third Pengerusi FAMA |
-| 0:16–0:41 | **02 TANYA TERUS**: harga jual, kos & untung | Perbualan sebenar | Cip "Harga jual? · Kos? · Untung?" · tanda harga ikan **RM13 → RM10** · **PERBINCANGAN TERUS / Bersama Pengarah FAMA Negeri Selangor** · Pengerusi: *"Dan untuk sayur, harga asal satu beg plastik RM5. Kita nak jual dengan harga RM3."* (dari 0:37 suara ini didengar atas syot sayur-sayuran, **RM5 → RM3**) |
-| 0:41–0:54 | **03 RAKYAT JIMAT**: produk, tanda harga, reaksi pelanggan | Suara sebenar | *"Ya, kita ada sayur-sayur lagi."* · *"Bukan saja ayam, tapi ada sayur juga."* · cop "SAYUR RM3" |
-| 0:54–1:00 | **04 SELANGOR PERINTIS**: Jualan Super RM2, RM3 & RM5 | Muzik + ambien | Lencana SELANGOR PERINTIS → pin negeri lain |
-| 1:00–1:03 | Sesi bergambar | Muzik | Viewfinder kamera |
+| 0:00–0:03 | **TAJUK PEMBUKA** | Muzik | **INISIATIF BARU / DARI FAMA / DIHIDUPKAN KEMBALI** (setiap baris masuk pada beat) |
+| 0:03–0:06 | **POSTER**: *FAMA Super Baloi @ Pasar Tani* penuh skrin | Muzik | Poster (RM2 · RM3 · RM5, Super Jimat) |
+| 0:06–0:11 | **HOOK**: Pengerusi berbual di gerai ayam | Perbualan sebenar (suara diangkat) | "PENGERUSI FAMA TURUN PADANG" · **BERAPA HARGA JUAL? / ADA UNTUNG LAGI?** |
+| 0:11–0:19 | Beat drop · **01 TURUN PADANG**: menyapa usahawan & pengunjung | Muzik + bunyi pasar (laungan peniaga dibuang) | Lower third Pengerusi FAMA |
+| 0:19–0:44 | **02 TANYA TERUS**: harga jual, kos & untung | Perbualan sebenar; 0:36–0:40 suara dibuang (bunyi pasar sahaja) | Cip "Harga jual? · Kos? · Untung?" · tanda harga ikan **RM13 → RM10** · **PERBINCANGAN TERUS / Bersama Pengarah FAMA Negeri Selangor** · Pengerusi atas syot sayur-sayuran: *"Kita nak jual dengan harga RM3."* · **RM5 → RM3** |
+| 0:44–0:57 | **03 RAKYAT JIMAT**: produk, tanda harga, reaksi pelanggan | Muzik + bunyi pasar (suara dibuang) | Cop "SAYUR RM3" |
+| 0:57–1:03 | **04 SELANGOR PERINTIS**: Jualan Super RM2, RM3 & RM5 | Muzik + ambien | Lencana SELANGOR PERINTIS → pin negeri lain |
 | 1:03–1:16 | **BERSAMA MASYARAKAT**: 7 gambar daripada album Google Photos *Lawatan Ke Pasar Tani Shah Alam* | Muzik + shutter | Penutup atas gambar berkumpulan: **SUPER JIMAT RM2 \| RM3 \| RM5 · HARGA BERPATUTAN, USAHAWAN TERBELA** · "Diperluas ke negeri & lokasi lain" |
 | 1:16–1:21 | Logo Abang Kerdee – Pejabat Pengerusi FAMA | | |
 
@@ -21,7 +21,8 @@ Tiada emoji dalam video. Tiada voiceover naratif: semua suara ialah perbualan se
 
 ### Tentang audio perbualan
 - Footage asal dirakam di tengah orang ramai. Suara diasingkan dengan **demucs** (suara penuh + bunyi riuh dikurangkan ~8 dB) supaya perbualan lebih jelas dan masih kedengaran asli.
-- **Subtitle hanya diletak pada baris yang disahkan konsisten oleh beberapa pusingan transkripsi** (tiada perkataan direka). Perbualan di gerai ayam dan dengan Pengarah FAMA Negeri Selangor (0:16–0:33) dimainkan tanpa subtitle kerana perkataannya tidak cukup jelas untuk dipetik dengan tepat.
+- **Subtitle hanya diletak pada baris yang disahkan konsisten oleh beberapa pusingan transkripsi** (tiada perkataan direka). Perbualan di gerai ayam dan dengan Pengarah FAMA Negeri Selangor (0:19–0:36) dimainkan tanpa subtitle kerana perkataannya tidak cukup jelas untuk dipetik dengan tepat.
+- Pada bahagian yang suaranya dibuang, hanya suara manusia diasingkan keluar; bunyi pasar asal dikekalkan supaya syot tidak sunyi.
 - Tanda harga ikan dibaca terus daripada footage: *Cencaru Pukat A, harga asal RM13.00, Harga Pasar Tani RM10.00, penjimatan RM3.00.*
 
 ## Kapsyen media sosial

@@ -51,6 +51,23 @@ def audio(clip):
     return _audio[clip]
 
 
+AMBIENCE_DIR = os.environ.get("AMBIENCE_DIR", "/home/user/sep/out/htdemucs")
+_amb = {}
+
+
+def ambience(clip):
+    """Crowd/stall sound without the voices (demucs no_vocals stem), at the level it has in the voice-lifted mix."""
+    if clip not in _amb:
+        npy = f"{WORK}/{clip}_amb48k.npy"
+        if not os.path.exists(npy):
+            src = f"{AMBIENCE_DIR}/{clip}/no_vocals.wav"
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-vn", "-ac", "1",
+                                  "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+            np.save(npy, 0.4 * np.frombuffer(raw, dtype=np.float32))
+        _amb[clip] = np.load(npy)
+    return _amb[clip]
+
+
 def band_db(x):
     """10 ms frame energy (dB) of the voice band (rough 200-3500 Hz via FFT mask)."""
     hop = SR // 100
@@ -144,7 +161,30 @@ for p in PIECES:
         fade = int(0.008 * SR)
         seg[:fade] *= np.linspace(0, 1, fade)
         seg[-fade:] *= np.linspace(1, 0, fade)
-        voice_parts.append((p["id"], seg, gain))
+        # "mute": take the voices out of these source ranges, keep the stall's own ambience
+        mute = p.get("mute", [])
+        if mute == "all":
+            mute = [(a, b)]
+        final = seg.copy()
+        for (m0, m1) in mute:
+            i0 = max(0, int(round((m0 - a) * SR)))
+            i1 = min(need, int(round((m1 - a) * SR)))
+            if i1 <= i0:
+                continue
+            amb = ambience(p["clip"])[int(round(a * SR)): int(round(a * SR)) + need].copy()
+            amb = np.pad(amb, (0, max(0, need - len(amb))))[:need]
+            w = np.zeros(need, dtype=np.float32)
+            w[i0:i1] = 1.0
+            x = int(0.06 * SR)  # 60 ms crossfades
+            ramp = np.linspace(0, 1, x)
+            if i0 > 0:
+                lo = max(0, i0 - x)
+                w[lo:i0] = ramp[-(i0 - lo):]
+            if i1 < need:
+                hi = min(need, i1 + x)
+                w[i1:hi] = ramp[::-1][: hi - i1]
+            final = final * (1 - w) + amb * w
+        voice_parts.append((p["id"], (seg, final), gain))
 
     # ---- video schedule
     switches = sorted(p.get("broll", []))
@@ -183,22 +223,25 @@ video_chunks = merged
 print(f"{len(video_chunks)} video chunks")
 
 # ------------------------------------------------------------------ voice track
-def norm_piece(x):
+def norm_gain(x):
+    """Gain that brings the active (speech) part of x to about -20 dBFS RMS, at most +18 dB."""
     db = band_db(x)
     if len(db) == 0:
-        return x
+        return 1.0
     act = db > np.percentile(db, 60)
     hop = SR // 100
     frames = x[: len(db) * hop].reshape(len(db), hop)
     rms = np.sqrt((frames[act] ** 2).mean()) if act.any() else 1e-3
     target = 10 ** (-20 / 20)
-    return x * min(target / max(rms, 1e-4), 8.0)
+    return min(target / max(rms, 1e-4), 8.0)
 
 
 by_piece = {}
 for pid, seg, g in voice_parts:
     by_piece.setdefault(pid, []).append((seg, g))
-voice = np.concatenate([norm_piece(np.concatenate([s for s, _ in v])) * v[0][1] for pid, v in by_piece.items()])
+# the level is set from the original (voiced) audio, so a muted stretch keeps its natural ambience level
+voice = np.concatenate([np.concatenate([f for (_, f), _ in v]) * norm_gain(np.concatenate([o for (o, _), _ in v])) * v[0][1]
+                        for pid, v in by_piece.items()])
 raw_voice = f"{WORK}/voice_raw.f32"
 voice.astype(np.float32).tofile(raw_voice)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", raw_voice,
@@ -246,6 +289,8 @@ for po in pieces_out:
         continue
     ws = [w for w in words_of(p["clip"])
           if any(a - 0.05 <= w["s"] and w["e"] <= b + 0.05 for (a, b) in p["ranges"])]
+    if p.get("caption_from") is not None:
+        ws = [w for w in ws if w["s"] >= p["caption_from"] - 0.05]
     drop = set(norm_tok(d) for d in p.get("drop_words", []))
     ws = [w for w in ws if norm_tok(w["w"]) not in drop]
     # merge whisper tokens that are glued pieces like "79" ".77", "sayur" "-sayuran"
@@ -344,7 +389,7 @@ for po in pieces_out:
     pg.sort(key=lambda g: g["start"])
     # a new box graphic replaces the previous one (a stamp may sit on top of a combo card)
     for a, b in zip(pg, pg[1:]):
-        if a["type"] in ("heat", "photo", "location", "montage", "poster") or b["type"] in ("heat", "photo", "lowerthird"):
+        if a["type"] in ("heat", "photo", "location", "montage", "poster", "intro") or b["type"] in ("heat", "photo", "lowerthird"):
             continue
         if a["type"] == "combo" and b["type"] == "stamp":
             b["over"] = True
