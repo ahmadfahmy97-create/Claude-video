@@ -72,16 +72,12 @@
    "piece": "intro",
    "lines": [
     [
-     "INISIATIF BARU",
+     "INISIATIF YANG",
      0.1
     ],
     [
-     "DARI FAMA",
+     "DIHIDUPKAN SEMULA",
      1.2857142857142856
-    ],
-    [
-     "DIHIDUPKAN KEMBALI",
-     2.142857142857143
     ]
    ],
    "bg": "campaign/super_baloi.jpg",
@@ -310,13 +306,8 @@
    "volume": 0.3
   },
   {
-   "name": "pop_hard",
-   "start": 1.286,
-   "volume": 0.3
-  },
-  {
    "name": "impact_big",
-   "start": 2.143,
+   "start": 1.286,
    "volume": 0.32
   },
   {

@@ -1,7 +1,7 @@
 """Edit decision list – SUPER JIMAT RM2 | RM3 | RM5 (Pengerusi FAMA, Pasar Tani Seksyen 13, Shah Alam).
 
 Storyboard (documentary, spontaneous, close to the people – 60-90 s), v4:
-  intro "INISIATIF BARU DARI FAMA DIHIDUPKAN KEMBALI" (kinetic title card)
+  intro "INISIATIF YANG DIHIDUPKAN SEMULA" (kinetic title card)
   open  poster "FAMA Super Baloi @ Pasar Tani" full frame
   hook  "Berapa harga jual? Ada untung lagi?"  over the Chairman's real conversation at the chicken stall
   01    turun padang & menyapa usahawan
@@ -38,10 +38,9 @@ def add(pid, clip, ranges, **kw):
 # ------------------------------------------------------------------ INTRO: title card
 I = 90 / FPS   # 7 beats
 add("intro", "0826_04", [(3.2, 3.2 + I)], flash=False, voice_gain=0.12,
-    gfx=[(3.2, "intro", dict(lines=[["INISIATIF BARU", 0.10], ["DARI FAMA", 3 * B], ["DIHIDUPKAN KEMBALI", 5 * B]],
+    gfx=[(3.2, "intro", dict(lines=[["INISIATIF YANG", 0.10], ["DIHIDUPKAN SEMULA", 3 * B]],
                              bg="campaign/super_baloi.jpg", dur=I))],
-    sfx=[(3.2 + 0.10, "whoosh_cine", 0.25), (3.2 + 0.10, "pop_hard", 0.30), (3.2 + 3 * B, "pop_hard", 0.30),
-         (3.2 + 5 * B, "impact_big", 0.32)])
+    sfx=[(3.2 + 0.10, "whoosh_cine", 0.25), (3.2 + 0.10, "pop_hard", 0.30), (3.2 + 3 * B, "impact_big", 0.32)])
 
 # ------------------------------------------------------------------ OPENER: campaign poster, full frame
 P = 96 / FPS   # 7.5 beats
