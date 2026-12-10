@@ -207,15 +207,6 @@
    "h": 230
   },
   {
-   "type": "stamp",
-   "start": 52.433,
-   "piece": "produk4",
-   "text": "SAYUR RM3",
-   "dur": 1.6,
-   "y": 1100,
-   "h": 190
-  },
-  {
    "type": "chapter",
    "start": 57.4,
    "piece": "perintis1",
@@ -394,11 +385,6 @@
    "name": "swoosh_accent",
    "start": 43.9,
    "volume": 0.35
-  },
-  {
-   "name": "pop_hard",
-   "start": 52.433,
-   "volume": 0.4
   },
   {
    "name": "swoosh_accent",

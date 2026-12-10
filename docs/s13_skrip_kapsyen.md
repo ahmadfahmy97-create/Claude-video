@@ -12,7 +12,7 @@ Konsep: spontan, mesra rakyat, dokumentari. Pengerusi bertanya sendiri kepada us
 | 0:06–0:11 | **HOOK**: Pengerusi berbual di gerai ayam | Perbualan sebenar (suara diangkat) | "PENGERUSI FAMA TURUN PADANG" · **BERAPA HARGA JUAL? / ADA UNTUNG LAGI?** |
 | 0:11–0:19 | Beat drop · **01 TURUN PADANG**: menyapa usahawan & pengunjung | Muzik + bunyi pasar (laungan peniaga dibuang) | Lower third Pengerusi FAMA |
 | 0:19–0:44 | **02 TANYA TERUS**: harga jual, kos & untung | Perbualan sebenar; 0:36–0:40 suara dibuang (bunyi pasar sahaja) | Cip "Harga jual? · Kos? · Untung?" · tanda harga ikan **RM13 → RM10** · **PERBINCANGAN TERUS / Bersama Pengarah FAMA Negeri Selangor** · Pengerusi atas syot sayur-sayuran: *"Kita nak jual dengan harga RM3."* · **RM5 → RM3** |
-| 0:44–0:57 | **03 RAKYAT JIMAT**: produk, tanda harga, reaksi pelanggan | Muzik + bunyi pasar (suara dibuang) | Cop "SAYUR RM3" |
+| 0:44–0:57 | **03 RAKYAT JIMAT**: produk, tanda harga, reaksi pelanggan | Muzik + bunyi pasar (suara dibuang) | |
 | 0:57–1:03 | **04 SELANGOR PERINTIS**: Jualan Super RM2, RM3 & RM5 | Muzik + ambien | Lencana SELANGOR PERINTIS → pin negeri lain |
 | 1:03–1:16 | **BERSAMA MASYARAKAT**: 7 gambar daripada album Google Photos *Lawatan Ke Pasar Tani Shah Alam* | Muzik + shutter | Penutup atas gambar berkumpulan: **SUPER JIMAT RM2 \| RM3 \| RM5 · HARGA BERPATUTAN, USAHAWAN TERBELA** · "Diperluas ke negeri & lokasi lain" |
 | 1:16–1:21 | Logo Abang Kerdee – Pejabat Pengerusi FAMA | | |

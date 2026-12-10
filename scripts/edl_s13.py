@@ -110,8 +110,6 @@ SEQ = [
     ("produk3", "0826_52", 2.25, ("end", 4.40), dict(flash=False, voice_gain=1.0, mute="all",
         zoom=[(2.25, 1.05)])),
     ("produk4", "0827_05", 9.90, ("end", 14.95), dict(flash=False, voice_gain=1.0, mute="all",
-        gfx=[(13.50, "stamp", dict(text="SAYUR RM3", dur=1.6))],
-        sfx=[(13.50, "pop_hard", 0.4)],
         zoom=[(9.9, 1.0), (12.3, 1.08)])),
     ("produk5", "0826_19", 18.2, 4, dict(flash=False, voice_gain=0.5, zoom=[(18.2, 1.0), (19.2, 1.08)])),
     ("produk6", "0826_48", 0.90, 4, dict(flash=False, voice_gain=0.4, zoom=[(0.9, 1.0), (1.9, 1.06)])),
