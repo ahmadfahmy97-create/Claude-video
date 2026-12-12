@@ -37,7 +37,6 @@ Dialogue: 2,0:00:09.75,0:00:12.00,LowerSub,,0,0,0,,{\an7\pos(84,1278)\fad(300,30
 Dialogue: 2,0:00:12.40,0:00:16.40,Title,,0,0,0,,{\an5\move(540,418,540,400,0,600)\fad(350,400)\fsp6\t(0,900,\fsp1)}Setiap persediaan\N{\c&H0064C83C&}membawa makna.{\c&HFFFFFF&}
 Dialogue: 2,0:00:41.30,0:00:44.10,Title,,0,0,0,,{\an5\fs150\pos(540,430)\fad(250,350)\fscx80\fscy80\t(0,350,\fscx100\fscy100)}{\c&H0064C83C&}24,200{\c&HFFFFFF&}
 Dialogue: 2,0:00:41.45,0:00:44.10,Kicker,,0,0,0,,{\an5\pos(540,545)\fad(300,300)}KIT MAKANAN
-Dialogue: 2,0:00:44.60,0:00:48.80,Title,,0,0,0,,{\an5\move(540,1258,540,1240,0,600)\fad(350,400)\fsp6\t(0,900,\fsp1)}Ramai tangan.\N{\c&H0064C83C&}Satu misi.{\c&HFFFFFF&}
 Dialogue: 2,0:01:05.40,0:01:11.60,Title,,0,0,0,,{\an5\move(540,418,540,400,0,600)\fad(350,400)\fsp6\t(0,900,\fsp1)}Semoga dipermudahkan\N{\c&H0064C83C&}setiap perjalanan.{\c&HFFFFFF&}
 Dialogue: 2,0:01:12.40,0:01:16.60,Title,,0,0,0,,{\an5\move(540,438,540,420,0,600)\fad(350,400)\fsp6\t(0,900,\fsp1)}Bersedia\N{\c&H0064C83C&}menghulurkan bantuan.{\c&HFFFFFF&}
 Dialogue: 2,0:01:36.40,0:01:41.70,Title,,0,0,0,,{\an5\move(540,538,540,520,0,600)\fad(350,400)\fsp6\t(0,900,\fsp1)}Di sebalik sebuah kit,\N{\c&H0064C83C&}ada sebuah harapan.{\c&HFFFFFF&}

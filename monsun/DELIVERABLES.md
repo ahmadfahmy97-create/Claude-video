@@ -147,8 +147,8 @@ These names and words could not be fully verified from the audio. The film uses 
 | **1 Hook** | 0:00–0:04 | 0501 @0.3 macro NADMA label → 0488 @7.6 hands in kits → 0495 @1.0 loading → 0498 @37 pushing cartons → 0501 @9 kit rows (slow-mo 62 %) | "Ini bukan sekadar *bantuan makanan.*" | Low impact + strings swell; whoosh at 3.9 s |
 | **2 Misi** | 0:04–0:12 | 0479 banner (push-in) → 0480 car arrives → 0480 Chairman steps out → 0481 handshakes | Kicker "MAJLIS PELEPASAN KIT BANTUAN MAKANAN" + title "Misi Bantuan *Monsun Timur Laut* 2026/2027"; lower third "Abang Ahmad Kerdee Abang Masagus · Pengerusi FAMA" | Piano theme enters |
 | **3 Persediaan** | 0:12–0:26 | 0487 walk into tent → 0501 stacks (slow) → 0488 inspection → 0489 Chairman picks Kari Ayam → 0482 cans and kicap → 0489 holding packs, smiling | "Setiap persediaan *membawa makna.*" | Music builds; nat sound under |
-| **4 Suara** | 0:26–0:44 | 0485 SYNC officer → 0484 Chairman listening → 0489 → 0487 rows of kits → 0485 SYNC → 0491 warehouse → 0501 rows | Stat card "**24,200** KIT MAKANAN" (40.4–46 s) | Officer's voice as a J-cut over B-roll; music ducked −13 dB |
-| **5 Insan** | 0:44–0:58 | 0495 crew stacking → 0498 lifting → **0492 Chairman carrying a kit** → 0498 crewman on chair → 0496 officers → 0492 kits held up → 0498 → 0486 | "Ramai tangan. *Satu misi.*" | Music full, rhythmic; nat sound of cartons |
+| **4 Suara** | 0:26–0:44 | 0485 SYNC officer → 0485 @62.5 Chairman and NADMA DG listening (cut-in) → 0489 → 0487 rows of kits → 0485 SYNC → 0491 warehouse → 0501 rows | Stat card "**24,200** KIT MAKANAN" (40.4–46 s) | Officer's voice as a J-cut over B-roll; music ducked −13 dB |
+| **5 Insan** | 0:44–0:58 | 0495 crew stacking → 0498 lifting → **0492 Chairman carrying a kit** → 0498 crewman on chair → 0496 officers → 0492 kits held up → 0498 → 0486 | — (no text, by request) | Music full, rhythmic; nat sound of cartons |
 | **6 Doa** | 0:58–1:12 | 0482 doa reader → 0483 VIPs praying → officers → Chairman in prayer → staff | "Semoga *dipermudahkan* setiap perjalanan." | Music dips −3 dB; doa voice, subtitled |
 | **7 Klimaks** | 1:12–1:32.7 | 0498 → 0497 climbing → 0497 doors closing → 0499 seal and thumbs up → 0500 SYNC "Bismillah…" → 0496 reaction → 0500 SYNC countdown (push-in) → 0500 truck rolls | "*Bersedia* menghulurkan bantuan." | Countdown "Tiga… dua… satu!" lands on the score hit at 1:30; horn |
 | **8 Penutup** | 1:32.7–1:46.7 | 0500 Chairman waves → 0500 FAMA lorry leaves → 0501 long slow tracking over kits → closing sting | "Di sebalik sebuah kit, *ada sebuah harapan.*" | Final chord; logo impact; fade |
@@ -184,7 +184,7 @@ Dialogue placements (J/L-cuts):
 | 4 | 0501 0–3 / 3–20 | NADMA label macro; slow tracking over stacked kits | Shows the scale; the hook and ending image |
 | 5 | 0489 44–56 | Chairman holding Kari Ayam / Ayam Masak Kicap, smiling | Human, approachable leadership |
 | 6 | 0499 16–25 | Seal and thumbs up | A small, decisive "ready" beat |
-| 7 | 0498 36–58 | Crew bracing cartons in the container | The unseen hands, the "Ramai tangan" scene |
+| 7 | 0498 36–58 | Crew bracing cartons in the container | The unseen hands behind the mission |
 | 8 | 0497 58–70 | Countdown and doors closing | A symbolic close, a second climax option |
 | 9 | 0492 12–20, 36–57 | Chairman carries a kit to the lorry; group holds kits | Leadership through participation |
 | 10 | 0494 36–62 | Chairman's sign-language "F" (three stripes) story with laughter | A charming candid moment. **Not in this cut** but ideal for a 30 s spin-off or a Reel |
@@ -222,7 +222,7 @@ Dialogue placements (J/L-cuts):
 > #FAMA #NADMA #BantuanBencana #MonsunTimurLaut
 
 **3 — Short (TikTok / Reels)**
-> Ramai tangan. Satu misi. 24,200 kit sedia dihantar sebelum monsun. 🚛🤲 #FAMA #NADMA #MonsunTimurLaut #fyp
+> Di sebalik setiap kit, ada tangan yang menyusun. 24,200 kit sedia dihantar sebelum monsun. 🚛🤲 #FAMA #NADMA #MonsunTimurLaut #fyp
 
 *Before posting, check that "24,200" refers to the current phase or order. The officer's wording around "fasa 1" was not fully clear.*
 

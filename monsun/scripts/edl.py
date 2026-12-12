@@ -41,7 +41,7 @@ SHOTS = [
     S(clip="0489", **{"in": 44.50}, dur=3.40, nat=-2, note="holding the packs, smiling"),
     # ---------------- SCENE 4 · VOICE 0:26–0:44  (officer's briefing, J/L-cuts)
     S(clip="0485", **{"in": 44.75 - 0.30}, dur=3.60, nat=None, note="SYNC: officer briefing, VIPs listening"),
-    S(clip="0484", **{"in": 1.00}, dur=2.40, nat=None, zoom=1.0, zoom_to=1.05, cy=0.35, note="Pengerusi listening"),
+    S(clip="0485", **{"in": 62.50}, dur=2.40, nat=None, zoom=1.04, zoom_to=1.10, cy=0.45, note="Pengerusi and NADMA DG listening to the briefing"),
     S(clip="0489", **{"in": 50.50}, dur=2.60, nat=None, note="Pengerusi with kit products"),
     S(clip="0487", **{"in": 14.60}, dur=2.40, nat=None, note="rows of open kits"),
     S(clip="0485", **{"in": 44.75 + (37.00 - 26.30)}, dur=2.60, nat=None, note="SYNC: '...mengedarkan kit makanan ini'"),
@@ -120,7 +120,6 @@ TEXT = [
     (12.40, 16.40, "title", "Setiap persediaan\\N*membawa makna.*", 400),
     (41.30, 44.10, "stat", "*24,200*", 430),
     (41.45, 44.10, "kicker", "KIT MAKANAN", 545),
-    (44.60, 48.80, "title", "Ramai tangan.\\N*Satu misi.*", 1240),
     (65.40, 71.60, "title", "Semoga dipermudahkan\\N*setiap perjalanan.*", 400),
     (72.40, 76.60, "title", "Bersedia\\N*menghulurkan bantuan.*", 420),
     (96.40, 101.70, "title", "Di sebalik sebuah kit,\\N*ada sebuah harapan.*", 520),
