@@ -1,0 +1,268 @@
+{
+ "clip": "0483",
+ "duration": 49.5146875,
+ "segments": [
+  {
+   "start": 7.22,
+   "end": 10.02,
+   "text": "Assalamualaikum, Assalamualaikum.",
+   "words": [
+    {
+     "w": " Assalamualaikum,",
+     "s": 7.22,
+     "e": 8.62,
+     "p": 0.795
+    },
+    {
+     "w": " Assalamualaikum.",
+     "s": 8.62,
+     "e": 10.02,
+     "p": 0.834
+    }
+   ]
+  },
+  {
+   "start": 30.3,
+   "end": 35.94,
+   "text": "Jadikanlah usaha ini sebagai amal kebahagiaan ikhlas demi membantu mereka yang membalutkan.",
+   "words": [
+    {
+     "w": " Jadikanlah",
+     "s": 30.3,
+     "e": 30.96,
+     "p": 0.914
+    },
+    {
+     "w": " usaha",
+     "s": 30.96,
+     "e": 31.66,
+     "p": 0.9
+    },
+    {
+     "w": " ini",
+     "s": 31.66,
+     "e": 31.96,
+     "p": 0.992
+    },
+    {
+     "w": " sebagai",
+     "s": 31.96,
+     "e": 32.42,
+     "p": 0.994
+    },
+    {
+     "w": " amal",
+     "s": 32.42,
+     "e": 32.78,
+     "p": 0.737
+    },
+    {
+     "w": " kebahagiaan",
+     "s": 32.78,
+     "e": 33.42,
+     "p": 0.777
+    },
+    {
+     "w": " ikhlas",
+     "s": 33.42,
+     "e": 33.82,
+     "p": 0.837
+    },
+    {
+     "w": " demi",
+     "s": 33.82,
+     "e": 34.36,
+     "p": 0.657
+    },
+    {
+     "w": " membantu",
+     "s": 34.36,
+     "e": 34.84,
+     "p": 0.996
+    },
+    {
+     "w": " mereka",
+     "s": 34.84,
+     "e": 35.12,
+     "p": 0.998
+    },
+    {
+     "w": " yang",
+     "s": 35.12,
+     "e": 35.36,
+     "p": 0.998
+    },
+    {
+     "w": " membalutkan.",
+     "s": 35.36,
+     "e": 35.94,
+     "p": 0.653
+    }
+   ]
+  },
+  {
+   "start": 36.4,
+   "end": 41.28,
+   "text": "Ya Allah yang haimin, mimpunilah negara kami daripada segala musibah dan bencana.",
+   "words": [
+    {
+     "w": " Ya",
+     "s": 36.4,
+     "e": 36.56,
+     "p": 0.98
+    },
+    {
+     "w": " Allah",
+     "s": 36.56,
+     "e": 36.8,
+     "p": 0.993
+    },
+    {
+     "w": " yang",
+     "s": 36.8,
+     "e": 37.1,
+     "p": 0.882
+    },
+    {
+     "w": " haimin,",
+     "s": 37.1,
+     "e": 37.6,
+     "p": 0.287
+    },
+    {
+     "w": " mimpunilah",
+     "s": 38.06,
+     "e": 38.62,
+     "p": 0.522
+    },
+    {
+     "w": " negara",
+     "s": 38.62,
+     "e": 38.94,
+     "p": 0.996
+    },
+    {
+     "w": " kami",
+     "s": 38.94,
+     "e": 39.26,
+     "p": 0.669
+    },
+    {
+     "w": " daripada",
+     "s": 39.26,
+     "e": 39.72,
+     "p": 0.996
+    },
+    {
+     "w": " segala",
+     "s": 39.72,
+     "e": 40.1,
+     "p": 0.995
+    },
+    {
+     "w": " musibah",
+     "s": 40.1,
+     "e": 40.62,
+     "p": 0.918
+    },
+    {
+     "w": " dan",
+     "s": 40.62,
+     "e": 40.74,
+     "p": 0.997
+    },
+    {
+     "w": " bencana.",
+     "s": 40.74,
+     "e": 41.28,
+     "p": 0.887
+    }
+   ]
+  },
+  {
+   "start": 41.76,
+   "end": 49.44,
+   "text": "Kurniakanlah keselamatan kepada seluruh rakyat, khususnya mereka yang tertidak akibat banjir dan perjalanan.",
+   "words": [
+    {
+     "w": " Kurniakanlah",
+     "s": 41.76,
+     "e": 42.46,
+     "p": 0.895
+    },
+    {
+     "w": " keselamatan",
+     "s": 42.46,
+     "e": 43.5,
+     "p": 0.999
+    },
+    {
+     "w": " kepada",
+     "s": 43.5,
+     "e": 43.88,
+     "p": 0.999
+    },
+    {
+     "w": " seluruh",
+     "s": 43.88,
+     "e": 44.38,
+     "p": 0.995
+    },
+    {
+     "w": " rakyat,",
+     "s": 44.38,
+     "e": 44.78,
+     "p": 0.733
+    },
+    {
+     "w": " khususnya",
+     "s": 44.94,
+     "e": 45.36,
+     "p": 0.993
+    },
+    {
+     "w": " mereka",
+     "s": 45.36,
+     "e": 45.68,
+     "p": 0.999
+    },
+    {
+     "w": " yang",
+     "s": 45.68,
+     "e": 45.94,
+     "p": 1.0
+    },
+    {
+     "w": " tertidak",
+     "s": 45.94,
+     "e": 46.4,
+     "p": 0.534
+    },
+    {
+     "w": " akibat",
+     "s": 46.4,
+     "e": 46.84,
+     "p": 0.918
+    },
+    {
+     "w": " banjir",
+     "s": 46.84,
+     "e": 47.2,
+     "p": 0.781
+    },
+    {
+     "w": " dan",
+     "s": 47.2,
+     "e": 48.96,
+     "p": 0.99
+    },
+    {
+     "w": " perjalanan.",
+     "s": 48.96,
+     "e": 49.44,
+     "p": 0.633
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# re-include the deliverables folder (the root .gitignore ignores every "out")
+!out/
+# video renders are too large for git (master is 151 MB, over GitHub's 100 MB limit)
+*.mp4
+__pycache__/

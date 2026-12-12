@@ -1,0 +1,47 @@
+no,scene,tl_in,tl_out,file,src_in,src_out,shot,treatment,transition,audio,dialogue,text
+1,1 Hook,00:00.00,00:00.90,DJI_20261203103705_0501_D.MP4,00:00.30,00:01.20,macro: NADMA / Jalur Gemilang label on kit,push 1.08→1.00; warm doc grade,cut,nat sound (-2 dB),,Ini bukan sekadar bantuan makanan.
+2,1 Hook,00:00.90,00:01.60,DJI_20261203101416_0488_D.MP4,00:07.60,00:08.30,hands over open kits,reframe 1.12x; warm doc grade,cut,nat sound (-2 dB),,Ini bukan sekadar bantuan makanan.
+3,1 Hook,00:01.60,00:02.30,DJI_20261203102740_0495_D.MP4,00:01.00,00:01.70,crew loading kits into container,warm doc grade,cut,nat sound (-2 dB),,Ini bukan sekadar bantuan makanan.
+4,1 Hook,00:02.30,00:03.00,DJI_20261203103209_0498_D.MP4,00:37.00,00:37.70,crew pushing cartons into container,warm doc grade,cut,nat sound (-2 dB),,Ini bukan sekadar bantuan makanan.
+5,1 Hook,00:03.00,00:04.00,DJI_20261203103705_0501_D.MP4,00:09.00,00:09.62,rows of stacked kits,slow-mo 62% (48p→30p); warm doc grade,cut,nat sound (-4 dB),,Ini bukan sekadar bantuan makanan.
+6,2 Misi,00:04.00,00:06.40,DJI_20261203100042_0479_D.MP4,00:00.00,00:02.40,event banner on the container truck,push 1.00→1.05; warm doc grade,cut,nat sound (-4 dB),,MAJLIS PELEPASAN KIT BANTUAN MAKANAN / Misi Bantuan Monsun Timur Laut 2026/2027
+7,2 Misi,00:06.40,00:08.00,DJI_20261203100201_0480_D.MP4,00:03.40,00:05.00,official car arrives,warm doc grade,cut,nat sound (-4 dB),,MAJLIS PELEPASAN KIT BANTUAN MAKANAN / Misi Bantuan Monsun Timur Laut 2026/2027
+8,2 Misi,00:08.00,00:09.60,DJI_20261203100201_0480_D.MP4,00:15.30,00:16.90,Pengerusi FAMA steps out,warm doc grade,cut,nat sound (-4 dB),,MAJLIS PELEPASAN KIT BANTUAN MAKANAN / Misi Bantuan Monsun Timur Laut 2026/2027
+9,2 Misi,00:09.60,00:12.00,DJI_20261203100233_0481_D.MP4,00:00.20,00:02.60,handshakes in front of the banner,warm doc grade,cut,nat sound (-2 dB),,Abang Ahmad Kerdee Abang Masagus — Pengerusi FAMA
+10,3 Persediaan,00:12.00,00:14.00,DJI_20261203101346_0487_D.MP4,00:00.40,00:02.40,walk into the kit-packing tent,warm doc grade,cut,nat sound (-4 dB),,Setiap persediaan membawa makna.
+11,3 Persediaan,00:14.00,00:16.00,DJI_20261203103705_0501_D.MP4,00:04.00,00:05.25,"stacks of kits, slow",slow-mo 62% (48p→30p); push 1.00→1.04; warm doc grade,cut,nat sound (-6 dB),,Setiap persediaan membawa makna.
+12,3 Persediaan,00:16.00,00:18.20,DJI_20261203101416_0488_D.MP4,00:08.60,00:10.80,inspection: hands checking kit contents,warm doc grade,cut,nat sound (-2 dB),,Setiap persediaan membawa makna.
+13,3 Persediaan,00:18.20,00:20.60,DJI_20261203101450_0489_D.MP4,00:38.00,00:40.40,Pengerusi picks a Kari Ayam pack,warm doc grade,cut,nat sound (-2 dB),,
+14,3 Persediaan,00:20.60,00:22.60,DJI_20261203100308_0482_D.MP4,01:00.50,01:02.50,cans and kicap shown under the canopy,warm doc grade,cut,nat sound (-4 dB),,
+15,3 Persediaan,00:22.60,00:26.00,DJI_20261203101450_0489_D.MP4,00:44.50,00:47.90,"holding the packs, smiling",warm doc grade,cut,nat sound (-2 dB),,
+16,4 Suara,00:26.00,00:29.60,DJI_20261203100929_0485_D.MP4,00:44.45,00:48.05,"SYNC: officer briefing, VIPs listening",warm doc grade,cut,DIALOG 0485 44.75-59.42,"Alhamdulillah, terima kasih kepada pihak NADMA, Datuk, / atas kepercayaan yang tinggi kepada FAMA untuk meneruskan,",
+17,4 Suara,00:29.60,00:32.00,DJI_20261203100806_0484_D.MP4,00:01.00,00:03.40,Pengerusi listening,push 1.00→1.05; warm doc grade,cut,DIALOG 0485 44.75-59.42,"atas kepercayaan yang tinggi kepada FAMA untuk meneruskan,",
+18,4 Suara,00:32.00,00:34.60,DJI_20261203101450_0489_D.MP4,00:50.50,00:53.10,Pengerusi with kit products,warm doc grade,cut,DIALOG 0485 44.75-59.42,"atas kepercayaan yang tinggi kepada FAMA untuk meneruskan, / bagi tahun yang ke-12,",
+19,4 Suara,00:34.60,00:37.00,DJI_20261203101346_0487_D.MP4,00:14.60,00:17.00,rows of open kits,warm doc grade,cut,DIALOG 0485 44.75-59.42,"bagi tahun yang ke-12, / untuk FAMA membekalkan dan mengedarkan kit makanan ini.",
+20,4 Suara,00:37.00,00:39.60,DJI_20261203100929_0485_D.MP4,00:55.45,00:58.05,SYNC: '...mengedarkan kit makanan ini',warm doc grade,cut,DIALOG 0485 44.75-59.42,untuk FAMA membekalkan dan mengedarkan kit makanan ini.,
+21,4 Suara,00:39.60,00:42.20,DJI_20261203101856_0491_D.MP4,00:02.00,00:04.60,"warehouse, packs stacked high",push 1.00→1.05; warm doc grade,cut,"DIALOG 0485 44.75-59.42, 0485 68.92-72.05","untuk FAMA membekalkan dan mengedarkan kit makanan ini. / …sebanyak 24,200 kit makanan.","24,200 / KIT MAKANAN"
+22,4 Suara,00:42.20,00:44.00,DJI_20261203103705_0501_D.MP4,00:12.00,00:13.12,"rows of kits (24,200)",slow-mo 62% (48p→30p); warm doc grade,cut,DIALOG 0485 68.92-72.05,"…sebanyak 24,200 kit makanan.","24,200 / KIT MAKANAN"
+23,5 Insan,00:44.00,00:46.00,DJI_20261203102740_0495_D.MP4,00:24.50,00:26.50,crew stacking kits inside container,warm doc grade,cut,DIALOG 0485 68.92-72.05; nat sound (+0 dB),"…sebanyak 24,200 kit makanan.","24,200 / KIT MAKANAN / Ramai tangan. Satu misi."
+24,5 Insan,00:46.00,00:47.50,DJI_20261203103209_0498_D.MP4,00:00.50,00:02.00,crew lifting carton panel,warm doc grade,cut,nat sound (+0 dB),,Ramai tangan. Satu misi.
+25,5 Insan,00:47.50,00:49.50,DJI_20261203102211_0492_D.MP4,00:14.50,00:16.50,Pengerusi hands-on: carrying a kit to the lorry,warm doc grade,cut,nat sound (-2 dB),,Ramai tangan. Satu misi.
+26,5 Insan,00:49.50,00:51.00,DJI_20261203103209_0498_D.MP4,00:24.00,00:25.50,"crewman on chair, stacking",warm doc grade,cut,nat sound (+0 dB),,
+27,5 Insan,00:51.00,00:52.50,DJI_20261203102854_0496_D.MP4,00:04.00,00:05.50,officers watching,warm doc grade,cut,nat sound (-4 dB),,
+28,5 Insan,00:52.50,00:54.50,DJI_20261203102211_0492_D.MP4,00:17.50,00:19.50,kits held up before the loaded lorry,warm doc grade,cut,nat sound (-2 dB),,
+29,5 Insan,00:54.50,00:56.00,DJI_20261203103209_0498_D.MP4,00:36.50,00:38.00,two crewmen bracing the cartons,warm doc grade,cut,nat sound (+0 dB),,
+30,5 Insan,00:56.00,00:58.00,DJI_20261203101135_0486_D.MP4,00:00.00,00:02.00,laughter during the briefing,warm doc grade,cut,nat sound (+0 dB),,
+31,6 Doa,00:58.00,01:00.00,DJI_20261203100308_0482_D.MP4,02:30.50,02:32.50,doa reader at the microphone,warm doc grade,cut,DIALOG 0483 30.30-36.05,Jadikanlah usaha ini sebagai amal kebajikan yang ikhlas,
+32,6 Doa,01:00.00,01:03.20,DJI_20261203100627_0483_D.MP4,00:04.50,00:07.70,"VIPs, hands raised in prayer",push 1.00→1.06; warm doc grade,cut,DIALOG 0483 30.30-36.05,Jadikanlah usaha ini sebagai amal kebajikan yang ikhlas / demi membantu mereka yang memerlukan.,
+33,6 Doa,01:03.20,01:06.20,DJI_20261203100627_0483_D.MP4,00:31.00,00:34.00,officers praying,push 1.04→1.00; warm doc grade,cut,"DIALOG 0483 30.30-36.05, 0483 37.65-44.75","demi membantu mereka yang memerlukan. / Lindungilah negara kami daripada segala musibah dan bencana,",Semoga dipermudahkan setiap perjalanan.
+34,6 Doa,01:06.20,01:09.00,DJI_20261203100627_0483_D.MP4,00:16.50,00:19.30,Pengerusi in prayer,push 1.00→1.05; warm doc grade,cut,DIALOG 0483 37.65-44.75,"Lindungilah negara kami daripada segala musibah dan bencana, / kurniakanlah keselamatan kepada seluruh rakyat.",Semoga dipermudahkan setiap perjalanan.
+35,6 Doa,01:09.00,01:12.00,DJI_20261203100627_0483_D.MP4,00:41.80,00:44.80,staff praying,warm doc grade,cut,DIALOG 0483 37.65-44.75,kurniakanlah keselamatan kepada seluruh rakyat.,Semoga dipermudahkan setiap perjalanan.
+36,7 Klimaks,01:12.00,01:13.80,DJI_20261203103209_0498_D.MP4,00:46.00,00:47.80,final cartons pushed into place,warm doc grade,cut,nat sound (+0 dB),,Bersedia menghulurkan bantuan.
+37,7 Klimaks,01:13.80,01:15.40,DJI_20261203103006_0497_D.MP4,00:09.50,00:11.10,climbing up to the container doors,warm doc grade,cut,nat sound (-2 dB),,Bersedia menghulurkan bantuan.
+38,7 Klimaks,01:15.40,01:17.60,DJI_20261203103006_0497_D.MP4,01:03.70,01:05.90,doors swung shut (sync clang),warm doc grade,cut,nat sound (+4 dB),,Bersedia menghulurkan bantuan.
+39,7 Klimaks,01:17.60,01:20.00,DJI_20261203103336_0499_D.MP4,00:16.30,00:18.70,container sealed – thumbs up,warm doc grade,cut,nat sound (+0 dB),,
+40,7 Klimaks,01:20.00,01:22.53,DJI_20261203103515_0500_D.MP4,00:15.55,00:18.08,SYNC: 'Bismillahirrahmanirrahim' – flags ready,warm doc grade,cut,DIALOG 0500 16.50-26.00,Bismillahirrahmanirrahim.,
+41,7 Klimaks,01:22.53,01:24.27,DJI_20261203102854_0496_D.MP4,00:13.30,00:15.03,officials look on,warm doc grade,cut,DIALOG 0500 16.50-26.00,Marilah kita bersama-sama membuat kiraan.,
+42,7 Klimaks,01:24.27,01:30.27,DJI_20261203103515_0500_D.MP4,00:19.85,00:25.85,"SYNC: countdown 3-2-1, flag-off, horn",push 1.00→1.12; warm doc grade,cut,DIALOG 0500 16.50-26.00,Marilah kita bersama-sama membuat kiraan. / Tiga… dua… satu!,
+43,7 Klimaks,01:30.27,01:32.67,DJI_20261203103515_0500_D.MP4,00:37.60,00:40.00,the convoy rolls out,warm doc grade,cut,"DIALOG 0500 16.50-26.00, 0500 26.00-28.60; nat sound (+2 dB)",Tiga… dua… satu!,
+44,8 Penutup,01:32.67,01:34.67,DJI_20261203103515_0500_D.MP4,00:56.80,00:58.80,Pengerusi waves the trucks off,warm doc grade,cut,DIALOG 0500 26.00-28.60; nat sound (+0 dB),,
+45,8 Penutup,01:34.67,01:37.07,DJI_20261203103515_0500_D.MP4,01:04.00,01:06.40,"FAMA lorry leaves, staff lined up",warm doc grade,cut,nat sound (+0 dB),,"Di sebalik sebuah kit, ada sebuah harapan."
+46,8 Penutup,01:37.07,01:42.67,DJI_20261203103705_0501_D.MP4,00:14.00,00:17.50,slow tracking along the kits – closing line,slow-mo 62% (48p→30p); push 1.00→1.06; warm doc grade,dip to black,nat sound (-8 dB),,"Di sebalik sebuah kit, ada sebuah harapan."

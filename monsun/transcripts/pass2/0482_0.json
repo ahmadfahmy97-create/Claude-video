@@ -1,0 +1,376 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.72,
+  "text": "Warahmatullahi wabarakatuh. Salam Malaysia Madani dan Salam Ika Selamu.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Warahmatullahi",
+    "s": 0.0,
+    "e": 0.84,
+    "p": 0.8
+   },
+   {
+    "w": " wabarakatuh.",
+    "s": 0.84,
+    "e": 1.82,
+    "p": 0.91
+   },
+   {
+    "w": " Salam",
+    "s": 1.92,
+    "e": 2.6,
+    "p": 0.96
+   },
+   {
+    "w": " Malaysia",
+    "s": 2.6,
+    "e": 2.92,
+    "p": 0.17
+   },
+   {
+    "w": " Madani",
+    "s": 2.92,
+    "e": 3.4,
+    "p": 0.83
+   },
+   {
+    "w": " dan",
+    "s": 3.4,
+    "e": 3.98,
+    "p": 0.75
+   },
+   {
+    "w": " Salam",
+    "s": 3.98,
+    "e": 4.58,
+    "p": 0.72
+   },
+   {
+    "w": " Ika",
+    "s": 4.58,
+    "e": 5.14,
+    "p": 0.16
+   },
+   {
+    "w": " Selamu.",
+    "s": 5.14,
+    "e": 5.72,
+    "p": 0.66
+   }
+  ]
+ },
+ {
+  "start": 6.94,
+  "end": 10.3,
+  "text": "Alhamdulillahirrahmanirrahmanirrahim. Wassalamualaikum warahmatullahi wabarakatuh.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahmanirrahim.",
+    "s": 6.94,
+    "e": 8.1,
+    "p": 0.85
+   },
+   {
+    "w": " Wassalamualaikum",
+    "s": 8.56,
+    "e": 9.72,
+    "p": 0.87
+   },
+   {
+    "w": " warahmatullahi",
+    "s": 9.72,
+    "e": 10.1,
+    "p": 0.94
+   },
+   {
+    "w": " wabarakatuh.",
+    "s": 10.1,
+    "e": 10.3,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "start": 10.3,
+  "end": 12.64,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 10.3,
+    "e": 12.64,
+    "p": 0.71
+   }
+  ]
+ },
+ {
+  "start": 12.82,
+  "end": 14.22,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 12.82,
+    "e": 14.22,
+    "p": 0.9
+   }
+  ]
+ },
+ {
+  "start": 16.88,
+  "end": 18.28,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 16.88,
+    "e": 18.28,
+    "p": 0.97
+   }
+  ]
+ },
+ {
+  "start": 18.68,
+  "end": 19.96,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 18.68,
+    "e": 19.96,
+    "p": 0.97
+   }
+  ]
+ },
+ {
+  "start": 20.26,
+  "end": 20.3,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 20.26,
+    "e": 20.96,
+    "p": 0.97
+   }
+  ]
+ },
+ {
+  "start": 23.2,
+  "end": 24.6,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 23.2,
+    "e": 24.6,
+    "p": 0.98
+   }
+  ]
+ },
+ {
+  "start": 25.54,
+  "end": 26.94,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 25.54,
+    "e": 26.94,
+    "p": 0.98
+   }
+  ]
+ },
+ {
+  "start": 28.32,
+  "end": 29.72,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 28.32,
+    "e": 29.72,
+    "p": 0.98
+   }
+  ]
+ },
+ {
+  "start": 29.72,
+  "end": 30.1,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 29.72,
+    "e": 30.1,
+    "p": 0.97
+   }
+  ]
+ },
+ {
+  "start": 30.1,
+  "end": 30.3,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 30.1,
+    "e": 30.8,
+    "p": 0.99
+   }
+  ]
+ },
+ {
+  "start": 34.5,
+  "end": 35.9,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 34.5,
+    "e": 35.9,
+    "p": 0.99
+   }
+  ]
+ },
+ {
+  "start": 37.44,
+  "end": 38.84,
+  "text": "Alhamdulillahirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahim.",
+    "s": 37.44,
+    "e": 38.84,
+    "p": 0.85
+   }
+  ]
+ },
+ {
+  "start": 38.84,
+  "end": 39.6,
+  "text": "Alhamdulillahirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahim.",
+    "s": 38.84,
+    "e": 39.6,
+    "p": 0.85
+   }
+  ]
+ },
+ {
+  "start": 39.86,
+  "end": 40.28,
+  "text": "Alhamdulillahirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahim.",
+    "s": 39.86,
+    "e": 40.28,
+    "p": 0.87
+   }
+  ]
+ },
+ {
+  "start": 40.28,
+  "end": 41.72,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 40.28,
+    "e": 41.72,
+    "p": 0.66
+   }
+  ]
+ },
+ {
+  "start": 43.06,
+  "end": 44.46,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 43.06,
+    "e": 44.46,
+    "p": 0.88
+   }
+  ]
+ },
+ {
+  "start": 46.14,
+  "end": 46.28,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 46.14,
+    "e": 46.84,
+    "p": 0.92
+   }
+  ]
+ },
+ {
+  "start": 47.84,
+  "end": 48.28,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 47.84,
+    "e": 48.54,
+    "p": 0.95
+   }
+  ]
+ },
+ {
+  "start": 49.24,
+  "end": 50.5,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 49.24,
+    "e": 50.5,
+    "p": 0.98
+   }
+  ]
+ },
+ {
+  "start": 50.58,
+  "end": 51.98,
+  "text": "Alhamdulillahirrahmanirrahim.",
+  "nsp": 0.0,
+  "words": [
+   {
+    "w": " Alhamdulillahirrahmanirrahim.",
+    "s": 50.58,
+    "e": 51.98,
+    "p": 0.98
+   }
+  ]
+ }
+]

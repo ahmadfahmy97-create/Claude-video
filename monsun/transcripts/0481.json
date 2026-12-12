@@ -1,0 +1,246 @@
+{
+ "clip": "0481",
+ "duration": 25.8133125,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 18.24,
+   "text": "Ok, awak nak bawa UPM. Eh, mana kita? Ke sini dulu, ok. Salimat. Wah, ni nanti gini lah. Selangor. Eh, oh ni, ni barang kan. Ingat mangsa tadi.",
+   "words": [
+    {
+     "w": " Ok,",
+     "s": 0.0,
+     "e": 0.06,
+     "p": 0.026
+    },
+    {
+     "w": " awak",
+     "s": 1.03,
+     "e": 2.11,
+     "p": 0.062
+    },
+    {
+     "w": " nak",
+     "s": 2.11,
+     "e": 2.21,
+     "p": 0.429
+    },
+    {
+     "w": " bawa",
+     "s": 2.21,
+     "e": 2.43,
+     "p": 0.928
+    },
+    {
+     "w": " UPM.",
+     "s": 2.43,
+     "e": 2.95,
+     "p": 0.713
+    },
+    {
+     "w": " Eh,",
+     "s": 3.82,
+     "e": 4.3,
+     "p": 0.152
+    },
+    {
+     "w": " mana",
+     "s": 4.9,
+     "e": 5.14,
+     "p": 0.882
+    },
+    {
+     "w": " kita?",
+     "s": 5.14,
+     "e": 5.3,
+     "p": 0.913
+    },
+    {
+     "w": " Ke",
+     "s": 5.64,
+     "e": 6.12,
+     "p": 0.319
+    },
+    {
+     "w": " sini",
+     "s": 6.12,
+     "e": 6.28,
+     "p": 0.995
+    },
+    {
+     "w": " dulu,",
+     "s": 6.28,
+     "e": 6.4,
+     "p": 0.446
+    },
+    {
+     "w": " ok.",
+     "s": 6.58,
+     "e": 6.7,
+     "p": 0.816
+    },
+    {
+     "w": " Salimat.",
+     "s": 10.94,
+     "e": 11.42,
+     "p": 0.721
+    },
+    {
+     "w": " Wah,",
+     "s": 13.12,
+     "e": 13.28,
+     "p": 0.72
+    },
+    {
+     "w": " ni",
+     "s": 13.54,
+     "e": 13.56,
+     "p": 0.841
+    },
+    {
+     "w": " nanti",
+     "s": 13.56,
+     "e": 13.8,
+     "p": 0.551
+    },
+    {
+     "w": " gini",
+     "s": 13.8,
+     "e": 14.08,
+     "p": 0.763
+    },
+    {
+     "w": " lah.",
+     "s": 14.08,
+     "e": 14.28,
+     "p": 0.638
+    },
+    {
+     "w": " Selangor.",
+     "s": 14.8,
+     "e": 15.28,
+     "p": 0.87
+    },
+    {
+     "w": " Eh,",
+     "s": 15.44,
+     "e": 15.52,
+     "p": 0.81
+    },
+    {
+     "w": " oh",
+     "s": 15.94,
+     "e": 16.08,
+     "p": 0.946
+    },
+    {
+     "w": " ni,",
+     "s": 16.08,
+     "e": 16.3,
+     "p": 0.882
+    },
+    {
+     "w": " ni",
+     "s": 16.36,
+     "e": 16.5,
+     "p": 0.858
+    },
+    {
+     "w": " barang",
+     "s": 16.5,
+     "e": 16.9,
+     "p": 0.989
+    },
+    {
+     "w": " kan.",
+     "s": 16.9,
+     "e": 17.08,
+     "p": 0.995
+    },
+    {
+     "w": " Ingat",
+     "s": 17.38,
+     "e": 17.66,
+     "p": 0.959
+    },
+    {
+     "w": " mangsa",
+     "s": 17.66,
+     "e": 18.08,
+     "p": 0.944
+    },
+    {
+     "w": " tadi.",
+     "s": 18.08,
+     "e": 18.24,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 20.44,
+   "end": 21.84,
+   "text": "Bismillahirrahmanirrahim",
+   "words": [
+    {
+     "w": " Bismillahirrahmanirrahim",
+     "s": 20.44,
+     "e": 21.84,
+     "p": 0.877
+    }
+   ]
+  },
+  {
+   "start": 21.84,
+   "end": 22.54,
+   "text": "Bismillahirrahmanirrahim",
+   "words": [
+    {
+     "w": " Bismillahirrahmanirrahim",
+     "s": 21.84,
+     "e": 22.54,
+     "p": 0.953
+    }
+   ]
+  },
+  {
+   "start": 22.92,
+   "end": 23.14,
+   "text": "Bismillahirrahmanirrahim",
+   "words": [
+    {
+     "w": " Bismillahirrahmanirrahim",
+     "s": 22.92,
+     "e": 23.14,
+     "p": 0.995
+    }
+   ]
+  },
+  {
+   "start": 23.14,
+   "end": 24.58,
+   "text": "Bismillahirrahmanirrahim",
+   "words": [
+    {
+     "w": " Bismillahirrahmanirrahim",
+     "s": 23.14,
+     "e": 24.58,
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 24.58,
+   "end": 25.72,
+   "text": "Bismillahirrahmanirrahim",
+   "words": [
+    {
+     "w": " Bismillahirrahmanirrahim",
+     "s": 24.58,
+     "e": 25.72,
+     "p": 0.993
+    }
+   ]
+  }
+ ]
+}

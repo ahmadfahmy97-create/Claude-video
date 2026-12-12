@@ -31,3 +31,9 @@ Raw footage (`/home/user/raw/*.MP4`) and `public/footage/` are not committed (to
 ## Assets
 - SFX & music: Mixkit (free licence, commercial use, no attribution required).
 - Fonts: Montserrat, Anton (SIL Open Font Licence), bundled in `public/fonts`.
+
+---
+
+## FAMA · Monsun Timur Laut 2026/2027 — "Di Sebalik Sebuah Kit, Ada Sebuah Harapan." (`monsun/`)
+
+A separate 9:16 documentary highlight video (106.7 s, 1080×1920) built with an ffmpeg/Python pipeline rather than Remotion. Everything is documented in **[`monsun/DELIVERABLES.md`](monsun/DELIVERABLES.md)**: the analysis of all 22 clips, transcripts, storyboard, EDL, top 10 moments, subtitles, hooks, captions, thumbnail and rebuild steps. The edit decisions are in `monsun/scripts/edl.py`. The rendered MP4s are not committed because of their size.
