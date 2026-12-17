@@ -1,0 +1,53 @@
+section,record_in,record_out,file,source_in,source_out,gain_db,text
+hook,00:00:00.150,00:00:02.870,DJI_20261217092749_0532_D.MP4,00:05:39.140,00:05:41.860,-9.8,Kita nampak ada sesuatu di dalam hidungnya...
+hook,00:00:03.050,00:00:04.310,DJI_20261217092749_0532_D.MP4,00:05:43.980,00:05:45.240,-12.0,Kita berani tak tegur?
+hook,00:00:04.410,00:00:05.470,DJI_20261217092749_0532_D.MP4,00:05:45.640,00:05:46.700,-4.2,Berani kerana benar.
+realtalk,00:00:16.283,00:00:19.643,DJI_20261217092749_0532_D.MP4,00:02:39.200,00:02:42.560,-10.9,Integriti bukan sekadar bercakap tentang rasuah
+realtalk,00:00:19.643,00:00:23.063,DJI_20261217092749_0532_D.MP4,00:02:42.560,00:02:45.980,-5.9,dan rasuah itu bukan hak milik SPRM saja yang mengawalnya.
+realtalk,00:00:23.183,00:00:25.583,DJI_20261217092749_0532_D.MP4,00:02:46.860,00:02:49.260,-8.2,Rasuah dan integriti adalah tugas kita semua.
+realtalk,00:00:25.933,00:00:31.333,DJI_20261217092749_0532_D.MP4,00:04:20.860,00:04:26.260,-5.2,"Semalam pun ada satu surat, 40 minit nak perbetulkan surat tu..."
+realtalk,00:00:31.453,00:00:32.813,DJI_20261217092749_0532_D.MP4,00:04:33.540,00:04:34.900,-1.1,Saya tidak akan sign.
+realtalk,00:00:32.963,00:00:34.843,DJI_20261217092749_0532_D.MP4,00:04:35.440,00:04:37.320,-0.4,Itu sebab background lawyer lah.
+realtalk,00:00:35.143,00:00:38.023,DJI_20261217092749_0532_D.MP4,00:05:15.260,00:05:18.140,-0.2,Saya tidak mahu lagi copy-paste punya tandatangan.
+realtalk,00:00:38.023,00:00:39.243,DJI_20261217092749_0532_D.MP4,00:05:18.140,00:05:19.360,-3.6,"It's no, it's big no."
+human,00:00:39.683,00:00:42.223,DJI_20261217092749_0532_D.MP4,00:02:16.660,00:02:19.200,3.1,Alhamdulillah. Berikan tepukan kepada SPRM.
+human,00:00:42.223,00:00:43.683,DJI_20261217092749_0532_D.MP4,00:02:19.200,00:02:20.660,0.0,(tepukan sebenar hadirin)
+human,00:00:47.083,00:00:48.533,DJI_20261217091545_0525_D.MP4,00:00:03.300,00:00:04.750,5.3,"1, 2, 3!"
+human,00:00:50.983,00:00:52.103,DJI_20261217094748_0537_D.MP4,00:00:19.500,00:00:20.620,-2.3,Dua-dua kidal.
+epic,00:00:53.750,00:00:57.700,DJI_20261217094413_0536_D.MP4,00:00:00.000,00:00:03.950,-10.7,"Dengan suci hati, sesungguhnya berikrar..."
+epic,00:00:58.150,00:01:00.400,DJI_20261217094413_0536_D.MP4,00:00:37.450,00:00:39.700,-12.0,Saya akan membenci
+epic,00:01:00.500,00:01:03.000,DJI_20261217094413_0536_D.MP4,00:00:41.400,00:00:43.900,-12.0,dan menolak perlakuan rasuah
+epic,00:01:03.100,00:01:05.350,DJI_20261217094413_0536_D.MP4,00:00:45.750,00:00:48.000,-12.0,dan salah guna kuasa.
+message,00:01:12.667,00:01:20.127,DJI_20261217092749_0532_D.MP4,00:03:24.060,00:03:31.520,-8.9,"Bagi saya, ukuran sebenar integriti adalah apabila seorang itu mempunyai peluang untuk melakukan kesalahan."
+message,00:01:20.427,00:01:25.227,DJI_20261217092749_0532_D.MP4,00:03:42.900,00:03:47.700,-1.6,Tapi tetap memilih untuk melakukan perkara betul. Itu integriti.
+message,00:01:25.477,00:01:29.877,DJI_20261217092749_0532_D.MP4,00:03:47.700,00:03:52.100,-8.5,Peluang ada di depan kita. Kiri atau kanan adalah pilihan kita.
+message,00:01:30.227,00:01:34.487,DJI_20261217092749_0532_D.MP4,00:12:02.140,00:12:06.400,-10.2,"Jadikan integriti sebagai identiti, amanah sebagai budaya."
+ending,00:01:35.083,00:01:44.163,DJI_20261217092749_0532_D.MP4,00:11:28.140,00:11:37.220,-10.9,"Integriti bukan tentang siapa yang sedang melihat kita, tetapi tentang siapa diri kita apabila tiada siapa yang melihat."
+nat,00:00:05.833,00:00:07.110,DJI_20261217092355_0528_D.MP4,00:00:00.400,00:00:01.677,-20.0,(bunyi suasana)
+nat,00:00:07.110,00:00:08.387,DJI_20261217091545_0525_D.MP4,00:00:00.600,00:00:01.877,-20.0,(bunyi suasana)
+nat,00:00:08.387,00:00:09.664,DJI_20261217091545_0525_D.MP4,00:00:36.200,00:00:37.477,-20.0,(bunyi suasana)
+nat,00:00:43.733,00:00:45.033,DJI_20261217095427_0547_D.MP4,00:00:02.200,00:00:03.500,-12.0,(bunyi suasana)
+nat,00:00:45.033,00:00:45.633,DJI_20261217095427_0547_D.MP4,00:00:08.200,00:00:08.800,-12.0,(bunyi suasana)
+music,00:00:00.000,,mixkit-739.mp3,00:00:08.640,,,muzik (ducked)
+music,00:00:05.833,,mixkit-739.mp3,00:00:20.772,,,muzik (ducked)
+music,00:00:53.400,,mixkit-739.mp3,00:01:12.210,,,muzik (ducked)
+music,00:01:12.367,,mixkit-739.mp3,00:00:59.720,,,muzik (ducked)
+music,00:01:34.733,,mixkit-739.mp3,00:01:32.620,,,muzik (ducked)
+sfx,00:00:00.000,,impact_big.mp3,,,-5.2,sound effect
+sfx,00:00:03.050,,pop_hard.mp3,,,-12.0,sound effect
+sfx,00:00:05.483,,whoosh_cine.mp3,,,-9.1,sound effect
+sfx,00:00:05.833,,impact_logo.mp3,,,-6.9,sound effect
+sfx,00:00:10.941,,whoosh_air.mp3,,,-14.9,sound effect
+sfx,00:00:15.666,,swoosh_accent.mp3,,,-12.0,sound effect
+sfx,00:00:26.933,,pop_long.mp3,,,-14.0,sound effect
+sfx,00:00:31.553,,click_select.mp3,,,-12.0,sound effect
+sfx,00:00:38.573,,impact_whoosh.mp3,,,-10.5,sound effect
+sfx,00:00:42.223,,applause_small.mp3,,,-13.2,sound effect
+sfx,00:00:48.483,,shutter.mp3,,,-5.2,sound effect
+sfx,00:00:52.203,,pop_bubble.mp3,,,-12.0,sound effect
+sfx,00:00:54.250,,riser.mp3,,,-9.9,sound effect
+sfx,00:00:58.150,,impact_big.mp3,,,-6.0,sound effect
+sfx,00:01:05.500,,whoosh_fast.mp3,,,-10.5,sound effect
+sfx,00:01:09.850,,whoosh_air.mp3,,,-14.0,sound effect
+sfx,00:01:23.727,,impact_logo.mp3,,,-14.9,sound effect
+sfx,00:01:44.513,,impact_logo.mp3,,,-8.0,sound effect

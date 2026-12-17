@@ -1,0 +1,1970 @@
+{
+ "fps": 30,
+ "durationInFrames": 3293,
+ "beat": 0.6385,
+ "sections": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "end": 5.833333333333333,
+   "duck": 0.1,
+   "open": 0.22
+  },
+  {
+   "id": "vibe",
+   "start": 5.833333333333333,
+   "end": 16.033333333333335,
+   "duck": 0.5,
+   "open": 0.5
+  },
+  {
+   "id": "realtalk",
+   "start": 16.033333333333335,
+   "end": 39.53333333333333,
+   "duck": 0.075,
+   "open": 0.2
+  },
+  {
+   "id": "human",
+   "start": 39.53333333333333,
+   "end": 53.4,
+   "duck": 0.12,
+   "open": 0.42
+  },
+  {
+   "id": "epic",
+   "start": 53.4,
+   "end": 72.36666666666666,
+   "duck": 0.26,
+   "open": 0.55
+  },
+  {
+   "id": "message",
+   "start": 72.36666666666666,
+   "end": 94.73333333333333,
+   "duck": 0.06,
+   "open": 0.16
+  },
+  {
+   "id": "ending",
+   "start": 94.73333333333333,
+   "end": 109.76666666666667,
+   "duck": 0.16,
+   "open": 0.6
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.33,
+   "words": [
+    {
+     "text": "Kita",
+     "hi": false,
+     "s": 0.19,
+     "e": 0.71
+    },
+    {
+     "text": "nampak",
+     "hi": false,
+     "s": 0.71,
+     "e": 1.23
+    },
+    {
+     "text": "ada",
+     "hi": false,
+     "s": 1.23,
+     "e": 1.37
+    }
+   ],
+   "sec": "hook",
+   "pid": 0,
+   "y": 1400
+  },
+  {
+   "start": 1.33,
+   "end": 2.29,
+   "words": [
+    {
+     "text": "sesuatu",
+     "hi": false,
+     "s": 1.37,
+     "e": 1.79
+    },
+    {
+     "text": "di",
+     "hi": false,
+     "s": 1.79,
+     "e": 2.03
+    },
+    {
+     "text": "dalam",
+     "hi": false,
+     "s": 2.03,
+     "e": 2.33
+    }
+   ],
+   "sec": "hook",
+   "pid": 0,
+   "y": 1400
+  },
+  {
+   "start": 2.29,
+   "end": 3.12,
+   "words": [
+    {
+     "text": "hidungnya...",
+     "hi": true,
+     "s": 2.33,
+     "e": 2.81
+    }
+   ],
+   "sec": "hook",
+   "pid": 0,
+   "y": 1400
+  },
+  {
+   "start": 3.03,
+   "end": 3.97,
+   "words": [
+    {
+     "text": "Kita",
+     "hi": false,
+     "s": 3.07,
+     "e": 3.57
+    },
+    {
+     "text": "berani",
+     "hi": true,
+     "s": 3.57,
+     "e": 3.89
+    },
+    {
+     "text": "tak",
+     "hi": false,
+     "s": 3.89,
+     "e": 4.01
+    }
+   ],
+   "sec": "hook",
+   "pid": 1,
+   "y": 940
+  },
+  {
+   "start": 3.97,
+   "end": 4.56,
+   "words": [
+    {
+     "text": "tegur?",
+     "hi": true,
+     "s": 4.01,
+     "e": 4.27
+    }
+   ],
+   "sec": "hook",
+   "pid": 1,
+   "y": 940
+  },
+  {
+   "start": 4.41,
+   "end": 5.72,
+   "words": [
+    {
+     "text": "Berani",
+     "hi": true,
+     "s": 4.45,
+     "e": 4.97
+    },
+    {
+     "text": "kerana",
+     "hi": false,
+     "s": 4.971,
+     "e": 5.05
+    },
+    {
+     "text": "benar.",
+     "hi": true,
+     "s": 5.13,
+     "e": 5.41
+    }
+   ],
+   "sec": "hook",
+   "pid": 2,
+   "y": 1290
+  },
+  {
+   "start": 16.323,
+   "end": 17.783,
+   "words": [
+    {
+     "text": "Integriti",
+     "hi": true,
+     "s": 16.363,
+     "e": 16.883
+    },
+    {
+     "text": "bukan",
+     "hi": false,
+     "s": 16.883,
+     "e": 17.023
+    },
+    {
+     "text": "sekadar",
+     "hi": false,
+     "s": 17.023,
+     "e": 17.823
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 3,
+   "y": 1290
+  },
+  {
+   "start": 17.783,
+   "end": 19.893,
+   "words": [
+    {
+     "text": "bercakap",
+     "hi": false,
+     "s": 17.823,
+     "e": 18.783
+    },
+    {
+     "text": "tentang",
+     "hi": false,
+     "s": 18.783,
+     "e": 18.923
+    },
+    {
+     "text": "rasuah",
+     "hi": true,
+     "s": 18.923,
+     "e": 19.583
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 3,
+   "y": 1290
+  },
+  {
+   "start": 19.603,
+   "end": 20.343,
+   "words": [
+    {
+     "text": "dan",
+     "hi": false,
+     "s": 19.643,
+     "e": 19.763
+    },
+    {
+     "text": "rasuah",
+     "hi": false,
+     "s": 19.763,
+     "e": 20.223
+    },
+    {
+     "text": "itu",
+     "hi": false,
+     "s": 20.223,
+     "e": 20.383
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 4,
+   "y": 1290
+  },
+  {
+   "start": 20.343,
+   "end": 21.423,
+   "words": [
+    {
+     "text": "bukan",
+     "hi": false,
+     "s": 20.383,
+     "e": 20.643
+    },
+    {
+     "text": "hak",
+     "hi": false,
+     "s": 20.643,
+     "e": 21.103
+    },
+    {
+     "text": "milik",
+     "hi": false,
+     "s": 21.103,
+     "e": 21.463
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 4,
+   "y": 1290
+  },
+  {
+   "start": 21.423,
+   "end": 22.563,
+   "words": [
+    {
+     "text": "SPRM",
+     "hi": true,
+     "s": 21.463,
+     "e": 22.083
+    },
+    {
+     "text": "saja",
+     "hi": false,
+     "s": 22.083,
+     "e": 22.343
+    },
+    {
+     "text": "yang",
+     "hi": false,
+     "s": 22.343,
+     "e": 22.603
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 4,
+   "y": 1290
+  },
+  {
+   "start": 22.563,
+   "end": 23.313,
+   "words": [
+    {
+     "text": "mengawalnya.",
+     "hi": false,
+     "s": 22.603,
+     "e": 23.003
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 4,
+   "y": 1290
+  },
+  {
+   "start": 23.203,
+   "end": 24.363,
+   "words": [
+    {
+     "text": "Rasuah",
+     "hi": false,
+     "s": 23.243,
+     "e": 23.763
+    },
+    {
+     "text": "dan",
+     "hi": false,
+     "s": 23.763,
+     "e": 23.843
+    },
+    {
+     "text": "integriti",
+     "hi": false,
+     "s": 23.843,
+     "e": 24.403
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 5,
+   "y": 1290
+  },
+  {
+   "start": 24.363,
+   "end": 25.183,
+   "words": [
+    {
+     "text": "adalah",
+     "hi": false,
+     "s": 24.403,
+     "e": 24.643
+    },
+    {
+     "text": "tugas",
+     "hi": true,
+     "s": 24.643,
+     "e": 25.143
+    },
+    {
+     "text": "kita",
+     "hi": true,
+     "s": 25.143,
+     "e": 25.223
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 5,
+   "y": 1290
+  },
+  {
+   "start": 25.183,
+   "end": 25.833,
+   "words": [
+    {
+     "text": "semua.",
+     "hi": true,
+     "s": 25.223,
+     "e": 25.523
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 5,
+   "y": 1290
+  },
+  {
+   "start": 25.933,
+   "end": 27.773,
+   "words": [
+    {
+     "text": "Semalam",
+     "hi": false,
+     "s": 25.973,
+     "e": 27.553
+    },
+    {
+     "text": "pun",
+     "hi": false,
+     "s": 27.553,
+     "e": 27.713
+    },
+    {
+     "text": "ada",
+     "hi": false,
+     "s": 27.713,
+     "e": 27.813
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 6,
+   "y": 1180
+  },
+  {
+   "start": 27.773,
+   "end": 28.353,
+   "words": [
+    {
+     "text": "satu",
+     "hi": false,
+     "s": 27.813,
+     "e": 27.993
+    },
+    {
+     "text": "surat,",
+     "hi": false,
+     "s": 27.993,
+     "e": 28.373
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 6,
+   "y": 1180
+  },
+  {
+   "start": 28.353,
+   "end": 30.393,
+   "words": [
+    {
+     "text": "40",
+     "hi": true,
+     "s": 28.393,
+     "e": 29.733
+    },
+    {
+     "text": "minit",
+     "hi": true,
+     "s": 29.733,
+     "e": 30.313
+    },
+    {
+     "text": "nak",
+     "hi": false,
+     "s": 30.313,
+     "e": 30.433
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 6,
+   "y": 1180
+  },
+  {
+   "start": 30.393,
+   "end": 31.153,
+   "words": [
+    {
+     "text": "perbetulkan",
+     "hi": false,
+     "s": 30.433,
+     "e": 30.913
+    },
+    {
+     "text": "surat",
+     "hi": false,
+     "s": 30.913,
+     "e": 31.193
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 6,
+   "y": 1180
+  },
+  {
+   "start": 31.153,
+   "end": 31.583,
+   "words": [
+    {
+     "text": "tu...",
+     "hi": false,
+     "s": 31.193,
+     "e": 31.293
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 6,
+   "y": 1180
+  },
+  {
+   "start": 31.453,
+   "end": 32.453,
+   "words": [
+    {
+     "text": "Saya",
+     "hi": false,
+     "s": 31.493,
+     "e": 32.053
+    },
+    {
+     "text": "tidak",
+     "hi": true,
+     "s": 32.053,
+     "e": 32.333
+    },
+    {
+     "text": "akan",
+     "hi": true,
+     "s": 32.333,
+     "e": 32.493
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 7,
+   "y": 1290
+  },
+  {
+   "start": 32.453,
+   "end": 33.063,
+   "words": [
+    {
+     "text": "sign.",
+     "hi": true,
+     "s": 32.493,
+     "e": 32.753
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 7,
+   "y": 1290
+  },
+  {
+   "start": 32.963,
+   "end": 34.223,
+   "words": [
+    {
+     "text": "Itu",
+     "hi": false,
+     "s": 33.003,
+     "e": 33.523
+    },
+    {
+     "text": "sebab",
+     "hi": false,
+     "s": 33.523,
+     "e": 34.003
+    },
+    {
+     "text": "background",
+     "hi": false,
+     "s": 34.003,
+     "e": 34.263
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 8,
+   "y": 1290
+  },
+  {
+   "start": 34.223,
+   "end": 35.093,
+   "words": [
+    {
+     "text": "lawyer",
+     "hi": true,
+     "s": 34.263,
+     "e": 34.563
+    },
+    {
+     "text": "lah.",
+     "hi": false,
+     "s": 34.563,
+     "e": 34.783
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 8,
+   "y": 1290
+  },
+  {
+   "start": 35.143,
+   "end": 36.083,
+   "words": [
+    {
+     "text": "Saya",
+     "hi": false,
+     "s": 35.183,
+     "e": 35.443
+    },
+    {
+     "text": "tidak",
+     "hi": false,
+     "s": 35.443,
+     "e": 35.703
+    },
+    {
+     "text": "mahu",
+     "hi": false,
+     "s": 35.703,
+     "e": 36.123
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 9,
+   "y": 1290
+  },
+  {
+   "start": 36.083,
+   "end": 37.403,
+   "words": [
+    {
+     "text": "lagi",
+     "hi": false,
+     "s": 36.123,
+     "e": 36.343
+    },
+    {
+     "text": "copy-paste",
+     "hi": true,
+     "s": 36.344,
+     "e": 36.763
+    },
+    {
+     "text": "punya",
+     "hi": false,
+     "s": 37.183,
+     "e": 37.443
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 9,
+   "y": 1290
+  },
+  {
+   "start": 37.403,
+   "end": 38.273,
+   "words": [
+    {
+     "text": "tandatangan.",
+     "hi": false,
+     "s": 37.443,
+     "e": 37.983
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 9,
+   "y": 1290
+  },
+  {
+   "start": 38.023,
+   "end": 38.463,
+   "words": [
+    {
+     "text": "It's",
+     "hi": false,
+     "s": 38.063,
+     "e": 38.243
+    },
+    {
+     "text": "no,",
+     "hi": false,
+     "s": 38.243,
+     "e": 38.363
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 10,
+   "y": 1290
+  },
+  {
+   "start": 38.463,
+   "end": 39.493,
+   "words": [
+    {
+     "text": "it's",
+     "hi": false,
+     "s": 38.503,
+     "e": 38.743
+    },
+    {
+     "text": "big",
+     "hi": true,
+     "s": 38.743,
+     "e": 38.963
+    },
+    {
+     "text": "no.",
+     "hi": true,
+     "s": 38.963,
+     "e": 39.163
+    }
+   ],
+   "sec": "realtalk",
+   "pid": 10,
+   "y": 1290
+  },
+  {
+   "start": 39.703,
+   "end": 40.263,
+   "words": [
+    {
+     "text": "Alhamdulillah.",
+     "hi": false,
+     "s": 39.743,
+     "e": 40.303
+    }
+   ],
+   "sec": "human",
+   "pid": 11,
+   "y": 1290
+  },
+  {
+   "start": 40.263,
+   "end": 41.463,
+   "words": [
+    {
+     "text": "Berikan",
+     "hi": false,
+     "s": 40.303,
+     "e": 40.763
+    },
+    {
+     "text": "tepukan",
+     "hi": true,
+     "s": 40.763,
+     "e": 41.183
+    },
+    {
+     "text": "kepada",
+     "hi": false,
+     "s": 41.183,
+     "e": 41.503
+    }
+   ],
+   "sec": "human",
+   "pid": 11,
+   "y": 1290
+  },
+  {
+   "start": 41.463,
+   "end": 42.473,
+   "words": [
+    {
+     "text": "SPRM.",
+     "hi": true,
+     "s": 41.503,
+     "e": 42.203
+    }
+   ],
+   "sec": "human",
+   "pid": 11,
+   "y": 1290
+  },
+  {
+   "start": 47.043,
+   "end": 47.527,
+   "words": [
+    {
+     "text": "1,",
+     "hi": false,
+     "s": 47.083,
+     "e": 47.567
+    }
+   ],
+   "sec": "human",
+   "pid": 13,
+   "y": 940
+  },
+  {
+   "start": 47.527,
+   "end": 48.01,
+   "words": [
+    {
+     "text": "2,",
+     "hi": false,
+     "s": 47.567,
+     "e": 48.05
+    }
+   ],
+   "sec": "human",
+   "pid": 13,
+   "y": 940
+  },
+  {
+   "start": 48.01,
+   "end": 48.783,
+   "words": [
+    {
+     "text": "3!",
+     "hi": true,
+     "s": 48.05,
+     "e": 48.533
+    }
+   ],
+   "sec": "human",
+   "pid": 13,
+   "y": 940
+  },
+  {
+   "start": 50.943,
+   "end": 52.353,
+   "words": [
+    {
+     "text": "Dua-dua",
+     "hi": false,
+     "s": 50.983,
+     "e": 51.543
+    },
+    {
+     "text": "kidal.",
+     "hi": true,
+     "s": 51.543,
+     "e": 52.103
+    }
+   ],
+   "sec": "human",
+   "pid": 14,
+   "y": 1400
+  },
+  {
+   "start": 53.71,
+   "end": 56.17,
+   "words": [
+    {
+     "text": "Dengan",
+     "hi": false,
+     "s": 53.75,
+     "e": 55.19
+    },
+    {
+     "text": "suci",
+     "hi": false,
+     "s": 55.19,
+     "e": 55.73
+    },
+    {
+     "text": "hati,",
+     "hi": false,
+     "s": 55.73,
+     "e": 56.21
+    }
+   ],
+   "sec": "epic",
+   "pid": 15,
+   "y": 1290
+  },
+  {
+   "start": 56.17,
+   "end": 57.95,
+   "words": [
+    {
+     "text": "sesungguhnya",
+     "hi": false,
+     "s": 56.21,
+     "e": 57.05
+    },
+    {
+     "text": "berikrar...",
+     "hi": true,
+     "s": 57.05,
+     "e": 57.67
+    }
+   ],
+   "sec": "epic",
+   "pid": 15,
+   "y": 1290
+  },
+  {
+   "start": 58.13,
+   "end": 60.65,
+   "words": [
+    {
+     "text": "Saya",
+     "hi": false,
+     "s": 58.17,
+     "e": 58.8
+    },
+    {
+     "text": "akan",
+     "hi": false,
+     "s": 58.8,
+     "e": 59.26
+    },
+    {
+     "text": "membenci",
+     "hi": true,
+     "s": 59.26,
+     "e": 60.38
+    }
+   ],
+   "sec": "epic",
+   "pid": 16,
+   "y": 1290
+  },
+  {
+   "start": 60.461,
+   "end": 62.22,
+   "words": [
+    {
+     "text": "dan",
+     "hi": false,
+     "s": 60.501,
+     "e": 60.71
+    },
+    {
+     "text": "menolak",
+     "hi": true,
+     "s": 60.92,
+     "e": 61.72
+    },
+    {
+     "text": "perlakuan",
+     "hi": false,
+     "s": 61.72,
+     "e": 62.26
+    }
+   ],
+   "sec": "epic",
+   "pid": 17,
+   "y": 1290
+  },
+  {
+   "start": 62.22,
+   "end": 63.25,
+   "words": [
+    {
+     "text": "rasuah",
+     "hi": true,
+     "s": 62.26,
+     "e": 62.96
+    }
+   ],
+   "sec": "epic",
+   "pid": 17,
+   "y": 1290
+  },
+  {
+   "start": 63.08,
+   "end": 64.69,
+   "words": [
+    {
+     "text": "dan",
+     "hi": false,
+     "s": 63.12,
+     "e": 63.75
+    },
+    {
+     "text": "salah",
+     "hi": false,
+     "s": 63.75,
+     "e": 64.17
+    },
+    {
+     "text": "guna",
+     "hi": false,
+     "s": 64.17,
+     "e": 64.73
+    }
+   ],
+   "sec": "epic",
+   "pid": 18,
+   "y": 1290
+  },
+  {
+   "start": 64.69,
+   "end": 65.6,
+   "words": [
+    {
+     "text": "kuasa.",
+     "hi": false,
+     "s": 64.73,
+     "e": 65.27
+    }
+   ],
+   "sec": "epic",
+   "pid": 18,
+   "y": 1290
+  },
+  {
+   "start": 72.667,
+   "end": 73.387,
+   "words": [
+    {
+     "text": "Bagi",
+     "hi": false,
+     "s": 72.707,
+     "e": 73.147
+    },
+    {
+     "text": "saya,",
+     "hi": false,
+     "s": 73.147,
+     "e": 73.367
+    }
+   ],
+   "sec": "message",
+   "pid": 19,
+   "y": 1290
+  },
+  {
+   "start": 73.387,
+   "end": 74.867,
+   "words": [
+    {
+     "text": "ukuran",
+     "hi": true,
+     "s": 73.427,
+     "e": 73.987
+    },
+    {
+     "text": "sebenar",
+     "hi": true,
+     "s": 73.987,
+     "e": 74.447
+    },
+    {
+     "text": "integriti",
+     "hi": true,
+     "s": 74.447,
+     "e": 74.907
+    }
+   ],
+   "sec": "message",
+   "pid": 19,
+   "y": 1290
+  },
+  {
+   "start": 74.867,
+   "end": 76.367,
+   "words": [
+    {
+     "text": "adalah",
+     "hi": false,
+     "s": 74.907,
+     "e": 75.307
+    },
+    {
+     "text": "apabila",
+     "hi": false,
+     "s": 75.307,
+     "e": 76.167
+    },
+    {
+     "text": "seorang",
+     "hi": false,
+     "s": 76.167,
+     "e": 76.407
+    }
+   ],
+   "sec": "message",
+   "pid": 19,
+   "y": 1290
+  },
+  {
+   "start": 76.367,
+   "end": 78.427,
+   "words": [
+    {
+     "text": "itu",
+     "hi": false,
+     "s": 76.407,
+     "e": 76.607
+    },
+    {
+     "text": "mempunyai",
+     "hi": false,
+     "s": 76.607,
+     "e": 77.327
+    },
+    {
+     "text": "peluang",
+     "hi": true,
+     "s": 77.327,
+     "e": 78.467
+    }
+   ],
+   "sec": "message",
+   "pid": 19,
+   "y": 1290
+  },
+  {
+   "start": 78.427,
+   "end": 80.377,
+   "words": [
+    {
+     "text": "untuk",
+     "hi": false,
+     "s": 78.467,
+     "e": 78.767
+    },
+    {
+     "text": "melakukan",
+     "hi": false,
+     "s": 78.767,
+     "e": 79.447
+    },
+    {
+     "text": "kesalahan.",
+     "hi": true,
+     "s": 79.447,
+     "e": 80.087
+    }
+   ],
+   "sec": "message",
+   "pid": 19,
+   "y": 1290
+  },
+  {
+   "start": 80.427,
+   "end": 82.387,
+   "words": [
+    {
+     "text": "Tapi",
+     "hi": false,
+     "s": 80.467,
+     "e": 80.907
+    },
+    {
+     "text": "tetap",
+     "hi": false,
+     "s": 80.907,
+     "e": 81.507
+    },
+    {
+     "text": "memilih",
+     "hi": false,
+     "s": 81.507,
+     "e": 82.427
+    }
+   ],
+   "sec": "message",
+   "pid": 20,
+   "y": 1290
+  },
+  {
+   "start": 82.387,
+   "end": 83.927,
+   "words": [
+    {
+     "text": "untuk",
+     "hi": false,
+     "s": 82.427,
+     "e": 82.727
+    },
+    {
+     "text": "melakukan",
+     "hi": false,
+     "s": 82.727,
+     "e": 83.627
+    },
+    {
+     "text": "perkara",
+     "hi": true,
+     "s": 83.627,
+     "e": 83.967
+    }
+   ],
+   "sec": "message",
+   "pid": 20,
+   "y": 1290
+  },
+  {
+   "start": 83.927,
+   "end": 84.427,
+   "words": [
+    {
+     "text": "betul.",
+     "hi": true,
+     "s": 83.967,
+     "e": 84.367
+    }
+   ],
+   "sec": "message",
+   "pid": 20,
+   "y": 1290
+  },
+  {
+   "start": 84.427,
+   "end": 85.477,
+   "words": [
+    {
+     "text": "Itu",
+     "hi": false,
+     "s": 84.467,
+     "e": 84.687
+    },
+    {
+     "text": "integriti.",
+     "hi": true,
+     "s": 84.687,
+     "e": 85.187
+    }
+   ],
+   "sec": "message",
+   "pid": 20,
+   "y": 1290
+  },
+  {
+   "start": 85.437,
+   "end": 86.697,
+   "words": [
+    {
+     "text": "Peluang",
+     "hi": false,
+     "s": 85.477,
+     "e": 86.537
+    },
+    {
+     "text": "ada",
+     "hi": false,
+     "s": 86.537,
+     "e": 86.657
+    },
+    {
+     "text": "di",
+     "hi": false,
+     "s": 86.657,
+     "e": 86.737
+    }
+   ],
+   "sec": "message",
+   "pid": 21,
+   "y": 1180
+  },
+  {
+   "start": 86.697,
+   "end": 87.177,
+   "words": [
+    {
+     "text": "depan",
+     "hi": false,
+     "s": 86.737,
+     "e": 87.037
+    },
+    {
+     "text": "kita.",
+     "hi": false,
+     "s": 87.037,
+     "e": 87.217
+    }
+   ],
+   "sec": "message",
+   "pid": 21,
+   "y": 1180
+  },
+  {
+   "start": 87.177,
+   "end": 88.977,
+   "words": [
+    {
+     "text": "Kiri",
+     "hi": false,
+     "s": 87.217,
+     "e": 88.397
+    },
+    {
+     "text": "atau",
+     "hi": false,
+     "s": 88.397,
+     "e": 88.477
+    },
+    {
+     "text": "kanan",
+     "hi": false,
+     "s": 88.478,
+     "e": 88.747
+    }
+   ],
+   "sec": "message",
+   "pid": 21,
+   "y": 1180
+  },
+  {
+   "start": 88.977,
+   "end": 90.127,
+   "words": [
+    {
+     "text": "adalah",
+     "hi": false,
+     "s": 89.017,
+     "e": 89.217
+    },
+    {
+     "text": "pilihan",
+     "hi": true,
+     "s": 89.217,
+     "e": 89.597
+    },
+    {
+     "text": "kita.",
+     "hi": true,
+     "s": 89.597,
+     "e": 89.857
+    }
+   ],
+   "sec": "message",
+   "pid": 21,
+   "y": 1180
+  },
+  {
+   "start": 90.227,
+   "end": 91.547,
+   "words": [
+    {
+     "text": "Jadikan",
+     "hi": false,
+     "s": 90.267,
+     "e": 91.007
+    },
+    {
+     "text": "integriti",
+     "hi": false,
+     "s": 91.007,
+     "e": 91.587
+    }
+   ],
+   "sec": "message",
+   "pid": 22,
+   "y": 1290
+  },
+  {
+   "start": 91.547,
+   "end": 92.627,
+   "words": [
+    {
+     "text": "sebagai",
+     "hi": false,
+     "s": 91.587,
+     "e": 91.807
+    },
+    {
+     "text": "identiti,",
+     "hi": true,
+     "s": 91.807,
+     "e": 92.587
+    }
+   ],
+   "sec": "message",
+   "pid": 22,
+   "y": 1290
+  },
+  {
+   "start": 92.627,
+   "end": 94.737,
+   "words": [
+    {
+     "text": "amanah",
+     "hi": false,
+     "s": 92.667,
+     "e": 93.647
+    },
+    {
+     "text": "sebagai",
+     "hi": false,
+     "s": 93.647,
+     "e": 93.827
+    },
+    {
+     "text": "budaya.",
+     "hi": true,
+     "s": 93.827,
+     "e": 94.447
+    }
+   ],
+   "sec": "message",
+   "pid": 22,
+   "y": 1290
+  },
+  {
+   "start": 95.103,
+   "end": 96.783,
+   "words": [
+    {
+     "text": "Integriti",
+     "hi": false,
+     "s": 95.143,
+     "e": 96.103
+    },
+    {
+     "text": "bukan",
+     "hi": false,
+     "s": 96.103,
+     "e": 96.343
+    },
+    {
+     "text": "tentang",
+     "hi": false,
+     "s": 96.343,
+     "e": 96.823
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  },
+  {
+   "start": 96.783,
+   "end": 98.263,
+   "words": [
+    {
+     "text": "siapa",
+     "hi": false,
+     "s": 96.823,
+     "e": 97.463
+    },
+    {
+     "text": "yang",
+     "hi": false,
+     "s": 97.463,
+     "e": 97.743
+    },
+    {
+     "text": "sedang",
+     "hi": false,
+     "s": 97.743,
+     "e": 98.303
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  },
+  {
+   "start": 98.263,
+   "end": 98.823,
+   "words": [
+    {
+     "text": "melihat",
+     "hi": true,
+     "s": 98.303,
+     "e": 98.623
+    },
+    {
+     "text": "kita,",
+     "hi": true,
+     "s": 98.623,
+     "e": 98.863
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  },
+  {
+   "start": 98.823,
+   "end": 101.003,
+   "words": [
+    {
+     "text": "tetapi",
+     "hi": false,
+     "s": 98.863,
+     "e": 100.023
+    },
+    {
+     "text": "tentang",
+     "hi": false,
+     "s": 100.023,
+     "e": 100.323
+    },
+    {
+     "text": "siapa",
+     "hi": true,
+     "s": 100.323,
+     "e": 101.043
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  },
+  {
+   "start": 101.003,
+   "end": 102.903,
+   "words": [
+    {
+     "text": "diri",
+     "hi": true,
+     "s": 101.043,
+     "e": 101.443
+    },
+    {
+     "text": "kita",
+     "hi": true,
+     "s": 101.443,
+     "e": 101.663
+    },
+    {
+     "text": "apabila",
+     "hi": false,
+     "s": 101.663,
+     "e": 102.943
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  },
+  {
+   "start": 102.903,
+   "end": 103.743,
+   "words": [
+    {
+     "text": "tiada",
+     "hi": true,
+     "s": 102.943,
+     "e": 103.143
+    },
+    {
+     "text": "siapa",
+     "hi": true,
+     "s": 103.143,
+     "e": 103.523
+    },
+    {
+     "text": "yang",
+     "hi": true,
+     "s": 103.523,
+     "e": 103.783
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  },
+  {
+   "start": 103.743,
+   "end": 104.413,
+   "words": [
+    {
+     "text": "melihat.",
+     "hi": true,
+     "s": 103.783,
+     "e": 104.123
+    }
+   ],
+   "sec": "ending",
+   "pid": 23,
+   "y": 1180
+  }
+ ],
+ "gfx": [
+  {
+   "text": "HARI INTEGRITI FAMA 2026",
+   "dur": 2.6,
+   "type": "kicker",
+   "start": 0.1
+  },
+  {
+   "lines": [
+    "KALAU TIADA SIAPA NAMPAK,",
+    "KITA MASIH BUAT",
+    "PERKARA YANG BETUL?"
+   ],
+   "hi": [
+    "BETUL?"
+   ],
+   "dur": 8.9,
+   "type": "question",
+   "start": 6.471833333333333
+  },
+  {
+   "text": "40 MINIT",
+   "sub": "untuk 1 surat",
+   "dur": 2.6,
+   "rot": -4,
+   "type": "sticker",
+   "start": 27.283333333333317
+  },
+  {
+   "text": "BACKGROUND LAWYER",
+   "sub": "",
+   "dur": 1.9,
+   "rot": 3,
+   "color": "white",
+   "type": "sticker",
+   "start": 33.063333333333276
+  },
+  {
+   "text": "BIG NO",
+   "dur": 1.5,
+   "type": "stamp",
+   "start": 38.523333333333255
+  },
+  {
+   "dur": 0.35,
+   "type": "flash",
+   "start": 48.48333333333334
+  },
+  {
+   "text": "GIMIK PERASMIAN",
+   "dur": 1.6,
+   "type": "kicker",
+   "start": 65.65
+  },
+  {
+   "text": "FAMA × SPRM",
+   "dur": 3.6,
+   "type": "kicker",
+   "start": 67.45
+  },
+  {
+   "dur": 5.6,
+   "type": "endcard",
+   "start": 104.61333333333341
+  }
+ ],
+ "zooms": [
+  {
+   "start": 0.0,
+   "scale": 1.0,
+   "sec": "hook"
+  },
+  {
+   "start": 1.7,
+   "scale": 1.06,
+   "sec": "hook"
+  },
+  {
+   "start": 4.410000000000002,
+   "scale": 1.0,
+   "sec": "hook"
+  },
+  {
+   "start": 5.833333333333333,
+   "scale": 1.0,
+   "sec": "vibe"
+  },
+  {
+   "start": 8.387333333333332,
+   "scale": 1.04,
+   "sec": "vibe"
+  },
+  {
+   "start": 10.941333333333333,
+   "scale": 1.0,
+   "sec": "vibe"
+  },
+  {
+   "start": 13.495333333333331,
+   "scale": 1.05,
+   "sec": "vibe"
+  },
+  {
+   "start": 14.772333333333332,
+   "scale": 1.0,
+   "sec": "vibe"
+  },
+  {
+   "start": 16.033333333333335,
+   "scale": 1.0,
+   "sec": "realtalk"
+  },
+  {
+   "start": 24.383333333333333,
+   "scale": 1.06,
+   "sec": "realtalk"
+  },
+  {
+   "start": 25.783333333333317,
+   "scale": 1.0,
+   "sec": "realtalk"
+  },
+  {
+   "start": 32.963333333333274,
+   "scale": 1.0,
+   "sec": "realtalk"
+  },
+  {
+   "start": 38.023333333333255,
+   "scale": 1.0,
+   "sec": "realtalk"
+  },
+  {
+   "start": 38.57333333333325,
+   "scale": 1.08,
+   "sec": "realtalk"
+  },
+  {
+   "start": 39.53333333333333,
+   "scale": 1.0,
+   "sec": "human"
+  },
+  {
+   "start": 45.63333333333333,
+   "scale": 1.0,
+   "sec": "human"
+  },
+  {
+   "start": 47.68333333333334,
+   "scale": 1.05,
+   "sec": "human"
+  },
+  {
+   "start": 48.83333333333334,
+   "scale": 1.0,
+   "sec": "human"
+  },
+  {
+   "start": 50.48333333333334,
+   "scale": 1.08,
+   "sec": "human"
+  },
+  {
+   "start": 53.4,
+   "scale": 1.0,
+   "sec": "epic"
+  },
+  {
+   "start": 58.150000000000006,
+   "scale": 1.08,
+   "sec": "epic"
+  },
+  {
+   "start": 60.50000000000001,
+   "scale": 1.0,
+   "sec": "epic"
+  },
+  {
+   "start": 61.85000000000001,
+   "scale": 1.05,
+   "sec": "epic"
+  },
+  {
+   "start": 63.10000000000001,
+   "scale": 1.0,
+   "sec": "epic"
+  },
+  {
+   "start": 65.50000000000001,
+   "scale": 1.0,
+   "sec": "epic"
+  },
+  {
+   "start": 67.35000000000001,
+   "scale": 1.05,
+   "sec": "epic"
+  },
+  {
+   "start": 68.60000000000001,
+   "scale": 1.0,
+   "sec": "epic"
+  },
+  {
+   "start": 72.36666666666666,
+   "scale": 1.0,
+   "sec": "message"
+  },
+  {
+   "start": 78.06666666666666,
+   "scale": 1.0,
+   "sec": "message"
+  },
+  {
+   "start": 80.42666666666666,
+   "scale": 1.0,
+   "sec": "message"
+  },
+  {
+   "start": 83.72666666666666,
+   "scale": 1.0,
+   "sec": "message"
+  },
+  {
+   "start": 94.73333333333333,
+   "scale": 1.0,
+   "sec": "ending"
+  },
+  {
+   "start": 101.28333333333333,
+   "scale": 1.0,
+   "sec": "ending"
+  },
+  {
+   "start": 102.48333333333333,
+   "scale": 1.08,
+   "sec": "ending"
+  },
+  {
+   "start": 104.56333333333342,
+   "scale": 1.0,
+   "sec": "ending"
+  }
+ ],
+ "cuts": [
+  0.0,
+  1.7,
+  3.0,
+  3.67,
+  4.41,
+  5.833,
+  7.11,
+  8.387,
+  9.664,
+  10.941,
+  12.218,
+  13.495,
+  14.772,
+  16.033,
+  19.993,
+  21.543,
+  23.183,
+  25.783,
+  25.933,
+  31.453,
+  32.963,
+  35.143,
+  38.023,
+  39.533,
+  42.073,
+  43.733,
+  45.033,
+  45.633,
+  48.833,
+  52.303,
+  53.4,
+  55.65,
+  58.15,
+  60.5,
+  61.85,
+  63.1,
+  65.5,
+  67.35,
+  68.6,
+  69.85,
+  71.1,
+  72.367,
+  76.267,
+  78.067,
+  80.427,
+  83.727,
+  85.477,
+  85.677,
+  87.777,
+  90.027,
+  92.327,
+  94.733,
+  96.783,
+  98.283,
+  99.683,
+  101.283,
+  104.563
+ ],
+ "sfx": [
+  {
+   "start": 0.0,
+   "name": "impact_big",
+   "volume": 0.55
+  },
+  {
+   "start": 3.0500000000000047,
+   "name": "pop_hard",
+   "volume": 0.25
+  },
+  {
+   "start": 5.483333333333333,
+   "name": "whoosh_cine",
+   "volume": 0.35
+  },
+  {
+   "start": 5.833333333333333,
+   "name": "impact_logo",
+   "volume": 0.45
+  },
+  {
+   "start": 10.941333333333333,
+   "name": "whoosh_air",
+   "volume": 0.18
+  },
+  {
+   "start": 15.666233333333334,
+   "name": "swoosh_accent",
+   "volume": 0.25
+  },
+  {
+   "start": 26.933333333333316,
+   "name": "pop_long",
+   "volume": 0.2
+  },
+  {
+   "start": 31.553333333333317,
+   "name": "click_select",
+   "volume": 0.25
+  },
+  {
+   "start": 38.57333333333325,
+   "name": "impact_whoosh",
+   "volume": 0.3
+  },
+  {
+   "start": 42.22333333333333,
+   "name": "applause_small",
+   "volume": 0.22
+  },
+  {
+   "start": 48.48333333333334,
+   "name": "shutter",
+   "volume": 0.55
+  },
+  {
+   "start": 52.20333333333334,
+   "name": "pop_bubble",
+   "volume": 0.25
+  },
+  {
+   "start": 54.25,
+   "name": "riser",
+   "volume": 0.32
+  },
+  {
+   "start": 58.150000000000006,
+   "name": "impact_big",
+   "volume": 0.5
+  },
+  {
+   "start": 65.50000000000001,
+   "name": "whoosh_fast",
+   "volume": 0.3
+  },
+  {
+   "start": 69.85000000000001,
+   "name": "whoosh_air",
+   "volume": 0.2
+  },
+  {
+   "start": 83.72666666666666,
+   "name": "impact_logo",
+   "volume": 0.18
+  },
+  {
+   "start": 104.5133333333334,
+   "name": "impact_logo",
+   "volume": 0.4
+  }
+ ]
+}

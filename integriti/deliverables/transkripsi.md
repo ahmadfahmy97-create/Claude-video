@@ -1,0 +1,592 @@
+# Transkripsi penuh – 17 klip Hari Integriti FAMA 2026
+
+Transkripsi automatik (faster-whisper large-v3-turbo, word timestamps). Soundbite yang digunakan disemak semula dengan large-v3 (beam 5) – lihat `transcripts/words_v3.json`.
+Nota: baris "Terima kasih kerana menonton!" ialah *halusinasi Whisper* pada bunyi muzik/bising tanpa percakapan – bukan dialog sebenar (0526, 0528, 0529, 0534, 0537, 0547, 0548).
+
+## 0525 (42.5s)
+- `00:03.48–00:07.96` 1, 2, 3.
+
+## 0526 (30.4s)
+- `00:00.00–00:01.52` Terima kasih kerana menonton!
+
+## 0527 (27.1s)
+- `00:00.40–00:16.81` Kami pohonkan juga, Ya Allah, keselamatan, kesejahteraan, keamanan, kemakmuran dan keberhatan untuk negara kami yang dikasihi, pemimpin-pemimpin yang ikhlas berbakti serta seluruh rakyat di serata negeri.
+- `00:17.79–00:24.25` Ya Allah, berilah kami keikhlasan dan kekuatan dalam melaksanakan amanah yang telah diberi kepada kami.
+- `00:24.48–00:27.04` Jadikanlah kami warga kerja yang
+
+## 0528 (18.2s)
+- `00:07.90–00:18.14` Terima kasih kerana menonton!
+
+## 0529 (13.2s)
+- `00:00.00–00:01.20` Terima kasih kerana menonton!
+
+## 0530 (13.6s)
+- `00:04.76–00:12.80` Adil ini yang dihormati, berteruskan agenda pagi ini, manis dengan berbesar hati dan sekecintanya.
+
+## 0531 (26.3s)
+- `00:02.37–00:04.77` Assalamualaikum Warahmatullahi Wabarakatuh.
+- `00:05.65–00:09.81` Salam Malaysia Madani. Salam FAMA Santuni.
+- `00:10.42–00:15.07` Yang berusaha Encik Faisal Iswadi Ismail, Ketua Pengarah FAMA.
+- `00:15.84–00:26.30` Yang berusaha Timbalan Surajaya, Tuan Muhammad Zakuan bin Talib, Pengarah SPRM Kuala Lumpur, Pengurusan Tertinggi FAMA, Wakil-Wakil Jawa.
+
+## 0532 (749.4s)
+- `00:00.00–00:12.82` Sungguhnya pengenjuran program ini mencerminkan kesungguhan FAMA dalam mempukuh tak biar urus, memperbudayakan nilai integriti dalam setiap aspek pengurusan dan penyampaian perkhidmatan organisasi.
+- `00:12.82–00:31.61` Tuan-tuan dan perempuan, tema yang fungsi sebut tadi, integriti kita, nilai kita amat bertepatan dengan aspirasi kita untuk membentuk sebuah organisasi yang bukan sahaja cemelang dalam prestasi tapi terut diakini oleh masyarakat.
+- `00:32.10–00:34.84` Saya tahun ini untuk majlis ini Tuan
+- `00:34.84–00:36.26` Ini tahun kali kedua lah
+- `00:36.26–00:37.32` Saya sambut
+- `00:37.32–00:39.68` Sebelum ini saya jadi tabung haji
+- `00:39.68–00:41.12` Pun dah buat majlis yang sama
+- `00:41.12–00:41.58` Ikrah
+- `00:41.58–00:43.18` So tahun ini saya rasa saya
+- `00:43.18–00:45.26` The only one yang berikrah dua kali lah
+- `00:46.45–00:49.87` Suatu program di agensi tabung haji
+- `00:49.87–00:52.50` Yang membentang paper itu
+- `00:52.50–00:53.72` Tan Sri Abu Qasim
+- `00:54.98–00:57.78` Dia berkongsikan satu perkataan
+- `00:57.78–00:59.74` Selain daripada integriti itu
+- `00:59.74–01:03.28` Yang saya rasa memberi impact
+- `01:03.32–01:05.34` menusuk kalbu
+- `01:05.34–01:06.94` dan hati saya
+- `01:06.94–01:08.48` dia beritahu
+- `01:08.88–01:11.68` SPRM yang terlibat
+- `01:11.68–01:12.84` dalam banyak perkara
+- `01:12.84–01:15.48` dan hari ini kita sambut hari integriti
+- `01:15.90–01:18.08` bila disebut integriti dia kata
+- `01:18.08–01:19.96` ada satu perkataan dalam kamus
+- `01:19.96–01:22.32` kalau perkataan itu
+- `01:22.32–01:24.56` dirobek, perkataan itu
+- `01:24.56–01:25.28` di
+- `01:25.28–01:28.13` orang dah hilang
+- `01:28.30–01:30.76` maka organisasi itu
+- `01:30.76–01:32.34` akan berhadapan dengan
+- `01:32.34–01:34.60` masalah. Tan Sri Abu Kasih
+- `01:34.60–01:35.86` berkongsi tentang
+- `01:36.00–01:37.44` sewaktu
+- `01:37.44–01:39.90` dia masih dalam SPRM
+- `01:39.90–01:42.91` pada tahun 2009 berlaku
+- `01:42.91–01:44.59` satu kejadian yang
+- `01:44.59–01:46.27` mengemparkan Malaysia
+- `01:46.27–01:48.82` dan disebabkan insiden itu
+- `01:49.56–01:51.86` SPRM telah dihakis
+- `01:51.86–01:53.88` ayatnya kepercayaan
+- `01:53.88–01:55.72` dia kata, mana-mana
+- `01:55.72–01:57.60` organisasi yang sudah
+- `01:57.60–01:59.10` hilang kepercayaan awal-awal
+- `01:59.17–02:01.61` nak bangkit semula
+- `02:01.61–02:03.34` dia kata, amat payah
+- `02:03.38–02:05.44` tetapi Alhamdulillah hari ini
+- `02:05.44–02:08.50` Dengan kebijakan dan kepimpinan SPRM
+- `02:08.50–02:12.34` Berjaya meletakkan SPRM berada di tahap yang tertinggi
+- `02:12.34–02:16.72` Untuk mengawal soal rasuah dan integrati di negara kita
+- `02:16.72–02:17.28` Alhamdulillah
+- `02:17.28–02:19.18` Berikan tepukan kepada SPRM
+- `02:20.69–02:22.25` Alhamdulillah tuan-tuan
+- `02:22.25–02:27.33` Pagi ini dalam sembang-sembang kami di jaman pagi-pagi tadi
+- `02:27.33–02:30.11` Rupanya Tuan Zakuan Talib ini adalah merupakan senior saya
+- `02:30.11–02:33.51` We are the brothers in legal practice
+- `02:33.51–02:36.05` So ada dua orang lawyer dalam ini
+- `02:37.89–02:38.61` Baik
+- `02:38.61–02:40.75` Integriti bukan sekadar
+- `02:40.75–02:42.61` Bercakap tentang rasuah
+- `02:42.61–02:45.99` Dan rasuah itu bukan hak milik SPRM saja yang mengawalnya
+- `02:46.54–02:49.34` Rasuah dan integriti adalah tugas kita semua
+- `02:49.34–02:50.74` Itu saya ulang balik
+- `02:50.74–02:51.94` Ayat Tan Sri Rabu Kasih
+- `02:52.18–02:55.36` Adapun SPRM yang hadir bersama dengan kita ini
+- `02:55.36–02:57.52` Adalah agensi yang membantu
+- `02:57.52–02:59.14` Untuk mengawal selia
+- `02:59.14–03:01.54` Urusan yang melibatkan ekosistem
+- `03:01.54–03:03.52` Yang melibatkan rasuah, integriti
+- `03:03.52–03:05.94` Dan juga penyalahgunaan amanah
+- `03:06.01–03:07.99` Integriti ini besar
+- `03:07.99–03:14.25` Dan dia bukan sahaja soal perkara yang pementar akan share dengan kita sejak lagi
+- `03:14.25–03:23.51` Tapi ia melibatkan disiplin, kejujuran, ketelusan, pengurusan masa, pematuhan peraturan dan kesungguhan dalam melakukan tanggungjawab
+- `03:23.71–03:31.55` Bagi saya, ukuran sebenar integriti adalah apabila seorang itu mempunyai peluang untuk melakukan kesalahan
+- `03:32.13–03:34.43` ukuran sebenar integriti
+- `03:34.43–03:35.29` saya ulang kali kedua
+- `03:35.29–03:38.37` adalah apabila seseorang itu
+- `03:38.37–03:39.13` kita semualah
+- `03:39.63–03:42.49` berpeluang untuk melakukan kesalahan
+- `03:42.79–03:44.93` tapi tetap memilih
+- `03:44.93–03:46.95` untuk melakukan perkara betul
+- `03:46.95–03:47.79` itu integriti
+- `03:47.89–03:49.57` peluang ada di depan kita
+- `03:49.58–03:52.20` kiri atau panganan adalah pilihan kita
+- `03:52.20–03:54.36` sekiranya kita memilih kebenaran
+- `03:54.36–03:56.88` itulah integriti yang sebenar
+- `03:56.89–03:58.17` Tuan-tuan dan perempuan
+- `03:58.17–04:01.23` dalam usaha membawa FAMA ke tahap yang lebih tinggi
+- `04:01.23–04:03.37` untuk pengaturan Tuan Zakuan
+- `04:03.37–04:05.67` sejak saya daftar masuk
+- `04:05.67–04:07.75` sebagai pengungsi, boleh tanya
+- `04:07.75–04:09.97` ketua-ketua jabatan, soal
+- `04:09.97–04:11.97` simple surat pun, nak kata
+- `04:11.97–04:13.03` sokongan ke
+- `04:14.33–04:15.79` pengasahan ke, saya
+- `04:15.79–04:18.37` cukup sukar untuk menurunkan
+- `04:18.37–04:19.23` tanda tangan saya
+- `04:19.24–04:20.82` boleh tanya Puan Jamie
+- `04:21.24–04:23.34` semalam pun ada satu surat
+- `04:24.10–04:26.24` 40 minit nak perbetulkan surat tu
+- `04:26.24–04:28.16` baru saya menurunkan
+- `04:28.16–04:29.90` tanda tangan, saya kata selagi
+- `04:29.90–04:32.56` kandungan ini akan memperjudiskan
+- `04:32.56–04:33.56` saya di masa hadapan
+- `04:33.56–04:34.92` saya tidak akan sign
+- `04:35.18–04:37.38` itu sebab background lawyer lah
+- `04:38.52–04:38.88` Alhamdulillah
+- `04:39.32–04:41.66` dalam bab ini
+- `04:41.66–04:44.24` saya berada di sini ingin berbawa
+- `04:44.24–04:45.94` Fama ke tahap yang lebih baik
+- `04:46.14–04:48.72` kalau ayatnya lebih tinggi
+- `04:48.72–04:50.76` dalam bahasa aras universitinya
+- `04:50.76–04:53.15` sebab itu saya selalu ulang
+- `04:53.15–04:54.57` dan ulang bahawa
+- `04:54.57–04:56.55` sejak saya masuk di sini tuan
+- `04:56.55–04:58.85` beberapa BAU
+- `04:58.85–05:00.81` business as usual
+- `05:00.81–05:02.55` FAMAR akan berubah
+- `05:03.10–05:04.74` ada perkara yang saya akan
+- `05:06.30–05:07.02` pertingkatkan
+- `05:07.02–05:08.52` terutama dalam soal integriti
+- `05:08.52–05:10.76` ada perkara terutama yang melibatkan
+- `05:10.76–05:12.40` tanda tangan, Puan Aida pun tahu
+- `05:12.40–05:14.84` dalam dokumen board
+- `05:14.84–05:16.62` saya tidak mahu lagi
+- `05:16.62–05:18.62` copy paste punya tertangan, it's no
+- `05:18.62–05:20.62` it's big no, saya mahu
+- `05:20.62–05:22.36` tertanganan yang tulip, sebab itu
+- `05:22.36–05:24.70` integriti pegawai-pegawai yang ada
+- `05:24.70–05:26.70` dalam FAMAR, kita perlu berani untuk
+- `05:26.70–05:29.52` berkata benar, integriti ni
+- `05:29.52–05:31.36` Bukan sekadar dokumen dan sebagainya
+- `05:31.36–05:33.48` Contoh integriti yang paling kecil
+- `05:33.48–05:34.98` Iman yang paling lemah sekali
+- `05:34.98–05:37.02` Contoh kita berada di depan KP
+- `05:37.02–05:38.64` Ataupun pegawai yang paling tinggi
+- `05:39.03–05:41.87` Kita nampak ada sesuatu di dalam hidungnya
+- `05:42.42–05:43.98` Apa juga yang ada
+- `05:43.98–05:46.70` Kita berani tak teguh? Berani kena benar
+- `05:46.70–05:49.02` Saya setakat ni Tuan
+- `05:49.02–05:50.50` Alhamdulillah dengan
+- `05:51.26–05:52.52` Menteri ke kalau
+- `05:52.52–05:54.32` Benda yang ni saya terus bisik
+- `05:55.28–05:56.48` Berani kena benar
+- `05:56.48–05:59.06` Itu prinsip pertama yang ada
+- `05:59.06–06:00.32` Dalam integriti
+- `06:00.32–06:04.30` Kita bukan sekadar berani untuk berkata benar
+- `06:04.30–06:06.70` Tapi kita juga memperbaiki kelemahan
+- `06:06.70–06:09.30` Dan meningkatkan budaya kerja yang tidak produktif
+- `06:09.30–06:11.00` Sebab tu tuan dalam Pharma ini
+- `06:11.00–06:12.71` Sejak saya masuk ni
+- `06:12.71–06:13.69` Saya dah 4 bulan di sini
+- `06:13.69–06:14.17` Alhamdulillah
+- `06:14.17–06:17.09` Saya memperkenalkan satu aktiviti
+- `06:17.16–06:20.02` Yang namanya Santuni Spontan
+- `06:20.06–06:22.32` Kami punya slogan sejak saya masuk
+- `06:22.32–06:24.90` Saya perkenalkan hashtag Pharma Santuni
+- `06:25.52–06:29.06` Dalam kompaun segmen Pharma Santuni itu adalah
+- `06:29.06–06:30.18` Santuni Spontan
+- `06:30.18–06:32.24` Dalam kurungan kamusnya terjah
+- `06:32.47–06:36.13` Saya turun ke premis outlet-outlet Pharma
+- `06:36.13–06:37.29` Tanpa notis
+- `06:37.29–06:38.31` Semalam yang tak akhir
+- `06:38.38–06:40.42` Di PTK Putrajaya
+- `06:40.42–06:42.50` Jadi saya bukan nak
+- `06:42.50–06:45.08` Apa nama saya dilayan sebagai VIP
+- `06:45.08–06:47.44` Saya nak kita sama-sama bersama
+- `06:47.44–06:49.60` Memperbetulkan mana yang kurang
+- `06:49.60–06:52.52` Dan mana yang belum cantik lagi
+- `06:52.52–06:53.76` Jadi sebagai fungsi Pharma
+- `06:53.76–06:55.58` Saya ingin menekankan tiga perkara
+- `06:55.58–06:58.82` Yang perlu dipegang oleh seluruh Pharma
+- `06:58.82–06:59.64` Warga Pharma
+- `06:59.64–07:00.40` Pertama sekali
+- `07:00.40–07:03.17` Sudah semestinya amanah dalam melakukan
+- `07:03.17–07:04.41` Melaksanakan tugas
+- `07:04.41–07:06.53` Jawatan bukan keistimewaan
+- `07:06.53–07:08.35` Nabi pun dah hajar kita
+- `07:13.01–07:15.37` Setiap daripada kita adalah pemimpin
+- `07:15.37–07:18.64` Dan kita akan ditanya semula
+- `07:18.64–07:21.90` Terhadap apa yang telah kita lakukan sebagai suami pemimpin
+- `07:21.90–07:22.56` Yang keduanya
+- `07:22.56–07:24.38` Telus dalam membuat keputusan
+- `07:24.38–07:28.00` Dan yang ketiga tegas dalam mempertahankan kebenaran
+- `07:29.70–07:31.06` Hadirin sekalian
+- `07:31.17–07:34.69` Farma sentiasa committed untuk memperkukuh tabib urus
+- `07:34.69–07:36.61` melalui pelaksanaan modul pengukuhan
+- `07:36.61–07:39.11` governance integriti dan antirasuah MPGIA
+- `07:39.11–07:43.23` dan inisiatif di bawah strategi memantras rasuah nasional
+- `07:43.23–07:46.61` NSCS 2024-2028
+- `07:46.61–07:49.95` Namun kita harus sedar bahawa dasar yang baik
+- `07:49.95–07:53.43` paturan yang lengkap dan sistem kawalan yang mantap
+- `07:53.43–07:54.61` tidak akan memberi makna
+- `07:54.61–07:58.11` sekiranya tidak disetai dengan sikap
+- `07:58.12–08:00.64` Attitude, kesedaran, komitmen
+- `08:00.64–08:01.92` Bagi setiap mendu
+- `08:01.92–08:04.42` Jadi dokumen yang kita akan sign hari ini
+- `08:04.42–08:06.44` Ikrar yang kita akan lapaskan
+- `08:06.44–08:08.42` Sekejap lagi, bukan sekadar
+- `08:08.42–08:10.50` Untuk memenuhi SKT
+- `08:10.50–08:13.04` Ataupun memenuhi program yang ada hari ini
+- `08:13.04–08:14.50` Saya ingin tegaskan bahawa
+- `08:14.50–08:16.70` Budaya integriti adalah tanggungjawab
+- `08:16.70–08:17.64` Bersama kita
+- `08:17.64–08:19.66` Tanpa mengira pangkat
+- `08:19.66–08:21.66` Sebab itu saya di sini tuan
+- `08:21.66–08:25.21` Saya akan turun mendengar suara
+- `08:25.21–08:27.37` H1, jawatan paling rendah
+- `08:27.37–08:28.31` Sekali ini saya akan dengar
+- `08:28.31–08:30.53` Sebab kadang-kadang suara yang paling bawah ni
+- `08:30.53–08:31.87` Paling tidak dibengar
+- `08:32.72–08:35.00` Dan suara yang paling ditakuti
+- `08:35.00–08:36.92` Yang panggil jusa-jusa ni lah
+- `08:36.92–08:38.74` Sebab tu bila saya datang kat sini
+- `08:38.74–08:40.60` Saya jadi buta pangkat
+- `08:40.67–08:42.47` Siapa juga yang saya jumpa
+- `08:42.47–08:44.83` Ada perkara yang nak disampaikan kepada saya
+- `08:44.83–08:47.47` Silakan, pintu pejabat pengusia Pharma
+- `08:47.47–08:48.65` Sintas itu terbuka
+- `08:48.92–08:51.52` Selaras dengan semangat Pharma Santuni
+- `08:51.52–08:53.60` Kita bukan sahaja perlu
+- `08:53.60–08:55.80` Menyantuni masyarakat dengan perkhidmatan berkualiti
+- `08:55.80–08:57.72` Tadi kita baru ditayangkan dengan montaj
+- `08:57.72–09:02.06` Ada perkataan yang tak akhir tu yang saya capture bahawa
+- `09:02.06–09:04.68` Buat perbuatan seolah-olah ada orang yang melihat
+- `09:04.68–09:06.70` Bukan sekadar Tuhan yang melihat
+- `09:06.70–09:12.25` Dan saya minta ikrar yang kita lafazkan sekejap lagi
+- `09:12.25–09:15.85` Dan dokumen yang kita akan tanda tangani hari ini
+- `09:16.37–09:20.75` Kita lafaz dengan hati yang benar-benar ikhlas
+- `09:20.75–09:26.77` Seolah-olah ianya lafaz ikrar bebas rasuah kita yang terakhir sekali
+- `09:27.58–09:32.76` Saya Tuhan setiap kali saya bercama saya akan peringatkan ayat Al-Quran ini bagi yang Islam
+- `09:33.60–09:35.92` Kulun nafsin za'ikatul maut
+- `09:35.92–09:39.74` Minggu lepas ada retret pengurusan saya ingatkan lagi sekarang
+- `09:40.19–09:44.59` Sudah pasti kematian semua orang kita akan merasainya
+- `09:44.82–09:49.02` Jadi saya minta ikrar nanti dengan penuh semangat
+- `09:49.06–09:56.24` Anggaplah ia ikrar lafaz kita umpama lafaz ikrar kita terakhir
+- `09:56.73–09:59.19` Selagi ruh dikandung badan
+- `09:59.19–10:01.93` Sebab kita tak tahu lagi bila lagi kita nak lafas ikhlas
+- `10:01.93–10:03.09` Macam saya dua kali lah
+- `10:03.78–10:04.38` Alhamdulillah
+- `10:04.38–10:10.28` Jadi manfaatkan perkongsian yang akan dikongsikan oleh pegawai SPRM pada hari ni
+- `10:10.28–10:14.66` Kalau ada catatan saya nak minta pengurusan di peringkat tertinggi
+- `10:15.38–10:19.84` Yang ketua bahagiannya selepas daripada program hari ni semak balik
+- `10:19.91–10:22.21` Apa yang dapat daripada taklimat tadi
+- `10:22.57–10:25.23` Apa poin ucapan fungsi pahamah tadi
+- `10:25.23–10:26.21` Tanya balik
+- `10:26.21–10:28.93` Jadi tuan-tuan yang perusahaan atas tu kena catat jugalah
+- `10:29.06–10:31.38` Kena semak balik sebab kita kalau bila
+- `10:31.38–10:33.04` Domino efek itu
+- `10:33.04–10:34.76` Bila daripada atas itu
+- `10:34.76–10:36.52` Memperjuangkan integriti ini
+- `10:36.52–10:38.60` Dia kena semak apa juga kandungan
+- `10:38.60–10:40.20` Dia bukan sekadar hadir hari ini
+- `10:40.20–10:41.78` Tapi hadir dengan
+- `10:41.78–10:44.24` Satu memahami dan juga
+- `10:45.54–10:46.72` Mengaplikasikan apa juga
+- `10:48.16–10:49.42` Perkongsian ilmu yang
+- `10:49.42–10:51.32` Yang akan dikongsikan hari ini
+- `10:53.08–10:54.60` Jadi sebagai penutupnya
+- `10:54.60–10:56.44` Satu kata-kata daripada saya
+- `10:58.00–10:58.64` Integriti
+- `10:58.64–11:00.94` bukan tentang siapa
+- `11:00.94–11:02.78` yang sedang melihat
+- `11:02.78–11:05.36` kita. Integrity
+- `11:05.36–11:06.92` bukan sekadar tentang
+- `11:06.92–11:09.90` siapa yang melihat kita
+- `11:09.90–11:11.12` dalam konteks pharma
+- `11:11.45–11:13.93` urusannya, tendernya
+- `11:14.53–11:16.05` kelulusannya
+- `11:16.48–11:18.84` penerimaannya. Tetapi
+- `11:18.84–11:20.28` Integrity
+- `11:20.28–11:22.22` adalah tentang siapa
+- `11:22.22–11:25.15` diri kita apabila
+- `11:25.15–11:26.61` tiada siapa yang melihat
+- `11:27.32–11:29.58` Integrity bukan
+- `11:29.58–11:31.76` tentang siapa yang sedang melihat
+- `11:31.76–11:33.54` kita, tetapi tentang
+- `11:33.54–11:34.80` siapa diri kita
+- `11:34.80–11:37.26` apabila tiada siapa yang melihat
+- `11:37.26–11:39.04` jadi jangan kerana
+- `11:39.04–11:41.68` mengejar kejayaan, kita mengobarkan
+- `11:41.68–11:43.56` kita mengorbankan amanat
+- `11:43.76–11:45.80` jangan kerana mempertahankan
+- `11:45.80–11:48.02` kedudukan, kita menggadaikan
+- `11:48.02–11:49.64` prinsip dan jangan
+- `11:49.64–11:51.28` kerana kepentingan pribadi
+- `11:51.28–11:53.70` kita mencemarkan nama
+- `11:53.70–11:55.54` baik organisasi, jagalah
+- `11:55.54–11:57.38` integriti, jagalah
+- `11:57.38–11:59.66` kepercayaan orang awam yang dah
+- `11:59.66–12:01.72` berikan kepada FAMA
+- `12:01.73–12:03.57` jadikan integriti
+- `12:03.57–12:05.57` sebagai identiti, amanah
+- `12:05.57–12:07.45` sebagai budaya dan kecemalangan
+- `12:07.45–12:09.43` sebagai matlamat bersama
+- `12:09.43–12:10.83` jadi tuan-tuan dan puan-puan
+- `12:10.83–12:13.27` dengan lapas bismillahirrahmanirrahim
+- `12:13.27–12:15.17` siu'ala barakatilah
+- `12:15.17–12:17.51` saya dengan ini, dengan suka ceritanya
+- `12:17.51–12:19.27` merasmikan program sambutan
+- `12:19.27–12:21.29` hari integriti FAMA tahun
+- `12:21.29–12:22.95` 2026, sekian
+- `12:22.95–12:24.47` wa bilahi taufiq wa'idayah
+- `12:24.47–12:27.47` Assalamualaikum warahmatullahi wabarakatuh
+
+## 0533 (0.3s)
+_(tiada percakapan)_
+
+## 0534 (54.4s)
+- `00:00.00–00:05.56` Ibu untuk kursi FAMA untuk menurunkan tangan-tangan di atas plug yang telah disediakan.
+- `00:11.21–00:20.16` Acara persembahan ini menunjukkan betapa komitannya bermula dari penyumbuhan terpikir FAMA sehingga diberikan pegawai-pegawai FAMA yang lain.
+- `00:26.08–00:32.26` Terima kasih kerana bersebaru, berhak-hak dan berkesan dengan bersama yang terbatas persoal PIN AF.
+- `00:32.62–00:33.40` Bulat dua.
+- `00:33.80–00:33.94` Ha?
+- `00:34.06–00:34.54` Bulat dua.
+- `00:34.66–00:35.02` Bulat tu?
+- `00:44.19–00:52.69` Terima kasih kerana menonton!
+
+## 0535 (19.2s)
+- `00:16.15–00:18.92` Ini yang dihormati, majlis akan diteruskan.
+
+## 0536 (136.8s)
+- `00:00.00–00:04.04` Dengan suci hati sesungguhnya berikrar.
+- `00:04.40–00:08.54` Sepanjang perkhidmatan saya.
+- `00:08.78–00:12.86` Dengan Lembaga Pemasaran Pertanian Persetuan FAMA.
+- `00:17.16–00:20.38` Saya akan mematuhi undang-undang.
+- `00:20.38–00:23.08` Saya akan mematuhi undang-undang
+- `00:23.08–00:26.04` Prosedur dan dasar-dasar negara
+- `00:28.66–00:31.24` Mengenai pencegahan rasuah
+- `00:33.43–00:35.62` Dan salah guna kuasa
+- `00:37.56–00:39.68` Saya akan membenci
+- `00:41.45–00:43.86` Dan menolak perlakuan rasuah
+- `00:45.89–00:48.08` Dan salah guna kuasa
+- `00:51.66–01:00.88` serta memberikan kerjasama dalam mencegah perlakuan jenayah tersebut.
+- `01:00.96–01:12.96` Saya tidak akan melibatkan diri dalam pelakuan rasuah dan salah guna kuasa
+- `01:12.96–01:16.80` Dengan mana-mana pihak yang berurusan dengan FAMA
+- `01:20.00–01:22.50` Saya akan memastikan
+- `01:23.98–01:26.98` Kaki tangan di bawah seliaan saya
+- `01:29.02–01:32.64` Tidak melibatkan diri dalam pelakuan rasuah
+- `01:35.72–01:37.68` Dan salah guna kuasa
+- `01:37.68–01:39.40` dan salah guna kuasa
+- `01:39.40–01:43.10` dalam apa-apa urusan berkaitan dengan FAMA
+- `01:46.04–01:47.04` dan
+- `01:47.04–01:51.12` saya akan melaporkan pelakuan rasuah
+- `01:53.60–01:55.96` dan salah guna kuasa
+- `01:57.40–02:01.14` yang melibatkan saya
+- `02:01.14–02:04.24` atau kaki tangan di bawah seliaan saya
+- `02:07.68–02:10.36` Suruhanjaya Pencegahan Rasuah Malaysia
+- `02:10.36–02:13.72` Kepada Suruhanjaya Pencegahan Rasuah Malaysia
+- `02:13.72–02:14.74` Terima kasih
+
+## 0537 (114.6s)
+- `00:16.66–00:17.62` Oh, dua-dua kidal.
+- `00:19.62–00:20.52` Dua-dua kidal.
+- `00:26.76–01:26.57` Ini tak ada harga?
+- `01:26.57–01:54.54` Terima kasih kerana menonton!
+
+## 0547 (91.7s)
+_(tiada percakapan)_
+
+## 0548 (61.9s)
+_(tiada percakapan)_
+
+## 0549 (47.9s)
+- `00:00.21–00:09.45` Kalau kita, mungkin adik kita, ada bisnes bekal alat tulis. Memang pun, pelajaran memang ada permohonan untuk bekalan alat tulis.
+- `00:09.61–00:16.85` Bila jadi macam tu, apa yang kita kena buat, kalau kita jangan masuk langsung dalam jantan kuasa tersebut.
+- `00:17.25–00:24.35` Kita jangan declare. Kita jangan kata, oh adik aku nak masuk ni. Tengok-tengok kan?
+- `00:25.98–00:27.12` Tapi berbeza tak?
+- `00:27.58–00:28.66` Ada, kita tak
+- `00:28.66–00:31.14` Tak declare pasal siapa yang ada kat situ
+- `00:31.14–00:33.50` Kita tahu kalau kita ada, tapi jangan sebut pun nama
+- `00:33.50–00:34.56` Kan berbeza?
+- `00:35.00–00:37.02` Kalau kita kata syarikat ni ada yang aku punya
+- `00:37.60–00:39.24` Kan? Syarikat ni ada yang aku punya
+- `00:39.24–00:40.74` Kita jangan menunjukkan
+- `00:40.74–00:43.45` Ada, kita punya saudara
+- `00:43.45–00:45.63` Kat situ, tu yang kita nak elakkan
+- `00:45.63–00:46.21` Okay?
+- `00:46.99–00:47.75` Tapi ingat
+
+## DSC_7098 (436.3s)
+- `00:00.00–00:03.46` Sebelumnya, saya jadi tabung haji. Pun dah buat majlis yang sama, ikhrak.
+- `00:03.74–00:07.00` Ketua tahun ini, saya rasa saya the only one yang beriklah dua kali.
+- `00:08.68–00:15.58` Suatu program di agensi tabung haji yang berbentang, Pempo itu, Tan Sri Abu Kasih.
+- `00:17.16–00:28.84` Dia berkongsikan satu perkataan, selain daripada Integriti, yang saya rasa memberi impact, menusuk kalbu dan hati saya.
+- `00:28.84–00:30.37` Dia beritahu
+- `00:30.54–00:32.58` HBRM
+- `00:32.58–00:34.62` Yang terlibat dalam banyak perkara
+- `00:34.62–00:37.40` Dan hari ini tersambut hari integriti
+- `00:37.73–00:39.51` Bila disebut integriti
+- `00:39.51–00:41.87` Dia berkata ada satu perkataan dalam kampus
+- `00:41.87–00:44.23` Kalau perkataan itu
+- `00:44.23–00:45.13` Di rollback
+- `00:45.13–00:46.49` Perkataan itu
+- `00:46.49–00:50.06` Di orang dah hilang
+- `00:50.13–00:52.67` Maka organisasi itu
+- `00:52.67–00:54.25` Akan berhadapan dengan
+- `00:54.25–00:55.35` Masalah
+- `00:55.35–00:57.73` Hancur Abu Qasim berkongsi tentang
+- `00:57.80–00:59.32` sewaktu
+- `00:59.32–01:01.88` dia masih dalam SPRM
+- `01:01.88–01:03.86` pada tahun 2009
+- `01:03.86–01:06.24` berlaku satu kejadian
+- `01:06.24–01:08.24` yang mengempalkan Malaysia
+- `01:08.24–01:10.72` dan disebabkan insiden itu
+- `01:11.27–01:12.81` SPRM
+- `01:12.81–01:13.79` telah dihakis
+- `01:13.79–01:15.85` kepercayaannya
+- `01:15.85–01:18.85` mana-mana organisasi yang
+- `01:18.85–01:20.99` sudah hilang kepercayaan orang awam
+- `01:20.99–01:22.89` nak bangkit
+- `01:22.89–01:23.47` semula
+- `01:23.47–01:25.11` amat baik
+- `01:25.11–01:27.37` tetapi habillah hari ini
+- `01:27.37–01:29.73` dengan kebijakan dan kepimpinan
+- `01:29.73–01:31.99` SPRM berjaya meletakkan
+- `01:31.99–01:33.55` SPRM berada di tahap
+- `01:33.55–01:35.03` yang tertinggi untuk mengawal
+- `01:35.03–01:36.95` soalan rasuah dan integrasi
+- `01:36.95–01:39.17` di negara kita. Alhamdulillah.
+- `01:39.35–01:40.47` Berikan tepukat kepada saya.
+- `01:43.06–01:44.66` Alhamdulillah, Tuan Puan, pagi ini
+- `01:44.66–01:47.18` dalam sembang-sembang kami di
+- `01:47.18–01:49.22` jamuan pagi-pagi tadi
+- `01:49.22–01:50.76` rupanya Tuan Zakuan Talib
+- `01:50.76–01:51.96` dalam rupakan senior saya.
+- `01:52.64–01:55.38` We are the brothers in legal practice.
+- `01:56.83–01:57.97` So ada dua orang lawyer dalamnya.
+- `02:00.97–02:02.63` integriti bukan sekadar
+- `02:02.63–02:04.49` bercakap tentang rasuah
+- `02:04.49–02:07.01` dan rasuah itu bukan hak milik SPRM
+- `02:07.01–02:07.87` saja yang mengawalnya
+- `02:08.46–02:11.28` rasuah dan integriti adalah tugas kita semua
+- `02:11.28–02:12.68` itu saya ulang balik
+- `02:14.47–02:15.95` adapun SPRM
+- `02:15.95–02:17.23` yang hadir bersama dengan kita ini
+- `02:17.23–02:19.39` adalah agensi yang membantu
+- `02:19.39–02:21.05` untuk mengawal selir
+- `02:21.05–02:23.43` urusan yang melibatkan ekosistem
+- `02:23.43–02:25.39` yang melibatkan rasuah, integriti
+- `02:25.39–02:27.83` dan juga penyalahgunaan amanah
+- `02:27.83–02:29.83` Integriti ini besar
+- `02:29.83–02:33.85` Dan ini bukan sahaja soal perkara yang
+- `02:33.85–02:36.13` Pementar akan share dengan kita sejak lagi
+- `02:36.13–02:39.15` Tapi yang melibatkan disiplin, kejujuran, ketelusan
+- `02:39.15–02:42.89` Pengurusan masa, pematuhan peraturan dan kesungguhan
+- `02:42.89–02:45.41` Dalam melakukan tanggungjawab
+- `02:45.41–02:48.82` Bagi saya, ukuran sebenar integriti adalah
+- `02:48.82–02:53.46` Apabila seorang itu mempunyai peluang untuk melakukan kesalahan
+- `02:53.46–02:57.17` Ukuran sebenar integriti, saya ulangkan kedua
+- `02:57.17–02:59.25` adalah apabila
+- `02:59.25–03:00.85` seseorang itu, kita semula
+- `03:00.85–03:03.49` berpeluang untuk melakukan
+- `03:03.49–03:04.77` kesalahan
+- `03:04.77–03:07.37` tapi tetap memilih untuk
+- `03:07.37–03:08.77` melakukan tekerja itu
+- `03:09.81–03:11.45` peluang ada di depan kita
+- `03:11.45–03:13.43` kiri atau pakanan adalah
+- `03:13.43–03:15.71` pilihan kita, sekiranya kita memilih
+- `03:15.71–03:17.77` kebenaran, itulah integriti
+- `03:17.77–03:18.75` dan sekenal
+- `03:18.76–03:21.54` Puan-Puan, dalam usaha membawa
+- `03:21.54–03:23.14` FAMA ke tahap yang lebih tinggi
+- `03:23.42–03:25.28` untuk mengatakan Tuan Zakuan
+- `03:25.28–03:28.56` Sejak saya datang masuk sebagai emosi
+- `03:28.56–03:30.62` Boleh tanya ketua-ketua jabatan
+- `03:30.62–03:33.24` Soal simple surat pun
+- `03:33.24–03:34.96` Nak kata sokongan ke
+- `03:36.20–03:37.18` Pengesahan ke
+- `03:37.18–03:41.10` Saya cukup sukar untuk menurunkan tanda tangan saya
+- `03:41.10–03:42.72` Boleh tanya Puan Jamie
+- `03:42.72–03:45.23` Semalam pun ada satu surat
+- `03:45.99–03:48.15` 40 minit nak perbetulkan surat tu
+- `03:48.15–03:50.43` Baru saya menurunkan tanda tangan
+- `03:50.43–03:55.51` Saya kata selagi kandungan ini akan memperjudiskan saya di masa depan
+- `03:55.51–03:56.83` Saya tidak akan sign
+- `03:56.94–03:58.98` Itu sebab background lawyer
+- `04:01.22–04:03.54` Dalam bab ini
+- `04:03.54–04:06.12` Saya berada di sini ingin berbawa
+- `04:06.12–04:07.86` Fahamah terpahap yang lebih baik
+- `04:07.96–04:10.62` Kalau ayatnya lebih tinggi
+- `04:10.62–04:12.66` Dalam bahasa aras universitinya
+- `04:12.66–04:15.04` Sebab itu saya ulang
+- `04:15.04–04:16.50` Dan ulang bahawa
+- `04:16.50–04:18.48` Sejak saya masuk di sini tuan
+- `04:18.48–04:20.74` Beberapa BAU
+- `04:20.74–04:22.70` Business as usual
+- `04:22.70–04:24.44` Fahamah akan berubah
+- `04:24.44–04:28.92` Ada perkara yang saya akan pertingkatkan
+- `04:28.92–04:30.42` Terutama dalam soal integriti
+- `04:30.42–04:33.28` Ada perkara terutama yang melibatkan tanda tangan
+- `04:33.28–04:34.28` Puan Haida aku tahu
+- `04:34.28–04:36.74` Dalam dokumen board
+- `04:36.74–04:40.06` Saya tidak mahu lagi copy paste punya tanda tangan
+- `04:40.06–04:41.24` It's big no
+- `04:41.24–04:43.66` Saya mahu tanda tangan yang tulis
+- `04:43.66–04:45.06` Sebab itu integriti
+- `04:45.06–04:46.98` Pegawai-pegawai yang baik-baik faham
+- `04:46.98–04:49.24` Kita belum berani untuk berkata benar
+- `04:50.56–04:53.24` Integriti ini bukan sekadar dokumen dan sebagainya
+- `04:53.24–04:55.38` Contoh integriti yang paling kecil
+- `04:55.38–04:56.86` Iman yang paling lemah sekali
+- `04:56.86–04:59.02` Contoh kita berada di depan Kepi
+- `04:59.02–05:00.54` Ataupun pegawai yang paling tinggi
+- `05:00.54–05:03.75` Kita nampak ada sesuatu di dalam hidungnya
+- `05:03.75–05:05.88` Apa juga yang ada
+- `05:05.88–05:07.26` Kita berani tak cukup
+- `05:07.26–05:08.54` Berani kadang-benar
+- `05:08.54–05:10.90` Saya setakat ni Tuan
+- `05:10.90–05:13.98` Alhamdulillah dengan menteri ke
+- `05:13.98–05:16.24` Kalau benda yang ni saya terus bisik
+- `05:17.14–05:18.40` Berani kadang-benar
+- `05:18.40–05:22.18` Itu prinsip pertama yang ada dalam integriti
+- `05:22.18–05:26.19` Kita bukan sekadar berani untuk berkata benar
+- `05:26.19–05:31.19` Tapi kita juga memperbaiki kelemahan dan meningkatkan pelajar kerja yang tidak produktif
+- `05:31.19–05:32.91` Sebab tu Tuan dalam Fama ini
+- `05:32.91–05:35.60` Sejak saya masuk, saya dah 4 bulan di sini
+- `05:35.60–05:36.06` Alhamdulillah
+- `05:36.06–05:41.92` Saya memperkenalkan satu aktiviti yang namanya Santuni Spontan
+- `05:41.92–05:44.22` Kami punya slogan sejak saya masuk
+- `05:44.22–05:46.78` Saya perkenalkan hashtag Fama Santuni
+- `05:47.27–05:52.05` Dalam kompaun segmen Fama Santuni itu adalah Santuni Spontan
+- `05:52.05–05:54.11` Dalam kurungan kamusnya terjah
+- `05:54.11–05:56.32` Saya turun ke premis
+- `05:56.32–05:58.02` Outlet Aulat Pharma
+- `05:58.02–06:00.20` Tanpa notis, semalam yang tak akhir
+- `06:00.20–06:02.32` Di PTK Utrajaya
+- `06:02.32–06:04.38` Jadi saya bukan nak
+- `06:04.38–06:06.16` Apa nama saya dilayan
+- `06:06.16–06:08.12` Sebagai VIP, saya nak
+- `06:08.12–06:10.40` Kita selama-sama bersama memperbetulkan
+- `06:10.40–06:12.34` Mana yang kurang dan mana
+- `06:12.34–06:14.40` Yang belum cantik lagi
+- `06:14.40–06:15.66` Jadi sebagai fungsi Pharma
+- `06:15.66–06:18.02` Saya ingin menekankan 3 perkara yang perlu
+- `06:18.02–06:20.22` Dipegang oleh seluruh
+- `06:20.22–06:22.30` warga fama, pertama sekali
+- `06:22.30–06:25.06` sudah semestinya amanah dalam melakukan
+- `06:25.06–06:26.28` melaksanakan tugas
+- `06:26.28–06:28.42` jawatan bukan keistimewaan
+- `06:28.42–06:30.32` Nabi Bunda Hajar kita
+- `06:34.88–06:37.30` setiap daripada kita adalah pemimpin
+- `06:37.30–06:40.53` dan kita akan ditanya semula
+- `06:40.53–06:42.69` terhadap apa yang telah kita lakukan
+- `06:42.69–06:44.47` sebagai suami pemimpin, yang keduanya
+- `06:44.47–06:46.29` terus dalam membuat keputusan
+- `06:46.29–06:48.67` dan yang ketiga tegas dalam
+- `06:48.67–06:49.91` mempunyai kebenaran
+- `06:51.45–06:54.07` Hadirin sekalian, Farma
+- `06:54.07–06:55.91` sentiasa komited untuk memperkukuh
+- `06:55.91–06:58.01` tabi urus melalui pelaksanaan modul
+- `06:58.01–07:00.13` pengukuhan gobernan integriti dan antirasuah
+- `07:00.13–07:01.77` MPGIA dan
+- `07:01.77–07:04.05` inisiatif di bawah strategi memaneras
+- `07:04.05–07:06.41` rasuah nasional NSCS
+- `07:06.41–07:08.53` 2024-2028
+- `07:08.54–07:10.32` Namun, kita harus
+- `07:10.32–07:11.84` sedar bahawa dasar yang baik
+- `07:11.84–07:14.12` paduran yang lengkap dan sistem
+- `07:14.12–07:16.22` kawalan yang mantap tidak akan memberi
+- `07:16.22–07:16.30` maklumat
