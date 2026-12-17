@@ -34,6 +34,9 @@ MUSIC_DROP = 20.77     # bass + drums come in
 MUSIC_REDROP = 76.96   # back in after the break (61.6–74.4)
 MUSIC_LAST = 102.50    # last full bar before the outro hit / tail (ends ~107.6)
 
+# closing logo sting (Pejabat Pengerusi FAMA), appended after the end card
+CLOSING = 5.0
+
 SECTIONS = [
     # ------------------------------------------------------------------ 00:00 HOOK
     dict(
@@ -45,7 +48,7 @@ SECTIONS = [
         ],
         video=[
             V("DSC", at=0, z=1.05),
-            V("DSC", at=("a", 0, 1.55), z=1.45),
+            V("DSC", at=("a", 0, 1.55), z=1.25),
             V("0548", 50.6, at=("a", 1, -0.05), sp=SLOW),
             V("DSC", at=("a", 1, 0.62), z=1.22),
             V("DSC", at=("a", 2, 0), z=1.0),
@@ -71,8 +74,8 @@ SECTIONS = [
         sfx=[(0.0, "impact_logo", 0.45), (("b", 8), "whoosh_air", 0.18), (("b", 15.4), "swoosh_accent", 0.25)],
         zoom=[(("b", 0), 1.0), (("b", 4), 1.04), (("b", 8), 1.0), (("b", 12), 1.05), (("b", 14), 1.0)],
         gfx=[
-            (("b", 1), "question", dict(lines=["KALAU TIADA SIAPA NAMPAK,", "KITA MASIH BUAT", "PERKARA YANG BETUL?"],
-                                        hi=["BETUL?"], dur=8.9)),
+            (("b", 2), "question", dict(lines=["KALAU TIADA SIAPA NAMPAK,", "KITA MASIH BUAT", "PERKARA YANG BETUL?"],
+                                        hi=["BETUL?"], dur=6.3)),
         ],
     ),
     # ------------------------------------------------------------------ 00:15 THE REAL TALK
@@ -178,7 +181,7 @@ SECTIONS = [
             V("0549", 36.3, at=("a", 2, 0.2), sp=SLOW),
             V("0548", 45.0, at=("a", 2, 2.3), sp=SLOW),
             V("0526", 20.5, at=("a", 3, -0.2), sp=SLOW),
-            V("0532", None, at=("a", 3, 2.1), z=2.0, grade="wide"),
+            V("0527", 2.6, at=("a", 3, 2.1), sp=SLOW),
         ],
         sfx=[(("a", 1, 3.3), "impact_logo", 0.18)],
         zoom=[(0, 1.0), (("a", 0, 5.4), 1.0), (("a", 1, 0), 1.0), (("a", 1, 3.3), 1.0)],
@@ -191,16 +194,16 @@ SECTIONS = [
             A("0532", 688.14, 697.22, "Integriti bukan tentang siapa yang sedang *melihat kita*, tetapi tentang *siapa diri kita* apabila *tiada siapa yang melihat*."),
         ],
         video=[
-            V("0532", None, at=0, z=1.9, grade="wide"),
+            V("0528", 9.0, at=0, sp=SLOW),
             V("0536", 22.6, at=("a", 0, 1.7), sp=SLOW),
             V("0537", 101.2, at=("a", 0, 3.2), sp=SLOW),
             V("0547", 8.4, at=("a", 0, 4.6), sp=SLOW),
-            V("0532", None, at=("a", 0, 6.2), z=2.1, grade="wide"),
+            V("0527", 23.4, at=("a", 0, 6.2), sp=SLOW),
             V("0528", 0.2, at=("ae", 0, 0.4), sp=SLOW, grade="endcard"),
         ],
         dur_after=5.6,
         sfx=[(("ae", 0, 0.35), "impact_logo", 0.4)],
-        zoom=[(0, 1.0), (("a", 0, 6.2), 1.0), (("a", 0, 7.4), 1.08), (("ae", 0, 0.4), 1.0)],
+        zoom=[(0, 1.0), (("a", 0, 1.7), 1.0), (("a", 0, 6.2), 1.0), (("a", 0, 7.4), 1.06), (("ae", 0, 0.4), 1.0)],
         gfx=[(("ae", 0, 0.45), "endcard", dict(dur=5.6))],
     ),
 ]

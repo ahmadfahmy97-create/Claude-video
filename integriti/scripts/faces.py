@@ -14,7 +14,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL = os.environ.get("YUNET", "/home/user/models/yunet.onnx")
 W, H, STEP = 540, 960, 3  # half resolution, 10 fps
-CACHE = f"{ROOT}/data/base_faces.json"
+CACHE = f"{ROOT}/data/base_faces_v2.json"
 VIDEO = f"{ROOT}/public/footage/base.mp4"
 
 tl = json.load(open(f"{ROOT}/src/timeline.json"))
@@ -30,7 +30,7 @@ if not os.path.exists(CACHE) or os.path.getmtime(CACHE) < os.path.getmtime(VIDEO
         if len(b) < W * H * 3:
             break
         _, f = det.detect(np.frombuffer(b, np.uint8).reshape(H, W, 3))
-        faces[n * STEP] = [[float(v) * 2 for v in r[:4]] for r in (f if f is not None else []) if r[3] > 22]
+        faces[n * STEP] = [[float(v) * 2 for v in r[:4]] for r in (f if f is not None else []) if r[3] > 12]
         n += 1
     json.dump(faces, open(CACHE, "w"))
 faces = {int(k): v for k, v in json.load(open(CACHE)).items()}
@@ -44,36 +44,67 @@ def zoom_at(t):
     return z
 
 
-CANDIDATES = [1290, 1400, 1180, 1060, 940, 820]
-moved = 0
-# one height per spoken sentence (piece) so captions do not jump around mid-sentence
-groups = {}
-for c in tl["captions"]:
-    groups.setdefault(c["pid"], []).append(c)
-for pid, cs in groups.items():
-    chars = max(len(" ".join(w["text"] for w in c["words"])) for c in cs)
-    h = (1 if chars <= 18 else 2) * 86 + 20
-    f0, f1 = int(cs[0]["start"] * FPS), int(cs[-1]["end"] * FPS)
-    boxes = []
+
+
+def face_boxes(t0, t1):
+    out = []
+    f0, f1 = int(t0 * FPS), int(t1 * FPS)
     for f in range(f0 - f0 % STEP, f1 + 1, STEP):
-        z = zoom_at(f / FPS)
+        z = zoom_at(f / FPS) * 1.02  # + drift margin
         for x, y, w, hh in faces.get(f, []):
             # same transform as Remotion (scale about 50% / 38%)
             X0 = 540 + (x - 540) * z
             Y0 = 730 + (y - 730) * z
-            boxes.append((X0 - 0.1 * w * z, Y0 - 0.15 * hh * z, X0 + 1.1 * w * z, Y0 + 1.25 * hh * z))
+            out.append((X0 - 0.05 * w * z, Y0 - 0.12 * hh * z, X0 + 1.05 * w * z, Y0 + 1.05 * hh * z))
+    return out
 
-    def cost(cy):
-        top, bot = cy - h / 2, cy + h / 2
-        return sum(max(0, min(940, x1) - max(60, x0)) * max(0, min(bot, y1) - max(top, y0)) for x0, y0, x1, y1 in boxes)
 
-    cands = [c for c in CANDIDATES if h < 120 or c + h / 2 <= 1480]
-    base = cost(CANDIDATES[0])
-    best = min(cands, key=lambda cy: (cost(cy), cands.index(cy))) if base > 3000 else CANDIDATES[0]
+def overlap(boxes, cy, h, x0=60, x1=940):
+    top, bot = cy - h / 2, cy + h / 2
+    return sum(max(0, min(x1, b[2]) - max(x0, b[0])) * max(0, min(bot, b[3]) - max(top, b[1])) for b in boxes)
+
+
+# Everything goes to the TOP of the safe area (y 230+) unless that would cover a face;
+# then the next free height further down is used.
+TOP = [y for y in range(300, 1441, 20)]
+placed = []  # (t0, t1, top, bottom) already used by graphics/captions
+GFX_H = {"kicker": 64, "sticker": 150, "stamp": 160, "question": 250}
+WIDTH = {"kicker": (300, 700), "sticker": (250, 750), "stamp": (220, 780)}
+
+
+def place(t0, t1, h, xr=(60, 940), prefer=300):
+    boxes = face_boxes(t0, t1)
+    for b in placed:
+        if b[0] < t1 and t0 < b[1]:
+            boxes.append((60, b[2], 940, b[3]))
+            boxes.append((60, b[2], 940, b[3]))  # count other overlays double
+    cands = [y for y in TOP if y - h / 2 >= 232 and y + h / 2 <= 1480 and y >= prefer]
+    scored = [(overlap(boxes, y, h, *xr), abs(y - prefer), y) for y in cands]
+    free = [x for x in scored if x[0] < 1500]
+    best = min(free)[2] if free else min(scored)[2]
+    placed.append((t0, t1, best - h / 2, best + h / 2))
+    return best, (min(scored)[0] if not free else 0)
+
+
+report = []
+for g in sorted(tl["gfx"], key=lambda g: ["question", "stamp", "sticker", "kicker"].index(g["type"]) if g["type"] in GFX_H else 9):
+    if g["type"] not in GFX_H:
+        continue
+    g["y"], bad = place(g["start"], g["start"] + g["dur"], GFX_H[g["type"]], WIDTH.get(g["type"], (60, 940)))
+    report.append(f"  gfx {g['type']:8s} {g['start']:6.1f}s -> y={g['y']}" + (" (best possible)" if bad else ""))
+
+# one height per sentence *per shot*: the caption only moves when the picture cuts
+import bisect
+cuts = tl["cuts"]
+groups = {}
+for c in tl["captions"]:
+    groups.setdefault((c["pid"], bisect.bisect_right(cuts, (c["start"] + c["end"]) / 2)), []).append(c)
+for pid, cs in groups.items():
+    chars = max(len(" ".join(w["text"] for w in c["words"])) for c in cs)
+    h = (1 if chars <= 21 else 2) * 76 + 20
+    y, bad = place(cs[0]["start"], cs[-1]["end"], h)
     for c in cs:
-        c["y"] = best
-    moved += best != CANDIDATES[0]
-    if best != CANDIDATES[0]:
-        print(f"  {cs[0]['start']:6.1f}s -> y={best}  ({' '.join(w['text'] for w in cs[0]['words'])} ...)")
+        c["y"] = y
+    report.append(f"  cap {cs[0]['start']:6.1f}s -> y={y}  ({' '.join(w['text'] for w in cs[0]['words'])} ...)" + (" (best possible)" if bad else ""))
 json.dump(tl, open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
-print(f"sentences moved off faces: {moved}/{len(groups)}")
+print("\n".join(report))

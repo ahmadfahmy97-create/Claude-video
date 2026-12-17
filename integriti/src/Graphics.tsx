@@ -70,7 +70,7 @@ const Question: React.FC<{g: G}> = ({g}) => {
             key={li}
             style={{
               fontFamily: ANTON,
-              fontSize: li === g.lines.length - 1 ? 104 : 84,
+              fontSize: li === g.lines.length - 1 ? 84 : 66,
               lineHeight: 1.08,
               textAlign: 'center',
               color: C.white,
@@ -127,7 +127,7 @@ const Stamp: React.FC<{g: G}> = ({g}) => {
           border: `10px solid ${C.red}`,
           color: C.red,
           fontFamily: ANTON,
-          fontSize: 124,
+          fontSize: 104,
           lineHeight: 1,
           padding: '10px 40px 4px',
           borderRadius: 18,
@@ -160,7 +160,7 @@ const EndCard: React.FC<{g: G}> = ({g}) => {
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{backdropFilter: `blur(${dim * 10}px)`, background: `rgba(5,10,20,${dim * 0.62})`}} />
-      <Box y={760}>
+      <Box y={600}>
         <div style={{...line, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [30, 0])}px)`}}>
           Integriti bukan tentang
           <br />
@@ -172,7 +172,7 @@ const EndCard: React.FC<{g: G}> = ({g}) => {
           <span style={{color: C.yellow}}>tiada siapa melihat.</span>
         </div>
       </Box>
-      <Box y={1180} style={{opacity: c}}>
+      <Box y={1010} style={{opacity: c}}>
         <div style={{width: interpolate(c, [0, 1], [0, 220]), height: 4, background: C.yellow, borderRadius: 2}} />
         <div style={{fontFamily: MONT, fontWeight: 400, fontSize: 44, letterSpacing: 10, color: C.white, marginTop: 30}}>
           INTEGRITI KITA, NILAI KITA

@@ -29,11 +29,11 @@ export const Captions: React.FC = () => {
         flexWrap: 'wrap',
         justifyContent: 'center',
         alignContent: 'center',
-        gap: '4px 34px',
+        gap: '2px 26px',
         textAlign: 'center',
         fontFamily: MONT,
         fontWeight: 800,
-        fontSize: 72,
+        fontSize: 64,
         lineHeight: 1.14,
         letterSpacing: -0.5,
       }}
@@ -52,7 +52,7 @@ export const Captions: React.FC = () => {
               opacity: spoken ? 1 : 0.55,
               transform: `scale(${active ? scale * 1.03 : scale})`,
               textShadow: '0 6px 18px rgba(0,0,0,0.5)',
-              ...stroke(11),
+              ...stroke(10),
             }}
           >
             {w.text}

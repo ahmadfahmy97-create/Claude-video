@@ -1,6 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import timeline from './timeline.json';
+
+const MAIN_FRAMES = timeline.mainFrames as number;
 import {Captions} from './Captions';
 import {Graphic} from './Graphics';
 
@@ -59,17 +61,32 @@ const Grade: React.FC = () => (
   <AbsoluteFill
     style={{
       background:
-        'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.26) 100%), linear-gradient(to bottom, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)',
+        'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.26) 100%), linear-gradient(to bottom, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.28) 100%)',
     }}
   />
 );
 
-export const Main: React.FC = () => {
-  const {fps, durationInFrames} = useVideoConfig();
+// Closing sting: Pejabat Pengerusi FAMA logo (landscape 1920x1080, 5 s), centred inside the safe area
+const Closing: React.FC = () => {
   const frame = useCurrentFrame();
-  const fadeOut = interpolate(frame, [durationInFrames - 12, durationInFrames - 1], [0, 1], {extrapolateLeft: 'clamp'});
+  const o = interpolate(frame, [0, 8], [0, 1], {extrapolateRight: 'clamp'});
+  const w = 940;
+  return (
+    <AbsoluteFill style={{backgroundColor: 'black', opacity: o}}>
+      <div style={{position: 'absolute', left: 500 - w / 2, top: 900 - (w * 9) / 32, width: w, height: (w * 9) / 16}}>
+        <OffthreadVideo src={staticFile('closing/closing.mp4')} muted style={{width: '100%', height: '100%'}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const Main: React.FC = () => {
+  const {fps} = useVideoConfig();
+  const frame = useCurrentFrame();
+  const fadeOut = interpolate(frame, [MAIN_FRAMES - 12, MAIN_FRAMES - 1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{backgroundColor: 'black'}}>
+      <Sequence durationInFrames={MAIN_FRAMES}>
       <Footage />
       <Grade />
       {(timeline.gfx as any[]).map((g, i) => (
@@ -80,6 +97,10 @@ export const Main: React.FC = () => {
       <Captions />
       <SectionFlash />
       <AbsoluteFill style={{backgroundColor: 'black', opacity: fadeOut}} />
+      </Sequence>
+      <Sequence from={MAIN_FRAMES} durationInFrames={timeline.closingFrames as number}>
+        <Closing />
+      </Sequence>
       <Audio src={staticFile('audio/mix.wav')} />
     </AbsoluteFill>
   );

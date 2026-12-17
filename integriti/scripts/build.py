@@ -149,7 +149,12 @@ for sec in edl.SECTIONS:
                 src = p["i"] + (a - p["t0"])
                 if v["clip"] == "DSC":
                     src -= DSC_OFF
-                z = v["z"] * (1.12 if n % 2 else 1.0)
+                z = v["z"]
+                if v["clip"] == "DSC":
+                    # tighter 4K framing (1.4x+) so the head sits lower and the top of the frame stays
+                    # free for captions/stickers; still >= 1285 source px per 1920 output px
+                    z = 1.4 + (z - 1.0) * 0.25
+                z *= (1.04 if v["clip"] == "DSC" else 1.12) if n % 2 else 1.0
                 shots.append(dict(v, src=src, t0=a, t1=b, z=z, sp=1.0, ramp=None, sec=sec["id"], sync=True))
         else:
             shots.append(dict(v, t0=st, t1=en, sec=sec["id"], sync=False))
@@ -165,8 +170,10 @@ for sec in edl.SECTIONS:
     pieces += ps
     t = end
 
-TOTAL = t
-NFRAMES = int(round(TOTAL * FPS))
+MAIN = t
+MAIN_FRAMES = int(round(MAIN * FPS))
+TOTAL = MAIN + edl.CLOSING  # audio runs on under the closing logo
+NFRAMES = MAIN_FRAMES + int(round(edl.CLOSING * FPS))
 print(f"total {TOTAL:.2f}s ({NFRAMES} frames), {len(shots)} shots, {len(pieces)} audio pieces")
 for s in sections:
     print(f"  {s['id']:9s} {s['start']:6.2f} – {s['end']:6.2f}  ({s['end'] - s['start']:.1f}s)")
@@ -202,7 +209,7 @@ def crop_filter(s):
         h = H / z
         w = h * 9 / 16
         cx = (s["cx"] if s["cx"] is not None else fx) * W
-        top = fy * H - 0.30 * h
+        top = fy * H - 0.42 * h  # face lower in frame: room for captions on top
     else:
         w, h = W / z, H / z
         cx = (s["cx"] if s["cx"] is not None else 0.5) * W
@@ -346,11 +353,13 @@ env = np.zeros(nT)
 for s in sections:
     m = (tt >= s["start"]) & (tt < s["end"] + 0.01)
     env[m] = np.interp(dist[m], [0, 0.12, 0.45], [s["duck"], s["duck"], s["open"]])
+env[tt >= MAIN] = 0.42  # music carries the closing logo
 env = np.convolve(env, np.ones(15) / 15, mode="same")
 env *= np.interp(tt, [TOTAL - 2.2, TOTAL], [1, 0])
 env *= np.interp(tt, [0, 0.15], [0.5, 1])
 music *= np.repeat(env, hop)[:N, None] if len(np.repeat(env, hop)) >= N else np.pad(np.repeat(env, hop), (0, N - nT * hop), mode="edge")[:, None]
 
+sfx.append(dict(start=MAIN + 0.13, name="impact_logo", volume=0.4))
 for e in sfx:
     x = load_audio(f"{ROOT}/public/sfx/{e['name']}.mp3", ch=2).astype(np.float64) * e["volume"]
     a = int(round(e["start"] * SR))
@@ -416,11 +425,11 @@ for pid, p in enumerate(pieces):
     for w in words:
         chunk.append(w)
         txt = " ".join(x["text"] for x in chunk)
-        if len(chunk) >= 3 or len(txt) >= 17 or re.search(r"[.,?!]$", w["text"]):
+        if len(chunk) >= 3 or len(txt) >= 14 or re.search(r"[.,?!]$", w["text"]):
             chunks.append(chunk)
             chunk = []
     if chunk:
-        if chunks and len(" ".join(x["text"] for x in chunks[-1] + chunk)) <= 20:
+        if chunks and len(" ".join(x["text"] for x in chunks[-1] + chunk)) <= 21:
             chunks[-1] += chunk
         else:
             chunks.append(chunk)
@@ -434,7 +443,7 @@ timeline = dict(
     fps=FPS, durationInFrames=NFRAMES, beat=PERIOD,
     sections=sections, captions=captions, gfx=gfx, zooms=sorted(zooms, key=lambda z: z["start"]),
     cuts=sorted({round(s["t0"], 3) for s in shots}),
-    sfx=sfx,
+    sfx=sfx, mainFrames=MAIN_FRAMES, closingFrames=NFRAMES - MAIN_FRAMES,
 )
 json.dump(timeline, open(f"{ROOT}/src/timeline.json", "w"), ensure_ascii=False, indent=1)
 print("wrote src/timeline.json")
